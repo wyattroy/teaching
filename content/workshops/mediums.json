@@ -1,0 +1,947 @@
+[
+ {
+  "out": "mediums-02-hot-takes-wall.pptx",
+  "name": "Hot Takes Wall",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 2 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 2 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, September 2025.",
+  "goal": "Post your boldest opinion with no name on the note, then argue about one hot take in small groups.",
+  "facts": "15 min  ·  Small groups  ·  Solo, then groups",
+  "time": "15 min",
+  "size": "Small groups",
+  "mode": "Solo + group",
+  "materials": "A sticky note and a pen for everyone, and a clear stretch of wall or whiteboard for the notes.",
+  "tags": "fun  ·  standalone",
+  "prep": [
+   "Clear a stretch of wall or whiteboard and label the space Hot Takes Wall",
+   "Put sticky notes and pens on every table",
+   "Decide how you'll split the room into groups of three or four"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "short": "Write",
+    "title": "Write your boldest hot take",
+    "body": [
+     "Write your boldest opinion about how technology shapes design, art or culture",
+     "Keep the take to one sticky note",
+     "Leave your name off the note"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "Read the prompt out loud and stress that the notes stay anonymous: with no names, people can say what they actually think. Bold beats safe. The first run gave no times for this workshop, so the 3, 3, 6 and 3 minute split here is a suggestion."
+   },
+   {
+    "type": "share",
+    "short": "Read",
+    "title": "Which hot takes do you want to argue with?",
+    "body": [
+     "Stick your note on the Hot Takes Wall",
+     "Read every note on the wall together",
+     "Notice the takes that make you want to argue"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "Read the notes aloud, or let people walk along the wall. Don't comment on any single take yet: save the arguing for the groups."
+   },
+   {
+    "type": "you",
+    "short": "Discuss",
+    "title": "Pick one hot take for your group to discuss",
+    "body": [
+     "Agree as a group on one take from the wall",
+     "What do you agree with in the take?",
+     "What do you disagree with, and why?",
+     "Pick one reflection to share with the room"
+    ],
+    "time": "6:00",
+    "who": "Small groups",
+    "notes": "Groups of three or four work well. Walk between the groups and push for reasons: 'I disagree' is a start, not an answer. Nobody has to say whether a take is their own."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "What did your group decide about the hot take?",
+    "body": [
+     "Each group reads its hot take aloud",
+     "Share what the group agreed and disagreed with",
+     "Listen for takes that changed someone's mind"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "Keep each group's report under a minute. Close by asking whether anyone changed their mind about their own hot take."
+   }
+  ],
+  "total": "15:00",
+  "teach": [
+   "Run the Hot Takes Wall in the first week, while people are still getting to know each other",
+   "Short on time: skip the groups and argue about one take as a whole room",
+   "Leave the wall up and come back to the hot takes at the end of term"
+  ],
+  "learn": [
+   "Write five hot takes about your field on sticky notes and put the notes where you work",
+   "Ask a friend to pick one take and argue the other side",
+   "Turn the take that holds up best into a short essay or a project brief"
+  ],
+  "cover_notes": "A first-week warm-up for a seminar about technology and design. Anonymous notes let people say what they really think, and arguing about a stranger's take is easier than defending your own."
+ },
+ {
+  "out": "mediums-04-questions-to-debate.pptx",
+  "name": "Questions to Debate 1:1",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 4 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 4 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, September 2025.",
+  "goal": "Argue about ten big questions from a hard reading, one minute each, with a new partner every time.",
+  "facts": "20 min  ·  Pairs  ·  A new partner for each question",
+  "time": "20 min",
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "materials": "The question slides on a screen the room can see, and space for people to stand and switch partners.",
+  "tags": "theoretical  ·  fun  ·  standalone",
+  "prep": [
+   "Assign the reading the questions come from. The first run used Baudrillard's Simulacra and Simulation.",
+   "Put one question on each slide, large enough to read across the room",
+   "Clear space so people can stand and find a new partner quickly",
+   "Have a one-minute timer and a clear signal to switch"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Words",
+    "title": "Simulacrum, simulation and representation",
+    "body": [
+     "Simulacrum: a copy without an original",
+     "Simulation: believably pretending to have something, like faking the symptoms of being sick",
+     "Representation: a picture of sickness shows sickness without pretending to be sick"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "These definitions come from the first run's deck, which gathered them from the Oxford dictionary and other sources. Another definition from the deck: a simulacrum is something that replaces reality with its representation. The first run opened with an eyes-closed gut check about the reading and a slide of obscure words from the text with plain definitions, like vicissitudes, iconoclast and penury. Use either as a warm-up if the room is quiet. Most of the questions turn on the difference between these three words."
+   },
+   {
+    "type": "you",
+    "short": "Round 1",
+    "title": "Debate death, God and copies",
+    "body": [
+     "Is death dead, if we can always save part of what is alive?",
+     "Is death just a phase?",
+     "Is simulation versus representation a spectrum, not a category?",
+     "Does religion turn God into a simulacrum of God?"
+    ],
+    "time": "5:00",
+    "who": "Rotating pairs",
+    "notes": "Explain the rules first: talk one to one, ten questions, one minute each, and a new partner for every question. Show one question at a time. Context from the slides: the spectrum question asks when depicting something starts to pretend to be the thing. on death as a phase, Baudrillard writes that 'it is from the death of the social that socialism will emerge; as it is from the death of God that religions emerge.' On religion, he argues that God is never exchanged for real godliness, only swapped for other representations of God."
+   },
+   {
+    "type": "you",
+    "short": "Round 2",
+    "title": "Debate caves, museums and hold-ups",
+    "body": [
+     "Are the Lascaux caves both artificial, now that the original is closed and copied?",
+     "Is returning museum objects home worse than a museum that 'at least fools no one'?",
+     "Which is scarier: a real hold-up, or a staged fake one?"
+    ],
+    "time": "4:00",
+    "who": "Rotating pairs",
+    "notes": "Keep the one-minute rhythm and the partner switches. Background: the Lascaux caves were closed to protect the paintings, and a replica was built nearby for visitors. Baudrillard's point about repatriation is that a rebuilt setting pretends to be the original, while the museum at least fools no one. The hold-up question comes from his thought experiment about staging a fake robbery, to suggest that 'law and order themselves may be nothing more than simulation'."
+   },
+   {
+    "type": "you",
+    "short": "Round 3",
+    "title": "Debate crazies, vibes and nostalgia",
+    "body": [
+     "Who are your favorite crazies?",
+     "Can we create anything without killing the vibe?",
+     "What makes you feel nostalgic, when 'the real is no longer what it was'?"
+    ],
+    "time": "4:00",
+    "who": "Rotating pairs",
+    "notes": "The full quote behind the first question: 'the function of bringing death to… power has always been fulfilled… by demented people, crazy people, or neurotics, who nonetheless carry out a social function as fundamental as that of presidents.' Examples for the vibe question from the slides: taking a photo removes you from the moment, ethnology kills the culture it studies, measuring a photon changes its state, and the Loud family was torn apart by being televised."
+   },
+   {
+    "type": "share",
+    "short": "Wrap-up",
+    "title": "Which question changed your mind?",
+    "body": [
+     "Name the question you'd keep arguing about",
+     "Share one answer from a partner that surprised you",
+     "Notice which questions split the room"
+    ],
+    "time": "4:00",
+    "who": "Whole room",
+    "notes": "The first run's slides end after the tenth question. This wrap-up is one way to close the debate and tie the questions back to the reading."
+   }
+  ],
+  "total": "20:00",
+  "teach": [
+   "Write questions from any dense reading, one question per slide",
+   "Short on time: run five questions in eight minutes",
+   "A new partner every minute keeps the energy up and every voice heard"
+  ],
+  "learn": [
+   "Pick three questions and write for one minute on each, arguing both sides",
+   "Ask a friend one question over dinner and see where the conversation goes",
+   "Write ten debate questions for the next hard book you read"
+  ],
+  "cover_notes": "A fast, social way into a hard reading. Ten big questions, one minute each, with a new partner every time, so everyone talks to most of the room and nobody needs the right answer."
+ },
+ {
+  "out": "mediums-05-map-vs-territory.pptx",
+  "name": "Map vs Territory",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 5 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 5 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, September 2025.",
+  "goal": "Draw a map of your home, then ask how the map differs from the real place and whether the feelings match.",
+  "facts": "15 min  ·  Any size  ·  Solo, then pairs",
+  "time": "15 min",
+  "size": "Any size",
+  "mode": "Solo + pairs",
+  "materials": "Paper and a pen for everyone. Nothing else.",
+  "tags": "theoretical  ·  playful + creative  ·  standalone",
+  "prep": [
+   "Have paper and pens for everyone",
+   "Seat people in pairs, or plan how people will pair up",
+   "Optional: assign a reading about maps and the places maps stand for. The first run used Baudrillard's Simulacra and Simulation."
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Idea",
+    "title": "The map and the territory",
+    "body": [
+     "Borges tells of mapmakers who drew a map so detailed that the map covered the whole empire",
+     "Baudrillard flips the story: today the map comes first, and the territory follows the map",
+     "Every map leaves things out, and what a map leaves out says something too"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "This framing comes from the opening page of Simulacra and Simulation, the reading the first run used. The original slide goes straight to drawing; this short intro is one way to set the workshop up. Skip the intro if the room has just read the text."
+   },
+   {
+    "type": "you",
+    "short": "Draw",
+    "title": "Draw a map of your home",
+    "body": [
+     "Pick any home: where you live now, or where you grew up",
+     "Draw from memory",
+     "Add whatever matters to you, not only the walls"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "The first run gave three minutes to draw. Don't define 'map' or 'home': what people choose to show is the material for the next two steps."
+   },
+   {
+    "type": "share",
+    "short": "Compare",
+    "title": "How is your map different from your actual home?",
+    "body": [
+     "Walk your partner through your map",
+     "Point out what you left out, moved or made bigger",
+     "Ask your partner what the map tells a stranger about your home"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "Listen for scale: people often draw the rooms they love bigger than the rooms they use."
+   },
+   {
+    "type": "share",
+    "short": "Feel",
+    "title": "Do the feelings on your map match your home?",
+    "body": [
+     "Which feelings from your home made the trip onto paper?",
+     "Which feelings did the map lose?",
+     "Could a map ever feel more like home than the home itself?"
+    ],
+    "time": "5:00",
+    "who": "Pairs, then room",
+    "notes": "Finish with two or three people sharing with the whole room. Tie the talk back to the reading: a simulacrum is a copy that starts to stand in for the real thing."
+   }
+  ],
+  "total": "15:00",
+  "teach": [
+   "Run Map vs Territory right after a reading about representation, like Borges or Baudrillard",
+   "Short on time: draw for two minutes and talk in pairs for five",
+   "Try other territories: a commute, a childhood street or a favorite room"
+  ],
+  "learn": [
+   "Draw your home from memory, then walk through with the map in hand",
+   "Show the map to someone who has never visited and ask how the place feels",
+   "Map one place three ways: from memory, by measuring and by feeling"
+  ],
+  "cover_notes": "A hands-on way into an abstract idea. Everyone maps a place they know deeply, then feels for themselves the gap between a representation and the real thing."
+ },
+ {
+  "out": "mediums-06-reignite-the-spark.pptx",
+  "name": "Reignite the Spark of Production",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 6 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 6 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, September 2025.",
+  "goal": "Design a 3D-printed object that feels dangerous, valuable and high-stakes to make.",
+  "facts": "10 min  ·  Any size  ·  Solo",
+  "time": "10 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "Paper and a pen for everyone. A 3D printer is optional, for printing the boldest idea afterwards.",
+  "tags": "playful + creative  ·  standalone",
+  "prep": [
+   "Have paper and pens for everyone",
+   "Optional: bring a few 3D prints for people to pick up and judge",
+   "Put the four design questions on a slide or the board"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Prompt",
+    "title": "Bring the stakes back to making",
+    "body": [
+     "A 3D printer can copy almost anything, cheaply and as often as you like",
+     "When copies cost nothing, making stops feeling like a risk",
+     "Your challenge: design a print that feels dangerous, valuable and high-stakes"
+    ],
+    "time": "1:00",
+    "who": "Whole room",
+    "notes": "The original slide gives the prompt and four questions. This short framing, which links 3D printing to the reading's world of endless copies, is one way to set the workshop up."
+   },
+   {
+    "type": "you",
+    "short": "Design",
+    "title": "Design a high-stakes object to 3D print",
+    "body": [
+     "Does the object take a long time to make?",
+     "Will the print fail?",
+     "Is the object expensive?",
+     "What materials could the object use?"
+    ],
+    "time": "6:00",
+    "who": "Alone",
+    "notes": "Read the four questions aloud as prompts, not a checklist. A sketch with labels is enough: nobody needs to model anything in six minutes."
+   },
+   {
+    "type": "share",
+    "short": "Present",
+    "title": "What makes your object feel high-stakes?",
+    "body": [
+     "Hold up your sketch for the class",
+     "Say in one sentence what could go wrong, and what the object is worth"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "On the first run, everyone presented an idea to the class. In a big group, take five or six volunteers."
+   }
+  ],
+  "total": "10:00",
+  "teach": [
+   "Pair Reignite the Spark with a reading about copies, mass production or simulation",
+   "Stretch the workshop into a project: print the boldest design",
+   "Watch for ideas that are only expensive: what else makes making risky?"
+  ],
+  "learn": [
+   "Design a high-stakes object for a medium you use every day, not only 3D printing",
+   "Show your sketch to a friend and ask what would make the object feel precious",
+   "Make the object, and notice how you feel while the print runs"
+  ],
+  "cover_notes": "A quick design game from a class on Baudrillard. When copies cost nothing, what would make an object worth the risk of making?"
+ },
+ {
+  "out": "mediums-07-tonight-with-your-grandparents.pptx",
+  "name": "Tonight with Your Grandparents",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 7 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 7 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, September 2025.",
+  "goal": "List three things you'd do if your grandparents were alive just for tonight, then three if they'd never die.",
+  "facts": "5 min  ·  Any size  ·  Solo, then pairs",
+  "time": "5 min",
+  "size": "Any size",
+  "mode": "Solo + pairs",
+  "materials": "Paper and a pen for everyone.",
+  "tags": "five-minute  ·  serious  ·  standalone",
+  "prep": [
+   "Have paper and pens for everyone",
+   "Plan how you'll say the opt-out: anyone can picture any older person who matters to them, or sit out",
+   "Keep sharing optional, and only with a partner"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "short": "Tonight",
+    "title": "Plan tonight with your grandparents",
+    "body": [
+     "Imagine your grandparents are alive just for this evening",
+     "List three things you'd want to do together",
+     "You can picture any older person who matters to you instead, or sit out the prompt"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "This prompt can bring up grief. Before anyone writes, say out loud that people can picture a different older person who matters to them, or simply sit out and listen, with no explanation needed. Keep your tone gentle and the pace slow."
+   },
+   {
+    "type": "you",
+    "short": "Forever",
+    "title": "Imagine your grandparents never die",
+    "body": [
+     "Now imagine you knew your grandparents would never die",
+     "List three activities you'd do together",
+     "Notice how the second list differs from the first list"
+    ],
+    "time": "1:30",
+    "who": "Alone",
+    "notes": "Give a quiet minute. The workshop comes from a class on Simulacra and Simulation, which asks whether saving everything forever drains life of meaning. Watch whether the second list turns more ordinary than the first."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "How did your list change?",
+    "body": [
+     "Share one list with a partner, if you want to",
+     "Talk about what changed between the two lists",
+     "Passing is always fine"
+    ],
+    "time": "1:30",
+    "who": "In pairs",
+    "notes": "On the first run, people shared with a partner. Keep sharing optional, and never ask anyone to share with the whole room."
+   }
+  ],
+  "total": "5:00",
+  "teach": [
+   "Use Tonight with Your Grandparents after a reading about death, copies or preservation",
+   "Say the opt-out out loud every time, before anyone starts writing",
+   "Stretch the workshop to 10 minutes with a quiet reflection on what makes time precious"
+  ],
+  "learn": [
+   "Write both lists in a notebook, then do one thing from a list with someone you love this week",
+   "Ask an older relative what would go on their own lists",
+   "Write a paragraph on how a deadline changes what you choose to do"
+  ],
+  "cover_notes": "A five-minute prompt that makes an abstract reading personal. Weighing one evening against forever shows how limits give time its meaning. The topic can be tender, so the opt-out is part of the workshop."
+ },
+ {
+  "out": "mediums-08-photo-vs-scan-vs-original.pptx",
+  "name": "Photo vs Scan vs Original",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 8 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 8 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, September 2025.",
+  "goal": "Compare a real face, a photo and a 3D scan of a partner, then list how the three versions match and differ.",
+  "facts": "15 min  ·  Pairs  ·  Pairs, then whole room",
+  "time": "15 min",
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "materials": "A phone for each pair with a 3D scanning app such as Polycam, and room for people to walk around a partner.",
+  "tags": "playful + creative  ·  theoretical  ·  standalone",
+  "prep": [
+   "Ask everyone to install a 3D scanning app such as Polycam before class",
+   "Try a head scan yourself first, so you can coach the slow circle a scan needs",
+   "Find even light and room for people to walk around a partner",
+   "Seat people in pairs"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "short": "Look",
+    "title": "Look at your partner for 30 seconds in silence",
+    "body": [
+     "Sit face to face with your partner",
+     "Look for 30 seconds without talking",
+     "Notice what you notice"
+    ],
+    "time": "1:00",
+    "who": "In pairs",
+    "notes": "Time the 30 seconds out loud. Giggling is normal; let the room settle into the silence."
+   },
+   {
+    "type": "you",
+    "short": "Photo",
+    "title": "Take a photo of your partner",
+    "body": [
+     "Take one photo of your partner's face",
+     "Swap, so you each have a photo"
+    ],
+    "time": "1:00",
+    "who": "In pairs",
+    "notes": "One photo each is plenty. Resist retakes: the first photo is the honest copy."
+   },
+   {
+    "type": "you",
+    "short": "Scan",
+    "title": "Scan your partner's head in 3D",
+    "body": [
+     "Open the 3D scanning app",
+     "Walk slowly around your partner's head while your partner holds still",
+     "Swap, so you each have a scan"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "The original slide only says to download Polycam and scan each other's heads. Scans fail with fast movement and bad light, so tell people to move slowly. A messy scan is still worth comparing."
+   },
+   {
+    "type": "share",
+    "short": "Compare",
+    "title": "How are the original, the photo and the scan alike?",
+    "body": [
+     "List three similarities between the three mediums",
+     "List three differences between the three mediums",
+     "Which version shows your partner best?"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "The first run asked for three similarities and three differences. Push for differences beyond quality, like what each version lets you do or notice."
+   },
+   {
+    "type": "share",
+    "short": "Feel",
+    "title": "How do you feel about each version?",
+    "body": [
+     "Talk through the face, the photo and the scan in turn",
+     "Which version would you keep, and which would you delete?",
+     "Share one surprise with the room"
+    ],
+    "time": "3:00",
+    "who": "Pairs, then room",
+    "notes": "The first run asked what emotional connection people have to each version. Finish with two or three surprises from the room and tie the surprises back to the reading on copies and originals."
+   }
+  ],
+  "total": "15:00",
+  "teach": [
+   "Run Photo vs Scan vs Original after a reading on copies",
+   "No scanning app: swap the scan for a quick drawing",
+   "Watch the silent look: those 30 seconds often matter most"
+  ],
+  "learn": [
+   "Photograph and scan an object you love, then compare both with the real thing",
+   "Ask a friend which copy feels more like the original",
+   "Add a fourth medium, like a drawing, and compare again"
+  ],
+  "cover_notes": "Three versions of the same face, side by side. Comparing a real person, a photo and a 3D scan makes the reading's ideas about copies and originals personal."
+ },
+ {
+  "out": "mediums-10-find-a-flower.pptx",
+  "name": "Find a Flower",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 10 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 10 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, September 2025.",
+  "goal": "Pick a weed on the walk to a museum, then find the model in the collection closest to your weed.",
+  "facts": "10 min  ·  Any size  ·  Solo",
+  "time": "10 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "One weed per person, picked on the walk over, and a museum or collection of models, like the Glass Flowers.",
+  "tags": "playful + creative",
+  "prep": [
+   "Plan a walking route to the museum past public grass and roadside weeds",
+   "Check the museum's hours, group rules and whether visitors can bring in plants",
+   "Tell people to pick only from public spaces, never from a garden"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "short": "Pick",
+    "title": "Pick a weed on the walk over",
+    "body": [
+     "Pick one weed or wildflower on the way to the museum",
+     "Pick only from a public space, never a garden",
+     "Take only a plant nobody will miss"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "The first run walked to the Glass Flowers at the Harvard Museum of Natural History, with real plants in hand. Picking happens during the walk, so the two minutes here are a placeholder; the walk takes as long as the walk takes."
+   },
+   {
+    "type": "you",
+    "short": "Find",
+    "title": "Find the model closest to your weed",
+    "body": [
+     "Walk the collection with your weed in hand",
+     "Find the model most like your plant",
+     "Hold your weed beside the model and look closely"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "An exact match may not exist. The closest relative works fine, and the hunt makes people look harder at both the weed and the models."
+   },
+   {
+    "type": "share",
+    "short": "Compare",
+    "title": "How close is the model to your weed?",
+    "body": [
+     "Which details did the model get right?",
+     "Which details, if any, did the model miss?",
+     "Which feels more alive: the weed or the model?"
+    ],
+    "time": "3:00",
+    "who": "Whole group",
+    "notes": "The first two questions come from the first run. Comparing a real plant with a hand-made model is a live version of the reading's question about copies and originals. The times here are a suggestion; the first run gave the workshop about ten minutes."
+   }
+  ],
+  "total": "10:00",
+  "teach": [
+   "Any collection of models works, like wax fruit or botanical drawings",
+   "Swap the weed for a leaf or a stone, to match the collection",
+   "The closest relative teaches as much as an exact match"
+  ],
+  "learn": [
+   "Pick a weed on your next walk and find the same plant in a field guide, a botanical drawing or a museum",
+   "Photograph the weed next to a model and ask a friend which is real",
+   "Draw the weed yourself, and notice what your drawing leaves out"
+  ],
+  "cover_notes": "A museum visit with a real plant in hand. Holding a weed next to a carefully made model turns a reading about copies and originals into a close-looking game."
+ },
+ {
+  "out": "mediums-14-flash-film-fest.pptx",
+  "name": "Flash Film Fest",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 14 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 14 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, September 2025.",
+  "goal": "Make a 65-second film about one artwork in the spirit of Ways of Seeing, then screen every film and vote.",
+  "facts": "About 3.5 hours  ·  Pairs  ·  Pairs, then group",
+  "time": "3.5 hours",
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "materials": "A phone for each pair, a phone or laptop for editing, one artwork per pair at a museum, and a screen for the festival.",
+  "tags": "fun  ·  playful + creative  ·  standalone",
+  "prep": [
+   "Assign an episode of John Berger's Ways of Seeing before class",
+   "Book a museum within walking distance and check the museum's rules on filming",
+   "Ask everyone to bring a charged phone and an editing app such as CapCut or Premiere Rush",
+   "Set up a shared folder for the films and a simple vote for Best Picture"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Brief",
+    "title": "Make a 65-second film about one artwork",
+    "body": [
+     "Make a film inspired by John Berger's Ways of Seeing",
+     "Open with a 5-second title: white text on black",
+     "Spend 60 seconds on one artwork from the museum, and show the artwork",
+     "Get across one clear idea about how we see art",
+     "Sound and voiceover are fine; music is not"
+    ],
+    "time": "10:00",
+    "who": "Whole room",
+    "notes": "Example ideas from the first run: how context changes meaning, how gender affects perception, or how reproduction changes our relationship to the original. Encourage basic framing techniques, like open and closed form. The aim is to make the viewer see the artwork in a new way. Give the times for walking over, coming back to edit and the festival, and say that late pairs get less time to edit."
+   },
+   {
+    "type": "you",
+    "short": "Research",
+    "title": "Break down one scene from Ways of Seeing",
+    "body": [
+     "Choose a one-minute scene from the series",
+     "Screenshot a frame from every shot, each time the scene cuts",
+     "Use those shots as the backbone of your own film"
+    ],
+    "time": "15:00",
+    "who": "In pairs",
+    "notes": "Pairs reshoot their own version of each shot, so a scene with shots they can copy works best. The first run's run of show gave pairing up and research only 5 minutes, but the research slide gave 15; 15 is more realistic."
+   },
+   {
+    "type": "you",
+    "short": "Plan",
+    "title": "Plan the idea and the shots for your film",
+    "body": [
+     "Pick the one idea your film will get across",
+     "Write a loose three-bullet script",
+     "Decide whether someone is on screen, like Berger, or you narrate",
+     "List extra shots: entering, exiting, close-ups, wide shots and cutaways"
+    ],
+    "time": "15:00",
+    "who": "In pairs",
+    "notes": "The first run's brief said to spend most of the time planning and shaping the story. A clear idea saves the edit."
+   },
+   {
+    "type": "you",
+    "short": "Shoot",
+    "title": "Shoot your film at the museum",
+    "body": [
+     "Walk to the museum together",
+     "Film your artwork, plus any shots you need outside the museum",
+     "Come back to the classroom on time to edit"
+    ],
+    "time": "45:00",
+    "who": "In pairs",
+    "notes": "The first run walked together to the Harvard Art Museums. Pairs could also film outside the museum."
+   },
+   {
+    "type": "you",
+    "short": "Edit",
+    "title": "Edit your film to exactly 65 seconds",
+    "body": [
+     "Edit in any app you know, like CapCut, Instagram or Premiere Rush",
+     "Rewatch your chosen scene frame by frame to see when Berger cuts",
+     "Cut in b-roll, then check the film runs exactly 65 seconds"
+    ],
+    "time": "45:00",
+    "who": "In pairs",
+    "notes": "The first run's edit slide said 30 minutes, but the run of show gave 45. While one partner edits, the other can find b-roll and rewatch the scene."
+   },
+   {
+    "type": "you",
+    "short": "Upload",
+    "title": "Export and upload your film, then take a break",
+    "body": [
+     "Put the artwork title and both your names in the file name",
+     "Upload the film to the shared folder",
+     "Take a break while the films come in"
+    ],
+    "time": "15:00",
+    "who": "In pairs",
+    "notes": "Check that every pair's film has arrived before the break ends, and queue the films for screening."
+   },
+   {
+    "type": "share",
+    "short": "Screen",
+    "title": "Which film made you see an artwork in a new way?",
+    "body": [
+     "Screen every film, back to back",
+     "Vote for Best Picture",
+     "Popcorn, judges and prizes are optional but recommended"
+    ],
+    "time": "30:00",
+    "who": "Whole room",
+    "notes": "The first run planned popcorn, judges, prizes and an online vote for Best Picture. Play the films without commentary, then announce the winner."
+   },
+   {
+    "type": "share",
+    "short": "Reflect",
+    "title": "How was film different from reading and writing?",
+    "body": [
+     "How was watching the reading on film different from reading the words?",
+     "What did film make clearer, or more obscure?",
+     "What will you remember longer from film than from words?",
+     "How was making a film different from writing?"
+    ],
+    "time": "30:00",
+    "who": "Whole room",
+    "notes": "These are the first run's reflection questions. Close by asking what each pair would change with another hour."
+   }
+  ],
+  "total": "205:00",
+  "teach": [
+   "Plan a long class, and ask people to bring charged phones and an idea",
+   "Short on time: make 30-second films in one room or gallery",
+   "Set a hard return time: the walk back eats into editing"
+  ],
+  "learn": [
+   "Watch one Ways of Seeing scene and screenshot every cut",
+   "Make a 65-second film about one artwork near you, using those cuts as a template",
+   "Show the film to a friend, ask what idea came across, and compare that with what you meant"
+  ],
+  "cover_notes": "A whole class built around one reading. Pairs answer John Berger's Ways of Seeing with films of their own, shot in a real museum and screened at a festival the same afternoon. The first run shot at the Harvard Art Museums."
+ },
+ {
+  "out": "mediums-15-weekly-pin-ups.pptx",
+  "name": "Weekly Pin-ups",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 15 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 15 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, fall 2025.",
+  "goal": "Bring your own design work to the class for critique, with no slides: the work has to speak for itself.",
+  "facts": "35 min per pin-up, weekly  ·  Whole class  ·  Group",
+  "time": "35 min per pin-up",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "The presenter's physical work or printed images, and a wall with pins or tape. No screen and no slides.",
+  "tags": "serious",
+  "prep": [
+   "Put up a sign-up sheet at the start of term, with two pin-up slots per class",
+   "Clear a wall, and have pins, tape and a table for physical work",
+   "Remind next week's presenters what to bring: physical work or printed images"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Rules",
+    "title": "Bring the work, not a presentation",
+    "body": [
+     "Bring physical work or printed images",
+     "No slides or presentations of any kind",
+     "Let your work speak for itself and spark reactions",
+     "Use the time to learn what your classmates can do, and to workshop ideas together"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "These are the first run's pin-up rules. Everyone signed up once a term for a pin-up, and each class held two. Early in the term, the work can be a project from before the course, an idea for a project or even a case study. The pin-up can relate to the week's reading, but doesn't have to."
+   },
+   {
+    "type": "you",
+    "short": "Pin up",
+    "title": "Pin up your work and pose a question",
+    "body": [
+     "Put up your physical work or printed images",
+     "Give the room a moment to look before you explain",
+     "Share what the work is, and the question you're stuck on"
+    ],
+    "time": "10:00",
+    "who": "Presenter",
+    "notes": "The first run's plan gave each presenter 10 minutes, then 20 minutes of feedback. A silent look before the presenter speaks is one way to let the work speak first. Ask for a conceptual question, not a technical one."
+   },
+   {
+    "type": "share",
+    "short": "Feedback",
+    "title": "What does the work make you feel and think?",
+    "body": [
+     "Start with reactions: what does the work make you feel?",
+     "Focus on ideas and conceptual problems, not technical fixes",
+     "Offer skills, references and people who could help"
+    ],
+    "time": "20:00",
+    "who": "Whole room",
+    "notes": "Steer the room back to ideas when the talk drifts into software or technique. Feedback goes both ways: the presenter can ask the room questions too."
+   },
+   {
+    "type": "share",
+    "short": "Next",
+    "title": "What will the presenter try next?",
+    "body": [
+     "The presenter names one thing to try next",
+     "Classmates offer help, skills or a collaboration",
+     "Confirm who pins up next week"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "On the first run, weekly pin-ups led to unexpected collaborations between classmates. Ending on offers of help makes those easier. This closing step is one way to finish a pin-up; the first run's plan ended each session with a short Q&A."
+   }
+  ],
+  "total": "35:00",
+  "teach": [
+   "Hold two pin-ups a class, so everyone gets one slot a term",
+   "Short on time: present for 5 minutes and take 10 minutes of feedback",
+   "Pair pin-ups with a feedback structure, like Liz Lerman's Critical Response Process"
+  ],
+  "learn": [
+   "Pin up your own work and ask three people for a reaction before you explain",
+   "Write down what each person felt, then compare their reactions with what you meant",
+   "Start a weekly pin-up with friends or coworkers, rotating who presents"
+  ],
+  "cover_notes": "A weekly habit, not a one-off exercise. With no slides allowed, the work has to carry itself, and the room learns what everyone can do."
+ },
+ {
+  "out": "mediums-16-define-mediums.pptx",
+  "name": "Define Mediums",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 16 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 16 OF 29",
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, November 2025.",
+  "goal": "Define design, mediums and the proseminar in a few words: alone, then in pairs, then as a whole class.",
+  "facts": "15 min  ·  Whole class  ·  Solo, pairs, then group",
+  "time": "15 min",
+  "size": "Whole class",
+  "mode": "Solo, pairs, group",
+  "materials": "Paper and a pen for everyone, and a shared doc or whiteboard where one person writes down every definition.",
+  "tags": "theoretical  ·  standalone",
+  "prep": [
+   "Put each question on its own slide, with the word limit and an example definition",
+   "Have a one-minute and a two-minute timer ready",
+   "Ask a TA or a volunteer to type every definition into a shared doc",
+   "Seat people in pairs"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "short": "Design",
+    "title": "Define design in under 10 words",
+    "body": [
+     "Write your definition alone: 1 minute",
+     "Workshop both definitions with the person next to you: 2 minutes",
+     "Example: design is thinking about how, and why, we make stuff"
+    ],
+    "time": "3:00",
+    "who": "Alone, then pairs",
+    "notes": "Say up front that the definitions are about the course's ideas, not how the program is run. Show the example as a format, and ask people not to copy the example."
+   },
+   {
+    "type": "share",
+    "short": "Discuss",
+    "title": "What is design?",
+    "body": [
+     "Go around the room and say your definition",
+     "One person types every definition into the shared doc",
+     "Name the themes you hear, then ask how design differs from art"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "Keep the go-round fast: one definition each, no explaining. Write the themes you hear at the top of the doc. The first run talked about how design differs from art after this round."
+   },
+   {
+    "type": "you",
+    "short": "Mediums",
+    "title": "Define mediums in under 10 words",
+    "body": [
+     "Write your definition alone: 1 minute",
+     "Workshop both definitions with your partner: 2 minutes",
+     "Example: mediums are the stuff we use to communicate"
+    ],
+    "time": "3:00",
+    "who": "Alone, then pairs",
+    "notes": "Expect people to argue about whether a material is a medium on its own. Let that argument carry into the next step."
+   },
+   {
+    "type": "share",
+    "short": "Discuss",
+    "title": "What are mediums?",
+    "body": [
+     "Go around the room and say your definition",
+     "Add every definition to the shared doc",
+     "Name the themes you hear, then ask how mediums differ from technology"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The first run talked about how mediums differ from technology after this round. A useful question: is a tool always a medium?"
+   },
+   {
+    "type": "you",
+    "short": "Course",
+    "title": "Define the proseminar in under 20 words",
+    "body": [
+     "Write your definition alone: 1 minute",
+     "Workshop both definitions with your partner: 2 minutes",
+     "Example: thinking about how, and why, we make stuff to communicate, and what effect the stuff has on the message"
+    ],
+    "time": "3:00",
+    "who": "Alone, then pairs",
+    "notes": "The first run's slide offered a second example too: materials and technologies when they achieve expressive form. In your own course, swap 'the proseminar' for the course's name."
+   },
+   {
+    "type": "share",
+    "short": "Themes",
+    "title": "What themes run through every definition?",
+    "body": [
+     "Go around the room once more",
+     "Read the shared doc: which themes repeat?",
+     "Save the doc for the end of the course"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The first run closed by wondering whether the class's views would change by the end of the program. Save the doc and run the workshop again on the last day."
+   }
+  ],
+  "total": "15:00",
+  "teach": [
+   "Run Define Mediums partway through a course, then again on the last day to see what changed",
+   "Swap in the three core words of your own course",
+   "Keep the word limits strict: short definitions force choices"
+  ],
+  "learn": [
+   "Define the three words at the center of your work, in under 10 words each",
+   "Ask a colleague which word in each definition to cut",
+   "Write the definitions again in six months and compare"
+  ],
+  "cover_notes": "A short, structured way to find out what a class thinks its core words mean. Strict word limits and pair edits turn vague ideas into sentences the whole room can compare."
+ }
+]

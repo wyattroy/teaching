@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workshop Library | Wyatt Roy</title>
+<meta name="description" content="97 design workshops with free slides, timings and a facilitator script.">
+<meta property="og:title" content="Workshop Library | Wyatt Roy">
+<meta property="og:description" content="97 design workshops with free slides, timings and a facilitator script.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23D2401C'/%3E%3Cpath d='M16 7v9l6 4' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{document.documentElement.dataset.mode=localStorage.getItem("wr-teaching-mode")==="learn"?"learn":"teach"}catch(e){document.documentElement.dataset.mode="teach"}</script>
+</head>
+<body data-root="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="">Workshop Library</a>
+    <nav class="nav" aria-label="Site">
+      <a href="series/">Series</a>
+      <a href="syllabuses/">Syllabuses</a>
+      <a href="my-class/">My class <span class="count" data-class-count hidden></span></a>
+    </nav>
+    <div class="mode" role="group" aria-label="Show workshops for">
+      <span class="mode-label">I want to</span>
+      <button type="button" data-mode-btn="teach">teach</button>
+      <button type="button" data-mode-btn="learn">learn</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap">
+<section class="hero">
+  <h1>Workshop Library</h1>
+  <p class="lede">97 hands-on design workshops by Wyatt Roy, most from courses at Wentworth Institute of
+  Technology and Harvard GSD. Every workshop comes with free slides, timings and a facilitator script,
+  and a way to try the workshop on your own.</p>
+  <p class="mode-note teach-only">Showing the facilitator's view. Switch to <b>learn</b> above to see what you can do alone.</p>
+  <p class="mode-note learn-only">Workshops you can do alone come first. Each page opens on how to try the workshop on your own.</p>
+</section>
+<div class="library" id="library">
+  <details class="filters" open>
+    <summary>Filters</summary>
+    <form class="filter-form" role="search" onsubmit="return false">
+      <label class="search"><span class="sr">Search workshops</span>
+        <input type="search" name="q" placeholder="Search: paper, interviews, failure…" autocomplete="off"></label>
+      <fieldset><legend>Time</legend><div class="chips"><label class="chip"><input type="checkbox" name="time" value="t5"><span>Under 5 min <small>4</small></span></label><label class="chip"><input type="checkbox" name="time" value="t15"><span>5–15 min <small>57</small></span></label><label class="chip"><input type="checkbox" name="time" value="t30"><span>15–30 min <small>20</small></span></label><label class="chip"><input type="checkbox" name="time" value="t60"><span>30–60 min <small>14</small></span></label><label class="chip"><input type="checkbox" name="time" value="long"><span>Over an hour <small>2</small></span></label></div></fieldset><fieldset><legend>Group size</legend><div class="chips"><label class="chip"><input type="checkbox" name="size" value="any"><span>Any size <small>51</small></span></label><label class="chip"><input type="checkbox" name="size" value="pairs"><span>Pairs <small>26</small></span></label><label class="chip"><input type="checkbox" name="size" value="small"><span>Small groups <small>9</small></span></label><label class="chip"><input type="checkbox" name="size" value="whole"><span>Whole class <small>17</small></span></label></div></fieldset><fieldset><legend>Solo or group</legend><div class="chips"><label class="chip"><input type="checkbox" name="alone" value="1"><span>Works alone <small>41</small></span></label><label class="chip"><input type="checkbox" name="alone" value="0"><span>Needs a group <small>56</small></span></label></div></fieldset><fieldset><legend>Materials</legend><div class="chips"><label class="chip"><input type="checkbox" name="mat" value="none"><span>Nothing <small>4</small></span></label><label class="chip"><input type="checkbox" name="mat" value="paper"><span>Paper and pen <small>60</small></span></label><label class="chip"><input type="checkbox" name="mat" value="bag"><span>Things from your bag <small>6</small></span></label><label class="chip"><input type="checkbox" name="mat" value="device"><span>Phone or laptop <small>53</small></span></label><label class="chip"><input type="checkbox" name="mat" value="print"><span>Printouts <small>5</small></span></label><label class="chip"><input type="checkbox" name="mat" value="supplies"><span>Other supplies <small>3</small></span></label></div></fieldset><fieldset><legend>Topic</legend><div class="chips"><label class="chip"><input type="checkbox" name="series" value="design-magic"><span>Design Magic <small>19</small></span></label><label class="chip"><input type="checkbox" name="series" value="info-arch"><span>Information Architecture <small>34</small></span></label><label class="chip"><input type="checkbox" name="series" value="mediums"><span>Mediums Proseminar <small>11</small></span></label><label class="chip"><input type="checkbox" name="series" value="work-for-yourself"><span>Work for Yourself <small>22</small></span></label><label class="chip"><input type="checkbox" name="series" value="ai-agents"><span>AI Agents Workshop <small>6</small></span></label><label class="chip"><input type="checkbox" name="series" value="standalone"><span>Standalone workshops <small>5</small></span></label></div></fieldset><fieldset><legend>Qualities</legend><div class="chips"><label class="chip"><input type="checkbox" name="tag" value="fun"><span>fun <small>18</small></span></label><label class="chip"><input type="checkbox" name="tag" value="playful-creative"><span>playful + creative <small>33</small></span></label><label class="chip"><input type="checkbox" name="tag" value="standalone"><span>standalone <small>60</small></span></label><label class="chip"><input type="checkbox" name="tag" value="serious"><span>serious <small>59</small></span></label><label class="chip"><input type="checkbox" name="tag" value="theoretical"><span>theoretical <small>6</small></span></label><label class="chip"><input type="checkbox" name="tag" value="five-minute"><span>five-minute <small>10</small></span></label></div></fieldset>
+      <button type="button" class="clear" data-clear hidden>Clear filters</button>
+    </form>
+  </details>
+  <section class="results" aria-label="Workshops">
+    <p class="result-count" aria-live="polite"><span data-shown>97</span> of 97 workshops</p>
+    <div class="grid" data-grid>
+<article class="card s-design-magic" data-slug="design-magic-01-name-tag-challenge" data-i="0" data-series="design-magic" data-time="t15" data-size="any" data-alone="1" data-mat="paper bag" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 1 of 22</p>
+  <h3><a href="w/design-magic-01-name-tag-challenge/">Name Tag Challenge</a></h3>
+  <p class="goal">Make a name tag that three people can read, from one sheet of paper and what&#x27;s in your bag.</p>
+  <p class="facts"><span>15 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-01-name-tag-challenge" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-02-fail-wall" data-i="1" data-series="design-magic" data-time="t15" data-size="pairs whole" data-alone="0" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 2 of 22</p>
+  <h3><a href="w/design-magic-02-fail-wall/">Fail Wall</a></h3>
+  <p class="goal">Make failure normal: share a design that failed, what you learned and how failing felt.</p>
+  <p class="facts"><span>10 min</span><span>Pairs, then whole class</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-02-fail-wall" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-03-critical-response-process" data-i="2" data-series="design-magic" data-time="t30" data-size="pairs" data-alone="0" data-mat="supplies" data-tag="serious standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 3 of 22</p>
+  <h3><a href="w/design-magic-03-critical-response-process/">Critical Response Process</a></h3>
+  <p class="goal">Give and get feedback with Liz Lerman&#x27;s Critical Response Process, so the maker stays in charge.</p>
+  <p class="facts"><span>20 min</span><span>Pairs</span><span>Pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-03-critical-response-process" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-04-define-design-art-craft" data-i="3" data-series="design-magic" data-time="t15" data-size="pairs whole" data-alone="0" data-mat="paper" data-tag="theoretical standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 4 of 22</p>
+  <h3><a href="w/design-magic-04-define-design-art-craft/">Define Design / Art / Craft</a></h3>
+  <p class="goal">Define design, art and craft in under six words each, then write a better definition with a partner.</p>
+  <p class="facts"><span>10 min</span><span>Whole class</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>theoretical</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-04-define-design-art-craft" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-05-exact-replica" data-i="4" data-series="design-magic" data-time="t30" data-size="any" data-alone="1" data-mat="paper bag device" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 5 of 22</p>
+  <h3><a href="w/design-magic-05-exact-replica/">Exact Replica</a></h3>
+  <p class="goal">Forge a paper object from your bag so exactly that no one can tell which is the original.</p>
+  <p class="facts"><span>20 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-05-exact-replica" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-06-crazy-chair" data-i="5" data-series="design-magic" data-time="t15" data-size="small" data-alone="0" data-mat="paper" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 6 of 22</p>
+  <h3><a href="w/design-magic-06-crazy-chair/">Crazy Chair</a></h3>
+  <p class="goal">Build on other people&#x27;s marks: a shape, then a line, then turn the drawing you&#x27;re handed into a chair.</p>
+  <p class="facts"><span>15 min</span><span>Table groups</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-06-crazy-chair" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-07-food-chair" data-i="6" data-series="design-magic" data-time="t15" data-size="any" data-alone="1" data-mat="paper bag" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 7 of 22</p>
+  <h3><a href="w/design-magic-07-food-chair/">Food Chair</a></h3>
+  <p class="goal">Draw a new chair inspired by a food, so anyone sitting in the chair would know what the food was.</p>
+  <p class="facts"><span>15 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-07-food-chair" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-08-favorite-app" data-i="7" data-series="design-magic" data-time="t15" data-size="any" data-alone="1" data-mat="paper device" data-tag="five-minute playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 8 of 22</p>
+  <h3><a href="w/design-magic-08-favorite-app/">Favorite App</a></h3>
+  <p class="goal">Draw your favorite app&#x27;s screen exactly, to notice how the app is designed.</p>
+  <p class="facts"><span>5 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>five-minute</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-08-favorite-app" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-09-homescreen-tour" data-i="8" data-series="design-magic" data-time="t15" data-size="pairs" data-alone="0" data-mat="device" data-tag="fun five-minute standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 9 of 22</p>
+  <h3><a href="w/design-magic-09-homescreen-tour/">Homescreen Tour</a></h3>
+  <p class="goal">Give a partner a tour of your phone&#x27;s homescreen, and notice how differently people design their own space.</p>
+  <p class="facts"><span>5 min</span><span>Pairs</span><span>Pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>five-minute</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-09-homescreen-tour" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-10-design-them-a-new-case" data-i="9" data-series="design-magic" data-time="t15" data-size="pairs" data-alone="0" data-mat="paper device" data-tag="playful-creative">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 10 of 22</p>
+  <h3><a href="w/design-magic-10-design-them-a-new-case/">Design Them a New Case</a></h3>
+  <p class="goal">Design a phone case for your partner from what the homescreen tour told you about your partner.</p>
+  <p class="facts"><span>10 min</span><span>Pairs</span><span>Pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li></ul>
+  <button type="button" class="add" data-add="design-magic-10-design-them-a-new-case" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-11-start-an-airline" data-i="10" data-series="design-magic" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 11 of 22</p>
+  <h3><a href="w/design-magic-11-start-an-airline/">Start an Airline</a></h3>
+  <p class="goal">Fold a paper plane, brand the plane as an airline, then fly the plane at the screen.</p>
+  <p class="facts"><span>15 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-11-start-an-airline" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-12-start-a-company" data-i="11" data-series="design-magic" data-time="t30" data-size="any" data-alone="1" data-mat="paper bag" data-tag="playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 12 of 22</p>
+  <h3><a href="w/design-magic-12-start-a-company/">Start a Company</a></h3>
+  <p class="goal">Design a competitor to an item in your bag, from two loves and two hates to the new company&#x27;s lobby.</p>
+  <p class="facts"><span>20 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-12-start-a-company" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-13-design-a-board-game" data-i="12" data-series="design-magic" data-time="t30" data-size="any" data-alone="1" data-mat="paper" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 13 of 22</p>
+  <h3><a href="w/design-magic-13-design-a-board-game/">Design a Board Game</a></h3>
+  <p class="goal">Design a board game in one sitting: an origami character, a board that isn&#x27;t square, a currency and a randomizer.</p>
+  <p class="facts"><span>30 min</span><span>Any size</span><span>Solo or group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-13-design-a-board-game" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-14-senses-unsensed" data-i="13" data-series="design-magic" data-time="t15" data-size="any" data-alone="1" data-mat="paper bag" data-tag="playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 14 of 22</p>
+  <h3><a href="w/design-magic-14-senses-unsensed/">Senses Unsensed</a></h3>
+  <p class="goal">Draw an object by touch alone with your eyes closed, then again while holding the object under the table.</p>
+  <p class="facts"><span>10 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-14-senses-unsensed" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-15-scentmap" data-i="14" data-series="design-magic" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="five-minute playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 15 of 22</p>
+  <h3><a href="w/design-magic-15-scentmap/">Scentmap</a></h3>
+  <p class="goal">List every smell here, in the hallways and on your way home, then ask whether you could find your way by smell.</p>
+  <p class="facts"><span>5 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>five-minute</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-15-scentmap" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-16-doors" data-i="15" data-series="design-magic" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="five-minute playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 16 of 22</p>
+  <h3><a href="w/design-magic-16-doors/">Doors</a></h3>
+  <p class="goal">Eyes closed, count the doors from outside to this room, say which way each swings, and draw the handles.</p>
+  <p class="facts"><span>5 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>five-minute</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-16-doors" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-17-360-view" data-i="16" data-series="design-magic" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="five-minute playful-creative standalone">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 17 of 22</p>
+  <h3><a href="w/design-magic-17-360-view/">360 View</a></h3>
+  <p class="goal">Draw the view behind you without turning around, then turn and see who was right.</p>
+  <p class="facts"><span>5 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>five-minute</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="design-magic-17-360-view" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-18-look-back-look-now-look-forward" data-i="17" data-series="design-magic" data-time="t15" data-size="any" data-alone="0" data-mat="paper" data-tag="serious">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 18 of 22</p>
+  <h3><a href="w/design-magic-18-look-back-look-now-look-forward/">Look Back / Look Now / Look Forward</a></h3>
+  <p class="goal">Close the semester by looking back at where you started, at where you are now and at where you&#x27;re going.</p>
+  <p class="facts"><span>15 min</span><span>Any size</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="design-magic-18-look-back-look-now-look-forward" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-design-magic" data-slug="design-magic-19-weekly-doodle-reflection" data-i="18" data-series="design-magic" data-time="t15" data-size="any" data-alone="1" data-mat="device" data-tag="five-minute">
+  <p class="kicker"><a href="series/design-magic/">Design Magic</a> · Workshop 19 of 22</p>
+  <h3><a href="w/design-magic-19-weekly-doodle-reflection/">Weekly Doodle Reflection</a></h3>
+  <p class="goal">Capture each week of class in one doodle and a short microblog post.</p>
+  <p class="facts"><span>5 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>five-minute</li></ul>
+  <button type="button" class="add" data-add="design-magic-19-weekly-doodle-reflection" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-01-journey-map" data-i="19" data-series="info-arch" data-time="t30" data-size="any" data-alone="0" data-mat="paper" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 1 of 34</p>
+  <h3><a href="w/info-arch-01-journey-map/">Journey Map</a></h3>
+  <p class="goal">Map how you got here in five circles, add one circle for where you want to go, then share the map.</p>
+  <p class="facts"><span>25 min</span><span>Any size</span><span>Solo + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-01-journey-map" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-02-our-contract" data-i="20" data-series="info-arch" data-time="t30" data-size="whole" data-alone="0" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 2 of 34</p>
+  <h3><a href="w/info-arch-02-our-contract/">Our Contract</a></h3>
+  <p class="goal">Agree on how the class will work together, then add the class&#x27;s own principles to the contract.</p>
+  <p class="facts"><span>20 min</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-02-our-contract" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-03-co-designed-rubric" data-i="21" data-series="info-arch" data-time="t15" data-size="whole" data-alone="0" data-mat="paper device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 3 of 34</p>
+  <h3><a href="w/info-arch-03-co-designed-rubric/">Co-designed Rubric</a></h3>
+  <p class="goal">Decide together how the work will be graded: half of the rubric shared, half designed by each person.</p>
+  <p class="facts"><span>15 min</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-03-co-designed-rubric" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-04-figma-101" data-i="22" data-series="info-arch" data-time="t30" data-size="any" data-alone="1" data-mat="device" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 4 of 34</p>
+  <h3><a href="w/info-arch-04-figma-101/">Figma 101</a></h3>
+  <p class="goal">Get started in Figma: make a frame, add shapes and text, and wireframe one screen of a site you love.</p>
+  <p class="facts"><span>30 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-04-figma-101" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-05-rubric-and-portfolio-share" data-i="23" data-series="info-arch" data-time="t60" data-size="whole" data-alone="0" data-mat="device" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 5 of 34</p>
+  <h3><a href="w/info-arch-05-rubric-and-portfolio-share/">Rubric and Portfolio Share</a></h3>
+  <p class="goal">Share your rubric and your published portfolio, and leave with ideas to revise both.</p>
+  <p class="facts"><span>40 min</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-05-rubric-and-portfolio-share" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-06-past-portfolios" data-i="24" data-series="info-arch" data-time="t15" data-size="any" data-alone="0" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 6 of 34</p>
+  <h3><a href="w/info-arch-06-past-portfolios/">Past Portfolios</a></h3>
+  <p class="goal">Study portfolios by past students to see what good looks like, and pick one idea for your own.</p>
+  <p class="facts"><span>10 min</span><span>Any size</span><span>Solo + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-06-past-portfolios" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-07-friend-audit" data-i="25" data-series="info-arch" data-time="t30" data-size="pairs" data-alone="0" data-mat="paper" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 7 of 34</p>
+  <h3><a href="w/info-arch-07-friend-audit/">Friend Audit (with Design Interviews 101)</a></h3>
+  <p class="goal">Learn three interview moves, then interview a partner about who they&#x27;d trust with their pet, and why.</p>
+  <p class="facts"><span>25 min</span><span>Pairs</span><span>Pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-07-friend-audit" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-08-unprofessional-vs-professional" data-i="26" data-series="info-arch" data-time="t15" data-size="any" data-alone="0" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 8 of 34</p>
+  <h3><a href="w/info-arch-08-unprofessional-vs-professional/">Unprofessional vs Professional</a></h3>
+  <p class="goal">Compare the least and most professional product pages for one item, and name what makes one more trustworthy.</p>
+  <p class="facts"><span>10 min</span><span>Any size</span><span>Solo + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-08-unprofessional-vs-professional" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-09-little-to-lot" data-i="27" data-series="info-arch" data-time="t30" data-size="pairs" data-alone="0" data-mat="paper bag device" data-tag="playful-creative standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 9 of 34</p>
+  <h3><a href="w/info-arch-09-little-to-lot/">Little to Lot</a></h3>
+  <p class="goal">Turn a small object from your bag into a plan and sketch for a whole website.</p>
+  <p class="facts"><span>20 min</span><span>Pairs</span><span>Pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-09-little-to-lot" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-10-service-as-product" data-i="28" data-series="info-arch" data-time="t15" data-size="pairs" data-alone="0" data-mat="paper device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 10 of 34</p>
+  <h3><a href="w/info-arch-10-service-as-product/">Service as Product</a></h3>
+  <p class="goal">See how a service you have to trust pitches itself, and decide which of the service&#x27;s claims you believe.</p>
+  <p class="facts"><span>10 min</span><span>Pairs</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-10-service-as-product" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-11-wireframes-review" data-i="29" data-series="info-arch" data-time="t30" data-size="whole" data-alone="0" data-mat="paper device" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 11 of 34</p>
+  <h3><a href="w/info-arch-11-wireframes-review/">Wireframes Review</a></h3>
+  <p class="goal">See everyone&#x27;s wireframes in one quick review, and pick one element to use in your own portfolio.</p>
+  <p class="facts"><span>20 min</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-11-wireframes-review" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-12-jobsheet-engine" data-i="30" data-series="info-arch" data-time="t30" data-size="any" data-alone="1" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 12 of 34</p>
+  <h3><a href="w/info-arch-12-jobsheet-engine/">Start Your Jobsheet Engine</a></h3>
+  <p class="goal">Set up a jobsheet and fill the jobsheet with five companies you want to work for.</p>
+  <p class="facts"><span>20 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-12-jobsheet-engine" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-13-partner-cover-letter" data-i="31" data-series="info-arch" data-time="t60" data-size="pairs" data-alone="0" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 13 of 34</p>
+  <h3><a href="w/info-arch-13-partner-cover-letter/">Partner Interview and Cover Letter</a></h3>
+  <p class="goal">Interview a partner like a designer, then write a cover letter that frames your partner as a Serious Person.</p>
+  <p class="facts"><span>40 min</span><span>Pairs</span><span>Pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-13-partner-cover-letter" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-14-resume-surgery" data-i="32" data-series="info-arch" data-time="t15" data-size="any" data-alone="0" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 14 of 34</p>
+  <h3><a href="w/info-arch-14-resume-surgery/">Resume Surgery</a></h3>
+  <p class="goal">See what a resume should and shouldn&#x27;t show, then edit your own resume until the resume has no typos.</p>
+  <p class="facts"><span>15 min</span><span>Any size</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-14-resume-surgery" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-15-youspam" data-i="33" data-series="info-arch" data-time="t30" data-size="any" data-alone="1" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 15 of 34</p>
+  <h3><a href="w/info-arch-15-youspam/">[youspam]</a></h3>
+  <p class="goal">Build a list of everyone you know, then write a three-sentence update to send to the whole list.</p>
+  <p class="facts"><span>20 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-15-youspam" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-16-cold-emails" data-i="34" data-series="info-arch" data-time="t15" data-size="any" data-alone="1" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 16 of 34</p>
+  <h3><a href="w/info-arch-16-cold-emails/">Cold Emails</a></h3>
+  <p class="goal">Write one short cold email that asks a designer you admire for 15 minutes of advice.</p>
+  <p class="facts"><span>10 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-16-cold-emails" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-17-human-centered-job-search" data-i="35" data-series="info-arch" data-time="t30" data-size="any" data-alone="1" data-mat="paper device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 17 of 34</p>
+  <h3><a href="w/info-arch-17-human-centered-job-search/">Human-centered Job Search</a></h3>
+  <p class="goal">Write and send one coffee-chat email to a person, instead of answering a job posting.</p>
+  <p class="facts"><span>25 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-17-human-centered-job-search" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-18-insight-gifts" data-i="36" data-series="info-arch" data-time="t30" data-size="any" data-alone="1" data-mat="paper device" data-tag="serious playful-creative">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 18 of 34</p>
+  <h3><a href="w/info-arch-18-insight-gifts/">Insight Gifts</a></h3>
+  <p class="goal">Come up with 2–3 gifts that show a dream company a real insight about its work.</p>
+  <p class="facts"><span>25 min</span><span>Any size</span><span>Solo or group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>playful + creative</li></ul>
+  <button type="button" class="add" data-add="info-arch-18-insight-gifts" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-19-cover-letter-melee" data-i="37" data-series="info-arch" data-time="t30" data-size="small" data-alone="0" data-mat="print" data-tag="fun serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 19 of 34</p>
+  <h3><a href="w/info-arch-19-cover-letter-melee/">Cover Letter Melee</a></h3>
+  <p class="goal">Play an overworked hiring manager and pick 3 letters from a packet in 15 minutes.</p>
+  <p class="facts"><span>20 min</span><span>Small groups</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-19-cover-letter-melee" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-20-critique-my-portfolio" data-i="38" data-series="info-arch" data-time="t15" data-size="whole" data-alone="0" data-mat="device" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 20 of 34</p>
+  <h3><a href="w/info-arch-20-critique-my-portfolio/">Critique My Portfolio</a></h3>
+  <p class="goal">Practice giving critique on the teacher&#x27;s own portfolio before critiquing each other.</p>
+  <p class="facts"><span>10 min</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-20-critique-my-portfolio" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-21-portfolio-crp-in-threes" data-i="39" data-series="info-arch" data-time="t60" data-size="small" data-alone="0" data-mat="device" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 21 of 34</p>
+  <h3><a href="w/info-arch-21-portfolio-crp-in-threes/">Portfolio CRP in Threes</a></h3>
+  <p class="goal">Run Liz Lerman&#x27;s Critical Response Process on each other&#x27;s portfolios in groups of three.</p>
+  <p class="facts"><span>40 min</span><span>Groups of 3</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-21-portfolio-crp-in-threes" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-22-incorporating-feedback" data-i="40" data-series="info-arch" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="five-minute serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 22 of 34</p>
+  <h3><a href="w/info-arch-22-incorporating-feedback/">Incorporating Feedback</a></h3>
+  <p class="goal">See how the teacher used the class&#x27;s feedback, then turn your own feedback into a list of changes.</p>
+  <p class="facts"><span>5 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>five-minute</li><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-22-incorporating-feedback" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-23-steal-like-a-designer" data-i="41" data-series="info-arch" data-time="t15" data-size="any" data-alone="1" data-mat="device" data-tag="playful-creative standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 23 of 34</p>
+  <h3><a href="w/info-arch-23-steal-like-a-designer/">Steal Like a Designer</a></h3>
+  <p class="goal">Collect references for your portfolio and save the best ones to Are.na.</p>
+  <p class="facts"><span>15 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-23-steal-like-a-designer" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-24-make-a-cup-of-tea" data-i="42" data-series="info-arch" data-time="t30" data-size="pairs" data-alone="0" data-mat="paper" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 24 of 34</p>
+  <h3><a href="w/info-arch-24-make-a-cup-of-tea/">Make a Cup of Tea</a></h3>
+  <p class="goal">Write instructions for making a cup of tea, and learn how exact you need to be with AI.</p>
+  <p class="facts"><span>20 min</span><span>Pairs</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-24-make-a-cup-of-tea" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-25-ux-experience-audit-field-trip" data-i="43" data-series="info-arch" data-time="t60" data-size="pairs" data-alone="0" data-mat="paper device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 25 of 34</p>
+  <h3><a href="w/info-arch-25-ux-experience-audit-field-trip/">UX Experience Audit field trip</a></h3>
+  <p class="goal">Audit the experience at a place nearby, then score the place on desirability, feasibility and viability.</p>
+  <p class="facts"><span>60 min</span><span>Pairs</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-25-ux-experience-audit-field-trip" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-26-sleep-survey-data-viz" data-i="44" data-series="info-arch" data-time="t60" data-size="any" data-alone="1" data-mat="paper device" data-tag="playful-creative standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 26 of 34</p>
+  <h3><a href="w/info-arch-26-sleep-survey-data-viz/">Sleep Survey Data Viz</a></h3>
+  <p class="goal">Turn the class&#x27;s sleep data into one graph and one poetic graphic, then present both.</p>
+  <p class="facts"><span>45 min</span><span>Any size</span><span>Solo or group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-26-sleep-survey-data-viz" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-27-dunkin-ux-audit" data-i="45" data-series="info-arch" data-time="t30" data-size="any" data-alone="1" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 27 of 34</p>
+  <h3><a href="w/info-arch-27-dunkin-ux-audit/">Dunkin&#x27; UX Audit</a></h3>
+  <p class="goal">Audit a nearby Dunkin&#x27;, or any nearby coffee shop, in 15 minutes and score the shop&#x27;s experience.</p>
+  <p class="facts"><span>30 min</span><span>Any size</span><span>Solo or group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-27-dunkin-ux-audit" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-28-share-out-with-card-suit-feedback" data-i="46" data-series="info-arch" data-time="t60" data-size="whole" data-alone="0" data-mat="paper device" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 28 of 34</p>
+  <h3><a href="w/info-arch-28-share-out-with-card-suit-feedback/">Share-out with Card-suit Feedback</a></h3>
+  <p class="goal">Show your work in 2 minutes, and give everyone else fast written feedback with card-suit symbols.</p>
+  <p class="facts"><span>45 min</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-28-share-out-with-card-suit-feedback" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-29-desk-crits" data-i="47" data-series="info-arch" data-time="t60" data-size="whole" data-alone="1" data-mat="paper" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 29 of 34</p>
+  <h3><a href="w/info-arch-29-desk-crits/">Desk Crits</a></h3>
+  <p class="goal">Get a short one-on-one critique, turn each note into an action, and show the teacher what changed.</p>
+  <p class="facts"><span>60 min</span><span>Whole class</span><span>One on one</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-29-desk-crits" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-30-toothbrush-interview-deep-dive" data-i="48" data-series="info-arch" data-time="t30" data-size="small" data-alone="0" data-mat="paper device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 30 of 34</p>
+  <h3><a href="w/info-arch-30-toothbrush-interview-deep-dive/">Toothbrush Interview Deep-dive</a></h3>
+  <p class="goal">Interview each other round robin about brushing your teeth, to find insights for a client brief.</p>
+  <p class="facts"><span>25 min</span><span>Groups of 3</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-30-toothbrush-interview-deep-dive" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-31-interview-synthesis" data-i="49" data-series="info-arch" data-time="t30" data-size="small" data-alone="0" data-mat="paper" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 31 of 34</p>
+  <h3><a href="w/info-arch-31-interview-synthesis/">Interview Synthesis</a></h3>
+  <p class="goal">Turn your interview notes into 3 insights for a client, each backed by a quote.</p>
+  <p class="facts"><span>25 min</span><span>Groups of 3</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-31-interview-synthesis" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-32-30-bad-ideas" data-i="50" data-series="info-arch" data-time="t60" data-size="small" data-alone="1" data-mat="paper" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 32 of 34</p>
+  <h3><a href="w/info-arch-32-30-bad-ideas/">30 Bad Ideas</a></h3>
+  <p class="goal">Sketch 30 bad ideas, star the best on desirability, feasibility and viability, and keep the top 2.</p>
+  <p class="facts"><span>45 min</span><span>Groups of 3</span><span>Solo or group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="info-arch-32-30-bad-ideas" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-33-semester-reflection-and-poll" data-i="51" data-series="info-arch" data-time="t15" data-size="whole" data-alone="0" data-mat="device" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 33 of 34</p>
+  <h3><a href="w/info-arch-33-semester-reflection-and-poll/">Semester Reflection and Poll</a></h3>
+  <p class="goal">Look back at everything the class covered, then answer a quick 1-to-10 poll about the semester.</p>
+  <p class="facts"><span>15 min</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-33-semester-reflection-and-poll" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-info-arch" data-slug="info-arch-34-final-crit-and-audience-choice" data-i="52" data-series="info-arch" data-time="t15" data-size="whole" data-alone="0" data-mat="device" data-tag="serious">
+  <p class="kicker"><a href="series/info-arch/">Information Architecture</a> · Workshop 34 of 34</p>
+  <h3><a href="w/info-arch-34-final-crit-and-audience-choice/">Final Crit and Audience Choice</a></h3>
+  <p class="goal">Present finished work in 3 minutes, take 3 minutes of feedback from guest critics, and vote for a favorite.</p>
+  <p class="facts"><span>6 min each</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="info-arch-34-final-crit-and-audience-choice" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-01-how-to-read-readings" data-i="53" data-series="mediums" data-time="t15" data-size="pairs whole" data-alone="0" data-mat="paper device print" data-tag="theoretical playful-creative standalone">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 1 of 29</p>
+  <h3><a href="w/mediums-01-how-to-read-readings/">How to Read Readings</a></h3>
+  <p class="goal">Get into a hard text together: word snippets, eyes-closed reactions, then a dictionary of your own.</p>
+  <p class="facts"><span>15 min</span><span>Whole class</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>theoretical</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="mediums-01-how-to-read-readings" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-02-hot-takes-wall" data-i="54" data-series="mediums" data-time="t15" data-size="small" data-alone="0" data-mat="paper" data-tag="fun standalone">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 2 of 29</p>
+  <h3><a href="w/mediums-02-hot-takes-wall/">Hot Takes Wall</a></h3>
+  <p class="goal">Post your boldest opinion with no name on the note, then argue about one hot take in small groups.</p>
+  <p class="facts"><span>15 min</span><span>Small groups</span><span>Solo + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="mediums-02-hot-takes-wall" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-04-questions-to-debate" data-i="55" data-series="mediums" data-time="t30" data-size="pairs" data-alone="0" data-mat="device" data-tag="theoretical fun standalone">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 4 of 29</p>
+  <h3><a href="w/mediums-04-questions-to-debate/">Questions to Debate 1:1</a></h3>
+  <p class="goal">Argue about ten big questions from a hard reading, one minute each, with a new partner every time.</p>
+  <p class="facts"><span>20 min</span><span>Pairs</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>theoretical</li><li>fun</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="mediums-04-questions-to-debate" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-05-map-vs-territory" data-i="56" data-series="mediums" data-time="t15" data-size="any" data-alone="0" data-mat="paper" data-tag="theoretical playful-creative standalone">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 5 of 29</p>
+  <h3><a href="w/mediums-05-map-vs-territory/">Map vs Territory</a></h3>
+  <p class="goal">Draw a map of your home, then ask how the map differs from the real place and whether the feelings match.</p>
+  <p class="facts"><span>15 min</span><span>Any size</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>theoretical</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="mediums-05-map-vs-territory" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-06-reignite-the-spark" data-i="57" data-series="mediums" data-time="t15" data-size="any" data-alone="1" data-mat="paper print" data-tag="playful-creative standalone">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 6 of 29</p>
+  <h3><a href="w/mediums-06-reignite-the-spark/">Reignite the Spark of Production</a></h3>
+  <p class="goal">Design a 3D-printed object that feels dangerous, valuable and high-stakes to make.</p>
+  <p class="facts"><span>10 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="mediums-06-reignite-the-spark" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-07-tonight-with-your-grandparents" data-i="58" data-series="mediums" data-time="t15" data-size="any" data-alone="0" data-mat="paper" data-tag="five-minute serious standalone">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 7 of 29</p>
+  <h3><a href="w/mediums-07-tonight-with-your-grandparents/">Tonight with Your Grandparents</a></h3>
+  <p class="goal">List three things you&#x27;d do if your grandparents were alive just for tonight, then three if they&#x27;d never die.</p>
+  <p class="facts"><span>5 min</span><span>Any size</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>five-minute</li><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="mediums-07-tonight-with-your-grandparents" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-08-photo-vs-scan-vs-original" data-i="59" data-series="mediums" data-time="t15" data-size="pairs" data-alone="0" data-mat="device" data-tag="playful-creative theoretical standalone">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 8 of 29</p>
+  <h3><a href="w/mediums-08-photo-vs-scan-vs-original/">Photo vs Scan vs Original</a></h3>
+  <p class="goal">Compare a real face, a photo and a 3D scan of a partner, then list how the three versions match and differ.</p>
+  <p class="facts"><span>15 min</span><span>Pairs</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li><li>theoretical</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="mediums-08-photo-vs-scan-vs-original" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-10-find-a-flower" data-i="60" data-series="mediums" data-time="t15" data-size="any" data-alone="1" data-mat="supplies" data-tag="playful-creative">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 10 of 29</p>
+  <h3><a href="w/mediums-10-find-a-flower/">Find a Flower</a></h3>
+  <p class="goal">Pick a weed on the walk to a museum, then find the model in the collection closest to your weed.</p>
+  <p class="facts"><span>10 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li></ul>
+  <button type="button" class="add" data-add="mediums-10-find-a-flower" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-14-flash-film-fest" data-i="61" data-series="mediums" data-time="long" data-size="pairs" data-alone="0" data-mat="device" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 14 of 29</p>
+  <h3><a href="w/mediums-14-flash-film-fest/">Flash Film Fest</a></h3>
+  <p class="goal">Make a 65-second film about one artwork in the spirit of Ways of Seeing, then screen every film and vote.</p>
+  <p class="facts"><span>3.5 hours</span><span>Pairs</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="mediums-14-flash-film-fest" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-15-weekly-pin-ups" data-i="62" data-series="mediums" data-time="t60" data-size="whole" data-alone="0" data-mat="device print" data-tag="serious">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 15 of 29</p>
+  <h3><a href="w/mediums-15-weekly-pin-ups/">Weekly Pin-ups</a></h3>
+  <p class="goal">Bring your own design work to the class for critique, with no slides: the work has to speak for itself.</p>
+  <p class="facts"><span>35 min per pin-up</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="mediums-15-weekly-pin-ups" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-mediums" data-slug="mediums-16-define-mediums" data-i="63" data-series="mediums" data-time="t15" data-size="pairs whole" data-alone="0" data-mat="paper" data-tag="theoretical standalone">
+  <p class="kicker"><a href="series/mediums/">Mediums Proseminar</a> · Workshop 16 of 29</p>
+  <h3><a href="w/mediums-16-define-mediums/">Define Mediums</a></h3>
+  <p class="goal">Define design, mediums and the proseminar in a few words: alone, then in pairs, then as a whole class.</p>
+  <p class="facts"><span>15 min</span><span>Whole class</span><span>Solo, pairs, group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>theoretical</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="mediums-16-define-mediums" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-01-what-might-you-do" data-i="64" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="1" data-mat="paper device" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 1 of 22</p>
+  <h3><a href="w/work-for-yourself-01-what-might-you-do/">What Might You Do?</a></h3>
+  <p class="goal">List what you might do for money, and find which ideas sit in your zone of genius.</p>
+  <p class="facts"><span>5 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-01-what-might-you-do" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-02-energy-audit" data-i="65" data-series="work-for-yourself" data-time="t15" data-size="pairs" data-alone="0" data-mat="paper" data-tag="serious standalone">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 2 of 22</p>
+  <h3><a href="w/work-for-yourself-02-energy-audit/">Energy Audit</a></h3>
+  <p class="goal">Notice which work gives you energy and which drains it, then share what you learned.</p>
+  <p class="facts"><span>10 min</span><span>Pairs</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-02-energy-audit" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-03-job-audit" data-i="66" data-series="work-for-yourself" data-time="t15" data-size="pairs" data-alone="0" data-mat="paper" data-tag="serious standalone">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 3 of 22</p>
+  <h3><a href="w/work-for-yourself-03-job-audit/">Job Audit</a></h3>
+  <p class="goal">List ten years of paid and free work, then spot two ways to earn and one trap.</p>
+  <p class="facts"><span>10 min</span><span>Pairs</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-03-job-audit" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-04-setting-your-rate" data-i="67" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 4 of 22</p>
+  <h3><a href="w/work-for-yourself-04-setting-your-rate/">Setting Your Rate</a></h3>
+  <p class="goal">Weigh hourly against project pricing, retainers, pass-through costs and discounts.</p>
+  <p class="facts"><span>8 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-04-setting-your-rate" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-05-name-your-target" data-i="68" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 5 of 22</p>
+  <h3><a href="w/work-for-yourself-05-name-your-target/">Name Your Target</a></h3>
+  <p class="goal">Work out the monthly income you need, from a year of what you actually spend.</p>
+  <p class="facts"><span>6 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-05-name-your-target" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-06-estimate-project-timeline" data-i="69" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 6 of 22</p>
+  <h3><a href="w/work-for-yourself-06-estimate-project-timeline/">Estimate Project Timeline</a></h3>
+  <p class="goal">Find the hourly wage that would let one project every three months cover your target.</p>
+  <p class="facts"><span>6 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-06-estimate-project-timeline" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-07-competitor-audit" data-i="70" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="1" data-mat="paper device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 7 of 22</p>
+  <h3><a href="w/work-for-yourself-07-competitor-audit/">Competitor Audit</a></h3>
+  <p class="goal">Find the top price for work like yours, then double the price to set your hourly rate.</p>
+  <p class="facts"><span>8 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-07-competitor-audit" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-08-finding-gigs" data-i="71" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="0" data-mat="none device" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 8 of 22</p>
+  <h3><a href="w/work-for-yourself-08-finding-gigs/">Finding Gigs</a></h3>
+  <p class="goal">Learn how gigs find you: steady outreach, a regular update email and a current website.</p>
+  <p class="facts"><span>6 min</span><span>Any size</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-08-finding-gigs" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-09-start-your-engine" data-i="72" data-series="work-for-yourself" data-time="t15" data-size="pairs" data-alone="0" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 9 of 22</p>
+  <h3><a href="w/work-for-yourself-09-start-your-engine/">Start Your Engine</a></h3>
+  <p class="goal">Draft an outreach email with the 90/9/1 rule and get feedback from your partner.</p>
+  <p class="facts"><span>10 min</span><span>Pairs</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-09-start-your-engine" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-10-build-your-youspam-list" data-i="73" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="1" data-mat="device" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 10 of 22</p>
+  <h3><a href="w/work-for-yourself-10-build-your-youspam-list/">Build Your [you]spam List</a></h3>
+  <p class="goal">Start a list of everyone who should hear about your work.</p>
+  <p class="facts"><span>10 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-10-build-your-youspam-list" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-11-managing-clients" data-i="74" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 11 of 22</p>
+  <h3><a href="w/work-for-yourself-11-managing-clients/">Managing Clients</a></h3>
+  <p class="goal">Learn six habits for working well with clients, like replying within 24 hours.</p>
+  <p class="facts"><span>7 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-11-managing-clients" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-12-managing-expectations" data-i="75" data-series="work-for-yourself" data-time="t15" data-size="pairs" data-alone="0" data-mat="paper" data-tag="five-minute serious standalone">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 12 of 22</p>
+  <h3><a href="w/work-for-yourself-12-managing-expectations/">Managing Expectations</a></h3>
+  <p class="goal">Pitch your whole process to a partner in one minute, then hear what&#x27;s still unclear.</p>
+  <p class="facts"><span>5 min</span><span>Pairs</span><span>Pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>five-minute</li><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-12-managing-expectations" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-13-contracts" data-i="76" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="1" data-mat="paper device" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 13 of 22</p>
+  <h3><a href="w/work-for-yourself-13-contracts/">Contracts</a></h3>
+  <p class="goal">Learn what a simple contract is for, and start a contract template of your own.</p>
+  <p class="facts"><span>7 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-13-contracts" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-14-write-a-contract" data-i="77" data-series="work-for-yourself" data-time="t15" data-size="pairs" data-alone="0" data-mat="paper device" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 14 of 22</p>
+  <h3><a href="w/work-for-yourself-14-write-a-contract/">Write a Contract</a></h3>
+  <p class="goal">Write a short contract to hire your partner, and learn which details a contract needs.</p>
+  <p class="facts"><span>8 min</span><span>Pairs</span><span>Pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-14-write-a-contract" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-15-usa-taxes" data-i="78" data-series="work-for-yourself" data-time="t15" data-size="any" data-alone="0" data-mat="none" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 15 of 22</p>
+  <h3><a href="w/work-for-yourself-15-usa-taxes/">USA Taxes</a></h3>
+  <p class="goal">Learn the basics of freelance taxes in the US.</p>
+  <p class="facts"><span>6 min</span><span>Any size</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-15-usa-taxes" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-16-credit-card-audit" data-i="79" data-series="work-for-yourself" data-time="t15" data-size="pairs" data-alone="0" data-mat="paper device" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 16 of 22</p>
+  <h3><a href="w/work-for-yourself-16-credit-card-audit/">Credit Card Audit</a></h3>
+  <p class="goal">Find the business costs in your card spending, then swap tax tips with a partner.</p>
+  <p class="facts"><span>5 min</span><span>Pairs</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-16-credit-card-audit" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-17-warnings" data-i="80" data-series="work-for-yourself" data-time="t5" data-size="any" data-alone="0" data-mat="none" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 17 of 22</p>
+  <h3><a href="w/work-for-yourself-17-warnings/">Warnings</a></h3>
+  <p class="goal">Hear the risks: working alone, too much free time, too much travel, and saving for slow months.</p>
+  <p class="facts"><span>4 min</span><span>Any size</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-17-warnings" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-18-next-steps" data-i="81" data-series="work-for-yourself" data-time="t5" data-size="any" data-alone="1" data-mat="paper" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 18 of 22</p>
+  <h3><a href="w/work-for-yourself-18-next-steps/">Next Steps</a></h3>
+  <p class="goal">Leave with four next steps for starting your freelance practice, each with a date.</p>
+  <p class="facts"><span>4 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-18-next-steps" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-19-dancing-with-fears" data-i="82" data-series="work-for-yourself" data-time="t5" data-size="any" data-alone="0" data-mat="none" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 19 of 22</p>
+  <h3><a href="w/work-for-yourself-19-dancing-with-fears/">Dancing with Fears</a></h3>
+  <p class="goal">Name the fears that come with working for yourself, and see how many people share the same fears.</p>
+  <p class="facts"><span>4 min</span><span>Any size</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-19-dancing-with-fears" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-20-fear-inventory" data-i="83" data-series="work-for-yourself" data-time="t15" data-size="pairs" data-alone="0" data-mat="paper" data-tag="serious">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 20 of 22</p>
+  <h3><a href="w/work-for-yourself-20-fear-inventory/">Fear Inventory</a></h3>
+  <p class="goal">List every fear you have about starting a freelance practice, then talk the fears through with a partner.</p>
+  <p class="facts"><span>5 min</span><span>Pairs</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-20-fear-inventory" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-21-fear-dance" data-i="84" data-series="work-for-yourself" data-time="t5" data-size="any" data-alone="0" data-mat="supplies" data-tag="fun five-minute standalone">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 21 of 22</p>
+  <h3><a href="w/work-for-yourself-21-fear-dance/">Fear Dance</a></h3>
+  <p class="goal">Stand up, shake off your fears and breathe out.</p>
+  <p class="facts"><span>3 min</span><span>Any size</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>five-minute</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-21-fear-dance" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-work-for-yourself" data-slug="work-for-yourself-22-find-your-dap" data-i="85" data-series="work-for-yourself" data-time="t15" data-size="pairs" data-alone="0" data-mat="paper" data-tag="serious playful-creative">
+  <p class="kicker"><a href="series/work-for-yourself/">Work for Yourself</a> · Workshop 22 of 22</p>
+  <h3><a href="w/work-for-yourself-22-find-your-dap/">Find Your DAP</a></h3>
+  <p class="goal">Set a do-anything price for a job you don&#x27;t want, and say the price to a partner playing the client.</p>
+  <p class="facts"><span>5 min</span><span>Pairs</span><span>Solo + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>playful + creative</li></ul>
+  <button type="button" class="add" data-add="work-for-yourself-22-find-your-dap" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-ai-agents" data-slug="ai-agents-01-how-should-you-use-ai" data-i="86" data-series="ai-agents" data-time="t15" data-size="any" data-alone="1" data-mat="device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/ai-agents/">AI Agents Workshop</a> · Workshop 1 of 6</p>
+  <h3><a href="w/ai-agents-01-how-should-you-use-ai/">How Should You Use AI?</a></h3>
+  <p class="goal">See what&#x27;s been made with AI and decide where AI actually helps you.</p>
+  <p class="facts"><span>15 min</span><span>Any size</span><span>Solo or group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="ai-agents-01-how-should-you-use-ai" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-ai-agents" data-slug="ai-agents-02-brainstorm-3-5-ideas" data-i="87" data-series="ai-agents" data-time="t15" data-size="any" data-alone="1" data-mat="paper" data-tag="playful-creative">
+  <p class="kicker"><a href="series/ai-agents/">AI Agents Workshop</a> · Workshop 2 of 6</p>
+  <h3><a href="w/ai-agents-02-brainstorm-3-5-ideas/">Brainstorm 3–5 Ideas</a></h3>
+  <p class="goal">List 3–5 things you care about making with AI.</p>
+  <p class="facts"><span>10 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li></ul>
+  <button type="button" class="add" data-add="ai-agents-02-brainstorm-3-5-ideas" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-ai-agents" data-slug="ai-agents-03-10-claude-commandments" data-i="88" data-series="ai-agents" data-time="t15" data-size="any" data-alone="1" data-mat="paper device" data-tag="serious standalone">
+  <p class="kicker"><a href="series/ai-agents/">AI Agents Workshop</a> · Workshop 3 of 6</p>
+  <h3><a href="w/ai-agents-03-10-claude-commandments/">10 Claude Commandments</a></h3>
+  <p class="goal">Learn ten prompts that start a project well and keep your work with Claude on track.</p>
+  <p class="facts"><span>10 min</span><span>Any size</span><span>Solo or group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="ai-agents-03-10-claude-commandments" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-ai-agents" data-slug="ai-agents-04-build-with-ai-cowork-artifacts" data-i="89" data-series="ai-agents" data-time="t60" data-size="any" data-alone="1" data-mat="device" data-tag="playful-creative standalone">
+  <p class="kicker"><a href="series/ai-agents/">AI Agents Workshop</a> · Workshop 4 of 6</p>
+  <h3><a href="w/ai-agents-04-build-with-ai-cowork-artifacts/">Build with AI: Cowork + Artifacts</a></h3>
+  <p class="goal">Build one thing you care about with Claude Cowork and Artifacts.</p>
+  <p class="facts"><span>60 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="ai-agents-04-build-with-ai-cowork-artifacts" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-ai-agents" data-slug="ai-agents-05-iterate-with-ai" data-i="90" data-series="ai-agents" data-time="t15" data-size="any" data-alone="1" data-mat="paper device" data-tag="serious">
+  <p class="kicker"><a href="series/ai-agents/">AI Agents Workshop</a> · Workshop 5 of 6</p>
+  <h3><a href="w/ai-agents-05-iterate-with-ai/">Iterate with AI</a></h3>
+  <p class="goal">Improve what you built by testing the build and asking for changes.</p>
+  <p class="facts"><span>15 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li></ul>
+  <button type="button" class="add" data-add="ai-agents-05-iterate-with-ai" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-ai-agents" data-slug="ai-agents-06-share-and-final-tips" data-i="91" data-series="ai-agents" data-time="t15" data-size="whole" data-alone="0" data-mat="paper device" data-tag="fun">
+  <p class="kicker"><a href="series/ai-agents/">AI Agents Workshop</a> · Workshop 6 of 6</p>
+  <h3><a href="w/ai-agents-06-share-and-final-tips/">Share + Final Tips</a></h3>
+  <p class="goal">Show what you made and leave with a few emotional tips for keeping going.</p>
+  <p class="facts"><span>10 min</span><span>Whole class</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li></ul>
+  <button type="button" class="add" data-add="ai-agents-06-share-and-final-tips" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-standalone" data-slug="other-01-failure-by-design" data-i="92" data-series="standalone" data-time="t60" data-size="pairs whole" data-alone="0" data-mat="paper device" data-tag="serious playful-creative standalone">
+  <p class="kicker"><a href="series/standalone/">Standalone workshops</a> · Standalone</p>
+  <h3><a href="w/other-01-failure-by-design/">Failure by Design</a></h3>
+  <p class="goal">Rethink failure: name three of your own fails, then help a partner get unstuck.</p>
+  <p class="facts"><span>45 min</span><span>About 100, in pairs</span><span>Pairs + group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>serious</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="other-01-failure-by-design" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-standalone" data-slug="other-02-wtf-just-happened" data-i="93" data-series="standalone" data-time="t60" data-size="pairs whole" data-alone="0" data-mat="paper print" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/standalone/">Standalone workshops</a> · Standalone</p>
+  <h3><a href="w/other-02-wtf-just-happened/">WTF Just Happened</a></h3>
+  <p class="goal">Reflect on a semester with a Year Passport, a pipe cleaner sculpture and one word from a partner.</p>
+  <p class="facts"><span>60 min</span><span>Whole group</span><span>Group + pairs</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="other-02-wtf-just-happened" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-standalone" data-slug="other-03-how-to-dance-alone" data-i="94" data-series="standalone" data-time="t60" data-size="any" data-alone="1" data-mat="paper" data-tag="fun playful-creative standalone">
+  <p class="kicker"><a href="series/standalone/">Standalone workshops</a> · Standalone</p>
+  <h3><a href="w/other-03-how-to-dance-alone/">How To Dance Alone</a></h3>
+  <p class="goal">Dance freely on your own, guided from warm-up to release.</p>
+  <p class="facts"><span>45 min</span><span>Any size</span><span>Solo</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="other-03-how-to-dance-alone" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-standalone" data-slug="other-04-tonos-art-and-music" data-i="95" data-series="standalone" data-time="t60" data-size="small" data-alone="0" data-mat="device" data-tag="playful-creative standalone">
+  <p class="kicker"><a href="series/standalone/">Standalone workshops</a> · Standalone</p>
+  <h3><a href="w/other-04-tonos-art-and-music/">Tonos Art + Music</a></h3>
+  <p class="goal">Look closely at two artworks, sit in a minute of silence, react with music, then share in small groups.</p>
+  <p class="facts"><span>55 min</span><span>Breakouts of 3</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>playful + creative</li><li>standalone</li></ul>
+  <button type="button" class="add" data-add="other-04-tonos-art-and-music" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+<article class="card s-standalone" data-slug="other-05-music-video-week" data-i="96" data-series="standalone" data-time="long" data-size="small" data-alone="0" data-mat="device" data-tag="fun playful-creative">
+  <p class="kicker"><a href="series/standalone/">Standalone workshops</a> · Standalone</p>
+  <h3><a href="w/other-05-music-video-week/">Music Video Week</a></h3>
+  <p class="goal">Plan, shoot and edit a music video, then screen the videos at a cinema night.</p>
+  <p class="facts"><span>3 days</span><span>Small groups</span><span>Group</span></p>
+  <p class="needs-group">Needs a group</p>
+  <ul class="tags"><li>fun</li><li>playful + creative</li></ul>
+  <button type="button" class="add" data-add="other-05-music-video-week" aria-pressed="false"><span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>
+</article>
+    </div>
+    <p class="empty" data-empty hidden>No workshop matches all of these. Try removing a filter.</p>
+  </section>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Workshops by <a href="https://wyattroy.com">Wyatt Roy</a>. Slides and text are shared under
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a>: use and adapt them with credit, not for profit,
+    and share your version the same way.</p>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+ {
+  "slug": "design-magic",
+  "name": "Design Magic",
+  "where": "Wentworth Institute of Technology, fall 2026",
+  "desc": "Opening workshops from Design Magic, a first-year design course at Wentworth. Each one is a short, hands-on challenge that starts class for a room of about 120 students, with paper, the things in their bags and a timer."
+ },
+ {
+  "slug": "info-arch",
+  "name": "Information Architecture",
+  "where": "Wentworth Institute of Technology, fall 2026",
+  "desc": "Workshops from Information Architecture, a course on professional practice for designers. They move from interviews and portfolios to job searching, user research and data visualization, and build toward an insight gift for a company students want to work for."
+ },
+ {
+  "slug": "mediums",
+  "name": "Mediums Proseminar",
+  "where": "Harvard Graduate School of Design, fall 2025",
+  "desc": "Workshops from the Mediums Proseminar, a seminar on the materials and media of design. Short exercises help a class read theory together; longer sessions turn ideas into things, like a one-day film festival."
+ },
+ {
+  "slug": "work-for-yourself",
+  "name": "Work for Yourself",
+  "where": "Harvard Graduate School of Design, spring 2025",
+  "desc": "One evening on starting a freelance design practice, from choosing what to offer to setting a price, finding work and facing the fears. The parts run in order, and each one also works on its own."
+ },
+ {
+  "slug": "ai-agents",
+  "name": "AI Agents Workshop",
+  "where": "Harvard Graduate School of Design, October 2026",
+  "desc": "A hands-on session on working with AI agents to make things you care about: what to use them for, ten ground rules, and a first project taken from idea to shared result."
+ },
+ {
+  "slug": "standalone",
+  "name": "Standalone workshops",
+  "where": "Classes, camps and community sessions",
+  "desc": "One-off workshops from other settings: a guest session on failure, an end-of-semester reflection, a dance workshop at a camp, an online art and music session, and a three-day music video class. Each one stands alone."
+ }
+]

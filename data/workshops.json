@@ -1,0 +1,4289 @@
+[
+ {
+  "slug": "design-magic-01-name-tag-challenge",
+  "name": "Name Tag Challenge",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 1,
+  "of": 22,
+  "goal": "Make a name tag that three people can read, from one sheet of paper and what's in your bag.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "One sheet of paper per person, plus whatever people already have with them. Nothing else.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Design the craziest name tag you can",
+    "time": "12:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Can three people read your name?",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-01-name-tag-challenge.pptx",
+  "pdf": "decks/design-magic-01-name-tag-challenge.pdf"
+ },
+ {
+  "slug": "design-magic-02-fail-wall",
+  "name": "Fail Wall",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 2,
+  "of": 22,
+  "goal": "Make failure normal: share a design that failed, what you learned and how failing felt.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Pairs, then whole class",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "A phone or laptop for everyone, and a shared online board such as Padlet that the whole class can post to.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Failure is an important part of design",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What was your most recent fail?",
+    "time": "3:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Add your fail to the Fail Wall",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Comment on three fails that hit you hard",
+    "time": "2:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/design-magic-02-fail-wall.pptx",
+  "pdf": "decks/design-magic-02-fail-wall.pdf"
+ },
+ {
+  "slug": "design-magic-03-critical-response-process",
+  "name": "Critical Response Process",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 3,
+  "of": 22,
+  "goal": "Give and get feedback with Liz Lerman's Critical Response Process, so the maker stays in charge.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Pairs",
+  "mode": "Pairs",
+  "alone": false,
+  "materials": "One thing each person has made, such as a sketch, a model or a photo of a project.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Give feedback with SLANG",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Run SLANG on your partner's work",
+    "time": "7:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Swap roles and run SLANG again",
+    "time": "7:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "How did feedback feel with the maker in charge?",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-03-critical-response-process.pptx",
+  "pdf": "decks/design-magic-03-critical-response-process.pdf"
+ },
+ {
+  "slug": "design-magic-04-define-design-art-craft",
+  "name": "Define Design / Art / Craft",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 4,
+  "of": 22,
+  "goal": "Define design, art and craft in under six words each, then write a better definition with a partner.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Whole class",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "Paper and a pen for everyone, and a live poll such as Slido where pairs post their definitions.",
+  "tags": [
+   "theoretical",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Define design in under six words",
+    "time": "3:00",
+    "who": "Alone, then pairs"
+   },
+   {
+    "type": "you",
+    "title": "Define art in under six words",
+    "time": "2:30",
+    "who": "Alone, then pairs"
+   },
+   {
+    "type": "you",
+    "title": "Define craft in under six words",
+    "time": "2:30",
+    "who": "Alone, then pairs"
+   },
+   {
+    "type": "share",
+    "title": "Where do design, art and craft overlap?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-04-define-design-art-craft.pptx",
+  "pdf": "decks/design-magic-04-define-design-art-craft.pdf"
+ },
+ {
+  "slug": "design-magic-05-exact-replica",
+  "name": "Exact Replica",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 5,
+  "of": 22,
+  "goal": "Forge a paper object from your bag so exactly that no one can tell which is the original.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A piece of paper from each person's bag, plus scissors and pens, and a shared online board for photos.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Make an exact replica of a paper from your bag",
+    "time": "15:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What did you notice from looking deeply?",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "Which replica fooled the room?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-05-exact-replica.pptx",
+  "pdf": "decks/design-magic-05-exact-replica.pdf"
+ },
+ {
+  "slug": "design-magic-06-crazy-chair",
+  "name": "Crazy Chair",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 6,
+  "of": 22,
+  "goal": "Build on other people's marks: a shape, then a line, then turn the drawing you're handed into a chair.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Table groups",
+  "mode": "Group",
+  "alone": false,
+  "materials": "A sheet of paper and a pen for everyone.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Draw a shape on your paper",
+    "time": "1:00",
+    "who": "Table groups"
+   },
+   {
+    "type": "you",
+    "title": "Add one line to the new paper",
+    "time": "1:00",
+    "who": "Table groups"
+   },
+   {
+    "type": "you",
+    "title": "Turn the drawing into a chair",
+    "time": "10:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Which chair wins?",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-06-crazy-chair.pptx",
+  "pdf": "decks/design-magic-06-crazy-chair.pdf"
+ },
+ {
+  "slug": "design-magic-07-food-chair",
+  "name": "Food Chair",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 7,
+  "of": 22,
+  "goal": "Draw a new chair inspired by a food, so anyone sitting in the chair would know what the food was.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A food for each person to look at, such as a snack from their bag, plus paper and a pen.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Put a food in front of you",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Draw a new chair inspired by the food",
+    "time": "10:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Can the room guess the food behind each chair?",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-07-food-chair.pptx",
+  "pdf": "decks/design-magic-07-food-chair.pdf"
+ },
+ {
+  "slug": "design-magic-08-favorite-app",
+  "name": "Favorite App",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 8,
+  "of": 22,
+  "goal": "Draw your favorite app's screen exactly, to notice how the app is designed.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A phone, paper and a pen for everyone.",
+  "tags": [
+   "five-minute",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Draw your favorite app's screen exactly",
+    "time": "4:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What did you notice about the app's design?",
+    "time": "1:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/design-magic-08-favorite-app.pptx",
+  "pdf": "decks/design-magic-08-favorite-app.pdf"
+ },
+ {
+  "slug": "design-magic-09-homescreen-tour",
+  "name": "Homescreen Tour",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 9,
+  "of": 22,
+  "goal": "Give a partner a tour of your phone's homescreen, and notice how differently people design their own space.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Pairs",
+  "mode": "Pairs",
+  "alone": false,
+  "materials": "A phone for everyone.",
+  "tags": [
+   "fun",
+   "five-minute",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Give your partner a tour of your homescreen",
+    "time": "2:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Swap and tour your partner's homescreen",
+    "time": "2:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "Which homescreen choice surprised you?",
+    "time": "1:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-09-homescreen-tour.pptx",
+  "pdf": "decks/design-magic-09-homescreen-tour.pdf"
+ },
+ {
+  "slug": "design-magic-10-design-them-a-new-case",
+  "name": "Design Them a New Case",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 10,
+  "of": 22,
+  "goal": "Design a phone case for your partner from what the homescreen tour told you about your partner.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Pairs",
+  "mode": "Pairs",
+  "alone": false,
+  "materials": "Paper and pens for everyone, and a shared online board where people post their drawings.",
+  "tags": [
+   "playful + creative"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Draw your partner a new phone case",
+    "time": "7:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Would your partner carry the new case?",
+    "time": "3:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/design-magic-10-design-them-a-new-case.pptx",
+  "pdf": "decks/design-magic-10-design-them-a-new-case.pdf"
+ },
+ {
+  "slug": "design-magic-11-start-an-airline",
+  "name": "Start an Airline",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 11,
+  "of": 22,
+  "goal": "Fold a paper plane, brand the plane as an airline, then fly the plane at the screen.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A sheet of paper and a pen for everyone.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Fold a paper plane",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Invent your airline's name",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Draw your airline's logo",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Choose premium or budget",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Whose plane hits the screen?",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-11-start-an-airline.pptx",
+  "pdf": "decks/design-magic-11-start-an-airline.pdf"
+ },
+ {
+  "slug": "design-magic-12-start-a-company",
+  "name": "Start a Company",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 12,
+  "of": 22,
+  "goal": "Design a competitor to an item in your bag, from two loves and two hates to the new company's lobby.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "An item from each person's bag, plus paper and a pen.",
+  "tags": [
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "List what you love and hate about one product",
+    "time": "4:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Draw a competitor product",
+    "time": "7:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Design the lobby of the competitor's office",
+    "time": "7:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Would you switch to the new company's product?",
+    "time": "2:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/design-magic-12-start-a-company.pptx",
+  "pdf": "decks/design-magic-12-start-a-company.pdf"
+ },
+ {
+  "slug": "design-magic-13-design-a-board-game",
+  "name": "Design a Board Game",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 13,
+  "of": 22,
+  "goal": "Design a board game in one sitting: an origami character, a board that isn't square, a currency and a randomizer.",
+  "time": "30 min",
+  "minutes": 30,
+  "size": "Any size",
+  "mode": "Solo or group",
+  "alone": true,
+  "materials": "Paper for origami and boards, pens, and a randomizer such as dice, cards or a coin.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Choose a place, players and goals",
+    "time": "6:00",
+    "who": "Alone or in groups"
+   },
+   {
+    "type": "you",
+    "title": "Fold an origami character",
+    "time": "5:00",
+    "who": "Alone or in groups"
+   },
+   {
+    "type": "you",
+    "title": "Make a board that isn't a square",
+    "time": "7:00",
+    "who": "Alone or in groups"
+   },
+   {
+    "type": "you",
+    "title": "Choose a currency and a randomizer",
+    "time": "5:00",
+    "who": "Alone or in groups"
+   },
+   {
+    "type": "share",
+    "title": "Can someone else play your game?",
+    "time": "7:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/design-magic-13-design-a-board-game.pptx",
+  "pdf": "decks/design-magic-13-design-a-board-game.pdf"
+ },
+ {
+  "slug": "design-magic-14-senses-unsensed",
+  "name": "Senses Unsensed",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 14,
+  "of": 22,
+  "goal": "Draw an object by touch alone with your eyes closed, then again while holding the object under the table.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "The most intricate object in each person's bag, plus paper and a pen.",
+  "tags": [
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Draw an object with your eyes closed",
+    "time": "4:00",
+    "who": "Eyes closed"
+   },
+   {
+    "type": "you",
+    "title": "Draw the object again, hidden under the table",
+    "time": "4:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Which drawing looks more like the object?",
+    "time": "2:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/design-magic-14-senses-unsensed.pptx",
+  "pdf": "decks/design-magic-14-senses-unsensed.pdf"
+ },
+ {
+  "slug": "design-magic-15-scentmap",
+  "name": "Scentmap",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 15,
+  "of": 22,
+  "goal": "List every smell here, in the hallways and on your way home, then ask whether you could find your way by smell.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "five-minute",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "List every smell you can",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Could you find your way here by smell alone?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-15-scentmap.pptx",
+  "pdf": "decks/design-magic-15-scentmap.pdf"
+ },
+ {
+  "slug": "design-magic-16-doors",
+  "name": "Doors",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 16,
+  "of": 22,
+  "goal": "Eyes closed, count the doors from outside to this room, say which way each swings, and draw the handles.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "five-minute",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Count the doors from outside to this room",
+    "time": "2:00",
+    "who": "Eyes closed"
+   },
+   {
+    "type": "you",
+    "title": "Draw the handle on each door",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How many doors did everyone count?",
+    "time": "1:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-16-doors.pptx",
+  "pdf": "decks/design-magic-16-doors.pdf"
+ },
+ {
+  "slug": "design-magic-17-360-view",
+  "name": "360 View",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 17,
+  "of": 22,
+  "goal": "Draw the view behind you without turning around, then turn and see who was right.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "five-minute",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Draw the view behind you without looking",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Who was right about the view behind you?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/design-magic-17-360-view.pptx",
+  "pdf": "decks/design-magic-17-360-view.pdf"
+ },
+ {
+  "slug": "design-magic-18-look-back-look-now-look-forward",
+  "name": "Look Back / Look Now / Look Forward",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 18,
+  "of": 22,
+  "goal": "Close the semester by looking back at where you started, at where you are now and at where you're going.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Any size",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "Paper and a pen for everyone, and a slide listing the semester's speakers and workshops.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Look back at the semester",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Look at where you are now",
+    "time": "4:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Look forward to your future",
+    "time": "4:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What will you carry forward from the class?",
+    "time": "2:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/design-magic-18-look-back-look-now-look-forward.pptx",
+  "pdf": "decks/design-magic-18-look-back-look-now-look-forward.pdf"
+ },
+ {
+  "slug": "design-magic-19-weekly-doodle-reflection",
+  "name": "Weekly Doodle Reflection",
+  "series": "Design Magic",
+  "seriesSlug": "design-magic",
+  "n": 19,
+  "of": 22,
+  "goal": "Capture each week of class in one doodle and a short microblog post.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A doodle sheet or sketchbook and a phone for everyone, and a class site where people post.",
+  "tags": [
+   "five-minute"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Finish your doodle from today's class",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Answer the two reflection questions",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Post your doodle and a short microblog",
+    "time": "1:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/design-magic-19-weekly-doodle-reflection.pptx",
+  "pdf": "decks/design-magic-19-weekly-doodle-reflection.pdf"
+ },
+ {
+  "slug": "info-arch-01-journey-map",
+  "name": "Journey Map",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 1,
+  "of": 34,
+  "goal": "Map how you got here in five circles, add one circle for where you want to go, then share the map.",
+  "time": "25 min",
+  "minutes": 25,
+  "size": "Any size",
+  "mode": "Solo + group",
+  "alone": false,
+  "materials": "Paper and a pen for everyone, and a timer the room can see.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Five circles explain how you got here",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Fill your five circles",
+    "time": "10:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Add one circle for where you want to go",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How did you get here, and where are you going?",
+    "time": "10:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-01-journey-map.pptx",
+  "pdf": "decks/info-arch-01-journey-map.pdf"
+ },
+ {
+  "slug": "info-arch-02-our-contract",
+  "name": "Our Contract",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 2,
+  "of": 34,
+  "goal": "Agree on how the class will work together, then add the class's own principles to the contract.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "A shared doc or board where everyone can add principles, and the five principles on screen.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "We are designers, and we share one contract",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Five principles we work by",
+    "time": "6:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Propose one principle the class needs",
+    "time": "4:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "Which additions does the whole class agree to?",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Sign the contract",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-02-our-contract.pptx",
+  "pdf": "decks/info-arch-02-our-contract.pdf"
+ },
+ {
+  "slug": "info-arch-03-co-designed-rubric",
+  "name": "Co-designed Rubric",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 3,
+  "of": 34,
+  "goal": "Decide together how the work will be graded: half of the rubric shared, half designed by each person.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "A shared doc for the class's half of the rubric, and paper or a laptop for each person.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "You design half of your grading rubric",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Write the class's shared criteria together",
+    "time": "7:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Start the three rubric items of your own",
+    "time": "5:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/info-arch-03-co-designed-rubric.pptx",
+  "pdf": "decks/info-arch-03-co-designed-rubric.pdf"
+ },
+ {
+  "slug": "info-arch-04-figma-101",
+  "name": "Figma 101",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 4,
+  "of": 34,
+  "goal": "Get started in Figma: make a frame, add shapes and text, and wireframe one screen of a site you love.",
+  "time": "30 min",
+  "minutes": 30,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop with a free Figma account for each person, and a projector for the demo.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Figma is fast to learn, hard to master",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Make a frame, then add shapes and text",
+    "time": "8:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Wireframe one screen of a site you love",
+    "time": "12:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What surprised you about Figma?",
+    "time": "5:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/info-arch-04-figma-101.pptx",
+  "pdf": "decks/info-arch-04-figma-101.pdf"
+ },
+ {
+  "slug": "info-arch-05-rubric-and-portfolio-share",
+  "name": "Rubric and Portfolio Share",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 5,
+  "of": 34,
+  "goal": "Share your rubric and your published portfolio, and leave with ideas to revise both.",
+  "time": "40 min",
+  "minutes": 40,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Each person's three rubric items and published portfolio, and a projector or shared screen.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "How the share works",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What do you want to learn this term?",
+    "time": "30:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Plan one change to your rubric and your portfolio",
+    "time": "7:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/info-arch-05-rubric-and-portfolio-share.pptx",
+  "pdf": "decks/info-arch-05-rubric-and-portfolio-share.pdf"
+ },
+ {
+  "slug": "info-arch-06-past-portfolios",
+  "name": "Past Portfolios",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 6,
+  "of": 34,
+  "goal": "Study portfolios by past students to see what good looks like, and pick one idea for your own.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Any size",
+  "mode": "Solo + group",
+  "alone": false,
+  "materials": "Three or four past students' portfolio sites, shared with permission, and a laptop or phone for each person.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Browse three or four past portfolios",
+    "time": "6:00",
+    "who": "Alone or in pairs"
+   },
+   {
+    "type": "share",
+    "title": "What makes a portfolio look good?",
+    "time": "4:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-06-past-portfolios.pptx",
+  "pdf": "decks/info-arch-06-past-portfolios.pdf"
+ },
+ {
+  "slug": "info-arch-07-friend-audit",
+  "name": "Friend Audit (with Design Interviews 101)",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 7,
+  "of": 34,
+  "goal": "Learn three interview moves, then interview a partner about who they'd trust with their pet, and why.",
+  "time": "25 min",
+  "minutes": 25,
+  "size": "Pairs",
+  "mode": "Pairs",
+  "alone": false,
+  "materials": "Paper and a pen for everyone for notes.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Three moves for design interviews",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Ask your partner who they'd trust with their pet",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Swap roles and interview again",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "What makes someone trustworthy?",
+    "time": "10:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-07-friend-audit.pptx",
+  "pdf": "decks/info-arch-07-friend-audit.pdf"
+ },
+ {
+  "slug": "info-arch-08-unprofessional-vs-professional",
+  "name": "Unprofessional vs Professional",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 8,
+  "of": 34,
+  "goal": "Compare the least and most professional product pages for one item, and name what makes one more trustworthy.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Any size",
+  "mode": "Solo + group",
+  "alone": false,
+  "materials": "A laptop or phone with a web browser for each person or pair.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Find the least and most professional pages",
+    "time": "5:00",
+    "who": "Alone or in pairs"
+   },
+   {
+    "type": "share",
+    "title": "How do you know which one is more professional?",
+    "time": "5:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-08-unprofessional-vs-professional.pptx",
+  "pdf": "decks/info-arch-08-unprofessional-vs-professional.pdf"
+ },
+ {
+  "slug": "info-arch-09-little-to-lot",
+  "name": "Little to Lot",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 9,
+  "of": 34,
+  "goal": "Turn a small object from your bag into a plan and sketch for a whole website.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Pairs",
+  "mode": "Pairs",
+  "alone": false,
+  "materials": "One object from someone's bag per pair, paper and pens, and a laptop or phone for reference sites.",
+  "tags": [
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Make a tiny nonsense look like a lot",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Pick one object out of your bag",
+    "time": "3:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Plan and sketch a website for the object",
+    "time": "11:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "What made your object look like a lot?",
+    "time": "4:00",
+    "who": "Pair to pair"
+   }
+  ],
+  "pptx": "decks/info-arch-09-little-to-lot.pptx",
+  "pdf": "decks/info-arch-09-little-to-lot.pdf"
+ },
+ {
+  "slug": "info-arch-10-service-as-product",
+  "name": "Service as Product",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 10,
+  "of": 34,
+  "goal": "See how a service you have to trust pitches itself, and decide which of the service's claims you believe.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "Paper and pens, and a laptop or phone per pair to look up a service.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "List services you have to trust",
+    "time": "1:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Investigate how one service shows trust",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "How does your service earn trust?",
+    "time": "4:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-10-service-as-product.pptx",
+  "pdf": "decks/info-arch-10-service-as-product.pdf"
+ },
+ {
+  "slug": "info-arch-11-wireframes-review",
+  "name": "Wireframes Review",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 11,
+  "of": 34,
+  "goal": "See everyone's wireframes in one quick review, and pick one element to use in your own portfolio.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Each person's two wireframes open in Figma, and a projector or shared screen.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "What the wireframes assignment asked for",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What did you make?",
+    "time": "15:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Choose one element for your portfolio",
+    "time": "3:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/info-arch-11-wireframes-review.pptx",
+  "pdf": "decks/info-arch-11-wireframes-review.pdf"
+ },
+ {
+  "slug": "info-arch-12-jobsheet-engine",
+  "name": "Start Your Jobsheet Engine",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 12,
+  "of": 34,
+  "goal": "Set up a jobsheet and fill the jobsheet with five companies you want to work for.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop for each person and a jobsheet template: a spreadsheet of companies, roles and next steps.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Finding work takes work",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Set up your jobsheet",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "List five companies you want to work for",
+    "time": "12:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/info-arch-12-jobsheet-engine.pptx",
+  "pdf": "decks/info-arch-12-jobsheet-engine.pdf"
+ },
+ {
+  "slug": "info-arch-13-partner-cover-letter",
+  "name": "Partner Interview and Cover Letter",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 13,
+  "of": 34,
+  "goal": "Interview a partner like a designer, then write a cover letter that frames your partner as a Serious Person.",
+  "time": "40 min",
+  "minutes": 40,
+  "size": "Pairs",
+  "mode": "Pairs",
+  "alone": false,
+  "materials": "A laptop for each person, plus each person's resume and a job description they want.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Interview your partner like a designer",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Swap roles and interview again",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Write your partner's cover letter",
+    "time": "10:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Ask an AI to critique the cover letter",
+    "time": "10:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Does the cover letter sound like your partner?",
+    "time": "10:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/info-arch-13-partner-cover-letter.pptx",
+  "pdf": "decks/info-arch-13-partner-cover-letter.pdf"
+ },
+ {
+  "slug": "info-arch-14-resume-surgery",
+  "name": "Resume Surgery",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 14,
+  "of": 34,
+  "goal": "See what a resume should and shouldn't show, then edit your own resume until the resume has no typos.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Any size",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "Each person's resume, or a blank document to start one, on a laptop.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "What a resume should and shouldn't show",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Open or start your resume, then edit",
+    "time": "8:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Can your neighbor find a typo?",
+    "time": "2:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/info-arch-14-resume-surgery.pptx",
+  "pdf": "decks/info-arch-14-resume-surgery.pdf"
+ },
+ {
+  "slug": "info-arch-15-youspam",
+  "name": "[youspam]",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 15,
+  "of": 34,
+  "goal": "Build a list of everyone you know, then write a three-sentence update to send to the whole list.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop for each person, with access to email contacts and a jobsheet.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Jobs come from people who know your work",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "List everyone you know",
+    "time": "8:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Write a three-sentence [youspam] update",
+    "time": "10:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/info-arch-15-youspam.pptx",
+  "pdf": "decks/info-arch-15-youspam.pdf"
+ },
+ {
+  "slug": "info-arch-16-cold-emails",
+  "name": "Cold Emails",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 16,
+  "of": 34,
+  "goal": "Write one short cold email that asks a designer you admire for 15 minutes of advice.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop for each person, and the cold email template on screen.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "A cold email has five short parts",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Write one cold email",
+    "time": "8:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/info-arch-16-cold-emails.pptx",
+  "pdf": "decks/info-arch-16-cold-emails.pdf"
+ },
+ {
+  "slug": "info-arch-17-human-centered-job-search",
+  "name": "Human-centered Job Search",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 17,
+  "of": 34,
+  "goal": "Write and send one coffee-chat email to a person, instead of answering a job posting.",
+  "time": "25 min",
+  "minutes": 25,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop for each person, with email and a jobsheet open.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Invite people to coffee instead of applying",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "List people you'd enjoy asking for advice",
+    "time": "7:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Write a coffee-chat email",
+    "time": "8:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Send one coffee-chat email",
+    "time": "5:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/info-arch-17-human-centered-job-search.pptx",
+  "pdf": "decks/info-arch-17-human-centered-job-search.pdf"
+ },
+ {
+  "slug": "info-arch-18-insight-gifts",
+  "name": "Insight Gifts",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 18,
+  "of": 34,
+  "goal": "Come up with 2–3 gifts that show a dream company a real insight about its work.",
+  "time": "25 min",
+  "minutes": 25,
+  "size": "Any size",
+  "mode": "Solo or group",
+  "alone": true,
+  "materials": "A laptop or paper for each person, a list of companies people would love to work for, and a screen with sound.",
+  "tags": [
+   "serious",
+   "playful + creative"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "An insight gift can be your cover letter",
+    "time": "10:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Watch Shane Wighton's video on getting hired",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Brainstorm 2–3 insight gifts for each company",
+    "time": "10:00",
+    "who": "Alone or in pairs"
+   }
+  ],
+  "pptx": "decks/info-arch-18-insight-gifts.pptx",
+  "pdf": "decks/info-arch-18-insight-gifts.pdf"
+ },
+ {
+  "slug": "info-arch-19-cover-letter-melee",
+  "name": "Cover Letter Melee",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 19,
+  "of": 34,
+  "goal": "Play an overworked hiring manager and pick 3 letters from a packet in 15 minutes.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Small groups",
+  "mode": "Group",
+  "alone": false,
+  "materials": "One printed packet of cover letters for each small group, and a timer the room can see.",
+  "tags": [
+   "fun",
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Pick 3 people to interview",
+    "time": "15:00",
+    "who": "In small groups"
+   },
+   {
+    "type": "share",
+    "title": "What made a cover letter good or bad?",
+    "time": "5:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-19-cover-letter-melee.pptx",
+  "pdf": "decks/info-arch-19-cover-letter-melee.pdf"
+ },
+ {
+  "slug": "info-arch-20-critique-my-portfolio",
+  "name": "Critique My Portfolio",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 20,
+  "of": 34,
+  "goal": "Practice giving critique on the teacher's own portfolio before critiquing each other.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "The teacher's portfolio on a projector or big screen, and a timer for the volunteer facilitator.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "One volunteer runs the critique",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What was meaningful in this portfolio?",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What does the designer want to know?",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What were you hoping for?",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "May I share an opinion?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-20-critique-my-portfolio.pptx",
+  "pdf": "decks/info-arch-20-critique-my-portfolio.pdf"
+ },
+ {
+  "slug": "info-arch-21-portfolio-crp-in-threes",
+  "name": "Portfolio CRP in Threes",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 21,
+  "of": 34,
+  "goal": "Run Liz Lerman's Critical Response Process on each other's portfolios in groups of three.",
+  "time": "40 min",
+  "minutes": 40,
+  "size": "Groups of 3",
+  "mode": "Group",
+  "alone": false,
+  "materials": "A laptop with a portfolio for each person, and a timer for each group's facilitator.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Three roles and four phases",
+    "time": "4:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Critique the first portfolio",
+    "time": "12:00",
+    "who": "In threes"
+   },
+   {
+    "type": "you",
+    "title": "Switch roles and critique the second portfolio",
+    "time": "12:00",
+    "who": "In threes"
+   },
+   {
+    "type": "you",
+    "title": "Switch roles and critique the third portfolio",
+    "time": "12:00",
+    "who": "In threes"
+   }
+  ],
+  "pptx": "decks/info-arch-21-portfolio-crp-in-threes.pptx",
+  "pdf": "decks/info-arch-21-portfolio-crp-in-threes.pdf"
+ },
+ {
+  "slug": "info-arch-22-incorporating-feedback",
+  "name": "Incorporating Feedback",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 22,
+  "of": 34,
+  "goal": "See how the teacher used the class's feedback, then turn your own feedback into a list of changes.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Each person's feedback notes from the last critique, and paper and a pen.",
+  "tags": [
+   "five-minute",
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "What I changed after your feedback",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Turn your feedback into a list of changes",
+    "time": "3:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/info-arch-22-incorporating-feedback.pptx",
+  "pdf": "decks/info-arch-22-incorporating-feedback.pdf"
+ },
+ {
+  "slug": "info-arch-23-steal-like-a-designer",
+  "name": "Steal Like a Designer",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 23,
+  "of": 34,
+  "goal": "Collect references for your portfolio and save the best ones to Are.na.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop and a free Are.na account for each person.",
+  "tags": [
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Good designers steal from references",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Collect references in an Are.na channel",
+    "time": "8:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What will you steal first?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-23-steal-like-a-designer.pptx",
+  "pdf": "decks/info-arch-23-steal-like-a-designer.pdf"
+ },
+ {
+  "slug": "info-arch-24-make-a-cup-of-tea",
+  "name": "Make a Cup of Tea",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 24,
+  "of": 34,
+  "goal": "Write instructions for making a cup of tea, and learn how exact you need to be with AI.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "Paper and a pen for each pair. A kettle, tea and cups are optional, for acting out the steps.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Write instructions for making a cup of tea",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Follow another pair's tea instructions exactly",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "talk",
+    "title": "AI follows instructions just as literally",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What did your tea instructions leave out?",
+    "time": "5:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-24-make-a-cup-of-tea.pptx",
+  "pdf": "decks/info-arch-24-make-a-cup-of-tea.pdf"
+ },
+ {
+  "slug": "info-arch-25-ux-experience-audit-field-trip",
+  "name": "UX Experience Audit field trip",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 25,
+  "of": 34,
+  "goal": "Audit the experience at a place nearby, then score the place on desirability, feasibility and viability.",
+  "time": "60 min",
+  "minutes": 60,
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "A phone for photos and notes, and paper and a pen, for each pair, and places under 5 minutes' walk away.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "An audit needs three kinds of data",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Pick a place under 5 minutes' walk away",
+    "time": "10:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Audit the place's experience",
+    "time": "35:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "What's the biggest design problem you found?",
+    "time": "10:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-25-ux-experience-audit-field-trip.pptx",
+  "pdf": "decks/info-arch-25-ux-experience-audit-field-trip.pdf"
+ },
+ {
+  "slug": "info-arch-26-sleep-survey-data-viz",
+  "name": "Sleep Survey Data Viz",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 26,
+  "of": 34,
+  "goal": "Turn the class's sleep data into one graph and one poetic graphic, then present both.",
+  "time": "45 min",
+  "minutes": 45,
+  "size": "Any size",
+  "mode": "Solo or group",
+  "alone": true,
+  "materials": "A short sleep survey the class fills in, a laptop and paper for each person, and a projector.",
+  "tags": [
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Answer the class sleep survey",
+    "time": "15:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Turn two sleep insights into two graphics",
+    "time": "15:00",
+    "who": "Alone or in groups"
+   },
+   {
+    "type": "share",
+    "title": "What do your graphics say about sleep?",
+    "time": "15:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-26-sleep-survey-data-viz.pptx",
+  "pdf": "decks/info-arch-26-sleep-survey-data-viz.pdf"
+ },
+ {
+  "slug": "info-arch-27-dunkin-ux-audit",
+  "name": "Dunkin' UX Audit",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 27,
+  "of": 34,
+  "goal": "Audit a nearby Dunkin', or any nearby coffee shop, in 15 minutes and score the shop's experience.",
+  "time": "30 min",
+  "minutes": 30,
+  "size": "Any size",
+  "mode": "Solo or group",
+  "alone": true,
+  "materials": "A phone for photos and notes for each person, and a Dunkin' or any coffee shop within a short walk.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Plan three kinds of data to gather",
+    "time": "5:00",
+    "who": "Alone or in pairs"
+   },
+   {
+    "type": "you",
+    "title": "Audit the coffee shop for 15 minutes",
+    "time": "20:00",
+    "who": "Alone or in pairs"
+   },
+   {
+    "type": "share",
+    "title": "What would you fix first at the coffee shop?",
+    "time": "5:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-27-dunkin-ux-audit.pptx",
+  "pdf": "decks/info-arch-27-dunkin-ux-audit.pdf"
+ },
+ {
+  "slug": "info-arch-28-share-out-with-card-suit-feedback",
+  "name": "Share-out with Card-suit Feedback",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 28,
+  "of": 34,
+  "goal": "Show your work in 2 minutes, and give everyone else fast written feedback with card-suit symbols.",
+  "time": "45 min",
+  "minutes": 45,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Paper slips marked ♦ and ♠ and a pen for everyone, a projector for presenters, and a timer.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Feedback comes in two suits today",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Show your portfolio in 2 minutes",
+    "time": "40:00",
+    "who": "One at a time"
+   },
+   {
+    "type": "share",
+    "title": "What do your slips agree on?",
+    "time": "2:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/info-arch-28-share-out-with-card-suit-feedback.pptx",
+  "pdf": "decks/info-arch-28-share-out-with-card-suit-feedback.pdf"
+ },
+ {
+  "slug": "info-arch-29-desk-crits",
+  "name": "Desk Crits",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 29,
+  "of": 34,
+  "goal": "Get a short one-on-one critique, turn each note into an action, and show the teacher what changed.",
+  "time": "60 min",
+  "minutes": 60,
+  "size": "Whole class",
+  "mode": "One on one",
+  "alone": true,
+  "materials": "Each person's work in progress and a notebook, and a sign-up sheet or board with columns for names.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Sign up for a desk crit",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Get a 4-minute crit and act on the notes",
+    "time": "40:00",
+    "who": "One on one"
+   },
+   {
+    "type": "share",
+    "title": "What changed since your first crit?",
+    "time": "17:00",
+    "who": "One on one"
+   }
+  ],
+  "pptx": "decks/info-arch-29-desk-crits.pptx",
+  "pdf": "decks/info-arch-29-desk-crits.pdf"
+ },
+ {
+  "slug": "info-arch-30-toothbrush-interview-deep-dive",
+  "name": "Toothbrush Interview Deep-dive",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 30,
+  "of": 34,
+  "goal": "Interview each other round robin about brushing your teeth, to find insights for a client brief.",
+  "time": "25 min",
+  "minutes": 25,
+  "size": "Groups of 3",
+  "mode": "Group",
+  "alone": false,
+  "materials": "The client brief on screen, and paper and pens for each group's note-taker.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Crust wants a better toothbrush",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Plan your toothbrush interview questions",
+    "time": "7:00",
+    "who": "In threes"
+   },
+   {
+    "type": "you",
+    "title": "Interview each other about brushing your teeth",
+    "time": "15:00",
+    "who": "In threes"
+   }
+  ],
+  "pptx": "decks/info-arch-30-toothbrush-interview-deep-dive.pptx",
+  "pdf": "decks/info-arch-30-toothbrush-interview-deep-dive.pdf"
+ },
+ {
+  "slug": "info-arch-31-interview-synthesis",
+  "name": "Interview Synthesis",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 31,
+  "of": 34,
+  "goal": "Turn your interview notes into 3 insights for a client, each backed by a quote.",
+  "time": "25 min",
+  "minutes": 25,
+  "size": "Groups of 3",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Each group's interview notes, sticky notes and pens, and wall or table space for sorting.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Synthesis means ideas, not quotes",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Share your interview notes and feedback",
+    "time": "5:00",
+    "who": "In threes"
+   },
+   {
+    "type": "you",
+    "title": "Write 3 insights for Crust",
+    "time": "12:00",
+    "who": "In threes"
+   },
+   {
+    "type": "share",
+    "title": "Which insight matters most for Crust?",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-31-interview-synthesis.pptx",
+  "pdf": "decks/info-arch-31-interview-synthesis.pdf"
+ },
+ {
+  "slug": "info-arch-32-30-bad-ideas",
+  "name": "30 Bad Ideas",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 32,
+  "of": 34,
+  "goal": "Sketch 30 bad ideas, star the best on desirability, feasibility and viability, and keep the top 2.",
+  "time": "45 min",
+  "minutes": 45,
+  "size": "Groups of 3",
+  "mode": "Solo or group",
+  "alone": true,
+  "materials": "Paper and pens for everyone, and a design brief everyone is working on.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Sketch 30 bad ideas",
+    "time": "10:00",
+    "who": "Alone or in groups"
+   },
+   {
+    "type": "you",
+    "title": "Star the best of the bad ideas",
+    "time": "3:00",
+    "who": "Alone or in groups"
+   },
+   {
+    "type": "you",
+    "title": "Choose your top 2 ideas and flesh out both",
+    "time": "7:00",
+    "who": "Alone or in groups"
+   },
+   {
+    "type": "share",
+    "title": "What will you prototype?",
+    "time": "25:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-32-30-bad-ideas.pptx",
+  "pdf": "decks/info-arch-32-30-bad-ideas.pdf"
+ },
+ {
+  "slug": "info-arch-33-semester-reflection-and-poll",
+  "name": "Semester Reflection and Poll",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 33,
+  "of": 34,
+  "goal": "Look back at everything the class covered, then answer a quick 1-to-10 poll about the semester.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "A phone for each person to answer the poll, and a list of the semester's topics on screen.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Look back at the whole semester",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "Which workshop stuck with you most?",
+    "time": "6:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Answer the 1-to-10 poll",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What do the poll results tell the class?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-33-semester-reflection-and-poll.pptx",
+  "pdf": "decks/info-arch-33-semester-reflection-and-poll.pdf"
+ },
+ {
+  "slug": "info-arch-34-final-crit-and-audience-choice",
+  "name": "Final Crit and Audience Choice",
+  "series": "Information Architecture",
+  "seriesSlug": "info-arch",
+  "n": 34,
+  "of": 34,
+  "goal": "Present finished work in 3 minutes, take 3 minutes of feedback from guest critics, and vote for a favorite.",
+  "time": "6 min each",
+  "minutes": 13,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Each person's finished work on a screen, one or two guest critics, a quick vote, and a small prize.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Meet the critics and the run of show",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Present your insight gift in 3 minutes",
+    "time": "3:00",
+    "who": "One presenter"
+   },
+   {
+    "type": "share",
+    "title": "What would make the insight gift stronger?",
+    "time": "3:00",
+    "who": "Critics + class"
+   },
+   {
+    "type": "you",
+    "title": "Vote for the audience choice award",
+    "time": "5:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/info-arch-34-final-crit-and-audience-choice.pptx",
+  "pdf": "decks/info-arch-34-final-crit-and-audience-choice.pdf"
+ },
+ {
+  "slug": "mediums-01-how-to-read-readings",
+  "name": "How to Read Readings",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 1,
+  "of": 29,
+  "goal": "Get into a hard text together: word snippets, eyes-closed reactions, then a dictionary of your own.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Whole class",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "A printed page of a hard reading for everyone, single words from it on slips, pens, phones or dictionaries, and a whiteboard.",
+  "tags": [
+   "theoretical",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Make one sentence from two words",
+    "time": "3:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Read the page",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Close your eyes. Raise your hand if…",
+    "time": "3:00",
+    "who": "Eyes closed"
+   },
+   {
+    "type": "you",
+    "title": "Write your own dictionary",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Share with your partner",
+    "time": "3:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/mediums-01-how-to-read-readings.pptx",
+  "pdf": "decks/mediums-01-how-to-read-readings.pdf"
+ },
+ {
+  "slug": "mediums-02-hot-takes-wall",
+  "name": "Hot Takes Wall",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 2,
+  "of": 29,
+  "goal": "Post your boldest opinion with no name on the note, then argue about one hot take in small groups.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Small groups",
+  "mode": "Solo + group",
+  "alone": false,
+  "materials": "A sticky note and a pen for everyone, and a clear stretch of wall or whiteboard for the notes.",
+  "tags": [
+   "fun",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Write your boldest hot take",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Which hot takes do you want to argue with?",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Pick one hot take for your group to discuss",
+    "time": "6:00",
+    "who": "Small groups"
+   },
+   {
+    "type": "share",
+    "title": "What did your group decide about the hot take?",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/mediums-02-hot-takes-wall.pptx",
+  "pdf": "decks/mediums-02-hot-takes-wall.pdf"
+ },
+ {
+  "slug": "mediums-04-questions-to-debate",
+  "name": "Questions to Debate 1:1",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 4,
+  "of": 29,
+  "goal": "Argue about ten big questions from a hard reading, one minute each, with a new partner every time.",
+  "time": "20 min",
+  "minutes": 20,
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "The question slides on a screen the room can see, and space for people to stand and switch partners.",
+  "tags": [
+   "theoretical",
+   "fun",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Simulacrum, simulation and representation",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Debate death, God and copies",
+    "time": "5:00",
+    "who": "Rotating pairs"
+   },
+   {
+    "type": "you",
+    "title": "Debate caves, museums and hold-ups",
+    "time": "4:00",
+    "who": "Rotating pairs"
+   },
+   {
+    "type": "you",
+    "title": "Debate crazies, vibes and nostalgia",
+    "time": "4:00",
+    "who": "Rotating pairs"
+   },
+   {
+    "type": "share",
+    "title": "Which question changed your mind?",
+    "time": "4:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/mediums-04-questions-to-debate.pptx",
+  "pdf": "decks/mediums-04-questions-to-debate.pdf"
+ },
+ {
+  "slug": "mediums-05-map-vs-territory",
+  "name": "Map vs Territory",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 5,
+  "of": 29,
+  "goal": "Draw a map of your home, then ask how the map differs from the real place and whether the feelings match.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Any size",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "Paper and a pen for everyone. Nothing else.",
+  "tags": [
+   "theoretical",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "The map and the territory",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Draw a map of your home",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How is your map different from your actual home?",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "Do the feelings on your map match your home?",
+    "time": "5:00",
+    "who": "Pairs, then room"
+   }
+  ],
+  "pptx": "decks/mediums-05-map-vs-territory.pptx",
+  "pdf": "decks/mediums-05-map-vs-territory.pdf"
+ },
+ {
+  "slug": "mediums-06-reignite-the-spark",
+  "name": "Reignite the Spark of Production",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 6,
+  "of": 29,
+  "goal": "Design a 3D-printed object that feels dangerous, valuable and high-stakes to make.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper and a pen for everyone. A 3D printer is optional, for printing the boldest idea afterwards.",
+  "tags": [
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Bring the stakes back to making",
+    "time": "1:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Design a high-stakes object to 3D print",
+    "time": "6:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What makes your object feel high-stakes?",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/mediums-06-reignite-the-spark.pptx",
+  "pdf": "decks/mediums-06-reignite-the-spark.pdf"
+ },
+ {
+  "slug": "mediums-07-tonight-with-your-grandparents",
+  "name": "Tonight with Your Grandparents",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 7,
+  "of": 29,
+  "goal": "List three things you'd do if your grandparents were alive just for tonight, then three if they'd never die.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Any size",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "five-minute",
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Plan tonight with your grandparents",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Imagine your grandparents never die",
+    "time": "1:30",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How did your list change?",
+    "time": "1:30",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/mediums-07-tonight-with-your-grandparents.pptx",
+  "pdf": "decks/mediums-07-tonight-with-your-grandparents.pdf"
+ },
+ {
+  "slug": "mediums-08-photo-vs-scan-vs-original",
+  "name": "Photo vs Scan vs Original",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 8,
+  "of": 29,
+  "goal": "Compare a real face, a photo and a 3D scan of a partner, then list how the three versions match and differ.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "A phone for each pair with a 3D scanning app such as Polycam, and room for people to walk around a partner.",
+  "tags": [
+   "playful + creative",
+   "theoretical",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Look at your partner for 30 seconds in silence",
+    "time": "1:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Take a photo of your partner",
+    "time": "1:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Scan your partner's head in 3D",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "How are the original, the photo and the scan alike?",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "How do you feel about each version?",
+    "time": "3:00",
+    "who": "Pairs, then room"
+   }
+  ],
+  "pptx": "decks/mediums-08-photo-vs-scan-vs-original.pptx",
+  "pdf": "decks/mediums-08-photo-vs-scan-vs-original.pdf"
+ },
+ {
+  "slug": "mediums-10-find-a-flower",
+  "name": "Find a Flower",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 10,
+  "of": 29,
+  "goal": "Pick a weed on the walk to a museum, then find the model in the collection closest to your weed.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "One weed per person, picked on the walk over, and a museum or collection of models, like the Glass Flowers.",
+  "tags": [
+   "playful + creative"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Pick a weed on the walk over",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Find the model closest to your weed",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How close is the model to your weed?",
+    "time": "3:00",
+    "who": "Whole group"
+   }
+  ],
+  "pptx": "decks/mediums-10-find-a-flower.pptx",
+  "pdf": "decks/mediums-10-find-a-flower.pdf"
+ },
+ {
+  "slug": "mediums-14-flash-film-fest",
+  "name": "Flash Film Fest",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 14,
+  "of": 29,
+  "goal": "Make a 65-second film about one artwork in the spirit of Ways of Seeing, then screen every film and vote.",
+  "time": "3.5 hours",
+  "minutes": 205,
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "A phone for each pair, a phone or laptop for editing, one artwork per pair at a museum, and a screen for the festival.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Make a 65-second film about one artwork",
+    "time": "10:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Break down one scene from Ways of Seeing",
+    "time": "15:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Plan the idea and the shots for your film",
+    "time": "15:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Shoot your film at the museum",
+    "time": "45:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Edit your film to exactly 65 seconds",
+    "time": "45:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Export and upload your film, then take a break",
+    "time": "15:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "Which film made you see an artwork in a new way?",
+    "time": "30:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "How was film different from reading and writing?",
+    "time": "30:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/mediums-14-flash-film-fest.pptx",
+  "pdf": "decks/mediums-14-flash-film-fest.pdf"
+ },
+ {
+  "slug": "mediums-15-weekly-pin-ups",
+  "name": "Weekly Pin-ups",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 15,
+  "of": 29,
+  "goal": "Bring your own design work to the class for critique, with no slides: the work has to speak for itself.",
+  "time": "35 min per pin-up",
+  "minutes": 35,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "The presenter's physical work or printed images, and a wall with pins or tape. No screen and no slides.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Bring the work, not a presentation",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Pin up your work and pose a question",
+    "time": "10:00",
+    "who": "Presenter"
+   },
+   {
+    "type": "share",
+    "title": "What does the work make you feel and think?",
+    "time": "20:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What will the presenter try next?",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/mediums-15-weekly-pin-ups.pptx",
+  "pdf": "decks/mediums-15-weekly-pin-ups.pdf"
+ },
+ {
+  "slug": "mediums-16-define-mediums",
+  "name": "Define Mediums",
+  "series": "Mediums Proseminar",
+  "seriesSlug": "mediums",
+  "n": 16,
+  "of": 29,
+  "goal": "Define design, mediums and the proseminar in a few words: alone, then in pairs, then as a whole class.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Whole class",
+  "mode": "Solo, pairs, group",
+  "alone": false,
+  "materials": "Paper and a pen for everyone, and a shared doc or whiteboard where one person writes down every definition.",
+  "tags": [
+   "theoretical",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Define design in under 10 words",
+    "time": "3:00",
+    "who": "Alone, then pairs"
+   },
+   {
+    "type": "share",
+    "title": "What is design?",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Define mediums in under 10 words",
+    "time": "3:00",
+    "who": "Alone, then pairs"
+   },
+   {
+    "type": "share",
+    "title": "What are mediums?",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Define the proseminar in under 20 words",
+    "time": "3:00",
+    "who": "Alone, then pairs"
+   },
+   {
+    "type": "share",
+    "title": "What themes run through every definition?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/mediums-16-define-mediums.pptx",
+  "pdf": "decks/mediums-16-define-mediums.pdf"
+ },
+ {
+  "slug": "work-for-yourself-01-what-might-you-do",
+  "name": "What Might You Do?",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 1,
+  "of": 22,
+  "goal": "List what you might do for money, and find which ideas sit in your zone of genius.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper and a pen for everyone, and the four-zone grid on a screen or board.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "What might you do for money?",
+    "time": "1:30",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "List what you might do for money",
+    "time": "2:30",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What's in your zone of genius?",
+    "time": "1:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-01-what-might-you-do.pptx",
+  "pdf": "decks/work-for-yourself-01-what-might-you-do.pdf"
+ },
+ {
+  "slug": "work-for-yourself-02-energy-audit",
+  "name": "Energy Audit",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 2,
+  "of": 22,
+  "goal": "Notice which work gives you energy and which drains it, then share what you learned.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Four zones of work",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Sort your work into the four zones",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What did your grid show you?",
+    "time": "3:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-02-energy-audit.pptx",
+  "pdf": "decks/work-for-yourself-02-energy-audit.pdf"
+ },
+ {
+  "slug": "work-for-yourself-03-job-audit",
+  "name": "Job Audit",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 3,
+  "of": 22,
+  "goal": "List ten years of paid and free work, then spot two ways to earn and one trap.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "List everything you've been paid to do",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Add the work you did for free",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What could your partner make money with?",
+    "time": "5:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-03-job-audit.pptx",
+  "pdf": "decks/work-for-yourself-03-job-audit.pdf"
+ },
+ {
+  "slug": "work-for-yourself-04-setting-your-rate",
+  "name": "Setting Your Rate",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 4,
+  "of": 22,
+  "goal": "Weigh hourly against project pricing, retainers, pass-through costs and discounts.",
+  "time": "8 min",
+  "minutes": 8,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Four choices in setting your rate",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Choose how you'd price your next job",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Which pricing choice felt hardest?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-04-setting-your-rate.pptx",
+  "pdf": "decks/work-for-yourself-04-setting-your-rate.pdf"
+ },
+ {
+  "slug": "work-for-yourself-05-name-your-target",
+  "name": "Name Your Target",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 5,
+  "of": 22,
+  "goal": "Work out the monthly income you need, from a year of what you actually spend.",
+  "time": "6 min",
+  "minutes": 6,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper, a pen and access to your own bank statements or banking app.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Find your average monthly spending",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Double your average to set a target",
+    "time": "1:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How does knowing your target feel?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-05-name-your-target.pptx",
+  "pdf": "decks/work-for-yourself-05-name-your-target.pdf"
+ },
+ {
+  "slug": "work-for-yourself-06-estimate-project-timeline",
+  "name": "Estimate Project Timeline",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 6,
+  "of": 22,
+  "goal": "Find the hourly wage that would let one project every three months cover your target.",
+  "time": "6 min",
+  "minutes": 6,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper, a pen and a monthly income target, such as the one from Name Your Target.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Estimate the hours one project takes",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Work out the hourly wage you'd need",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Does that hourly wage seem feasible?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-06-estimate-project-timeline.pptx",
+  "pdf": "decks/work-for-yourself-06-estimate-project-timeline.pdf"
+ },
+ {
+  "slug": "work-for-yourself-07-competitor-audit",
+  "name": "Competitor Audit",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 7,
+  "of": 22,
+  "goal": "Find the top price for work like yours, then double the price to set your hourly rate.",
+  "time": "8 min",
+  "minutes": 8,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop or phone for searching, plus paper and a pen.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Find the most anyone charges for your work",
+    "time": "4:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Double the top price to set your rate",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How does having a rate feel?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-07-competitor-audit.pptx",
+  "pdf": "decks/work-for-yourself-07-competitor-audit.pdf"
+ },
+ {
+  "slug": "work-for-yourself-08-finding-gigs",
+  "name": "Finding Gigs",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 8,
+  "of": 22,
+  "goal": "Learn how gigs find you: steady outreach, a regular update email and a current website.",
+  "time": "6 min",
+  "minutes": 6,
+  "size": "Any size",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Nothing for people to bring. A screen helps for showing an update email and a website.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Four ideas about finding gigs",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Two habits that bring in gigs",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "Which habit will you start first?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-08-finding-gigs.pptx",
+  "pdf": "decks/work-for-yourself-08-finding-gigs.pdf"
+ },
+ {
+  "slug": "work-for-yourself-09-start-your-engine",
+  "name": "Start Your Engine",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 9,
+  "of": 22,
+  "goal": "Draft an outreach email with the 90/9/1 rule and get feedback from your partner.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "A laptop or phone with email for everyone.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "The 90/9/1 rule for outreach",
+    "time": "1:30",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Write an outreach email or text",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What would make you open the email?",
+    "time": "3:30",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-09-start-your-engine.pptx",
+  "pdf": "decks/work-for-yourself-09-start-your-engine.pdf"
+ },
+ {
+  "slug": "work-for-yourself-10-build-your-youspam-list",
+  "name": "Build Your [you]spam List",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 10,
+  "of": 22,
+  "goal": "Start a list of everyone who should hear about your work.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop with access to your own email contacts, for everyone.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "What a [you]spam list is for",
+    "time": "1:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Go through your email contacts",
+    "time": "7:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How did building your list feel?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-10-build-your-youspam-list.pptx",
+  "pdf": "decks/work-for-yourself-10-build-your-youspam-list.pdf"
+ },
+ {
+  "slug": "work-for-yourself-11-managing-clients",
+  "name": "Managing Clients",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 11,
+  "of": 22,
+  "goal": "Learn six habits for working well with clients, like replying within 24 hours.",
+  "time": "7 min",
+  "minutes": 7,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Six habits with clients",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Pick the habit you need most",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Which habit will you work on first?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-11-managing-clients.pptx",
+  "pdf": "decks/work-for-yourself-11-managing-clients.pdf"
+ },
+ {
+  "slug": "work-for-yourself-12-managing-expectations",
+  "name": "Managing Expectations",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 12,
+  "of": 22,
+  "goal": "Pitch your whole process to a partner in one minute, then hear what's still unclear.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Pairs",
+  "mode": "Pairs",
+  "alone": false,
+  "materials": "A partner. Paper and a pen help for planning.",
+  "tags": [
+   "five-minute",
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Plan your process from today to delivery",
+    "time": "1:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Explain your process in one minute",
+    "time": "2:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "What are you still unsure of?",
+    "time": "2:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-12-managing-expectations.pptx",
+  "pdf": "decks/work-for-yourself-12-managing-expectations.pdf"
+ },
+ {
+  "slug": "work-for-yourself-13-contracts",
+  "name": "Contracts",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 13,
+  "of": 22,
+  "goal": "Learn what a simple contract is for, and start a contract template of your own.",
+  "time": "7 min",
+  "minutes": 7,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop, or paper and a pen, for everyone.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "What a simple contract is for",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Start your own contract template",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "When did unclear expectations cost you?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-13-contracts.pptx",
+  "pdf": "decks/work-for-yourself-13-contracts.pdf"
+ },
+ {
+  "slug": "work-for-yourself-14-write-a-contract",
+  "name": "Write a Contract",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 14,
+  "of": 22,
+  "goal": "Write a short contract to hire your partner, and learn which details a contract needs.",
+  "time": "8 min",
+  "minutes": 8,
+  "size": "Pairs",
+  "mode": "Pairs",
+  "alone": false,
+  "materials": "Paper and a pen, or a laptop, for everyone.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Agree on a job to hire your partner for",
+    "time": "1:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "you",
+    "title": "Write a contract to hire your partner",
+    "time": "4:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Would you sign your partner's contract?",
+    "time": "3:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-14-write-a-contract.pptx",
+  "pdf": "decks/work-for-yourself-14-write-a-contract.pdf"
+ },
+ {
+  "slug": "work-for-yourself-15-usa-taxes",
+  "name": "USA Taxes",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 15,
+  "of": 22,
+  "goal": "Learn the basics of freelance taxes in the US.",
+  "time": "6 min",
+  "minutes": 6,
+  "size": "Any size",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Nothing for people to bring.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "What counts as a work cost",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Set up your taxes simply",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What's your biggest tax question?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-15-usa-taxes.pptx",
+  "pdf": "decks/work-for-yourself-15-usa-taxes.pdf"
+ },
+ {
+  "slug": "work-for-yourself-16-credit-card-audit",
+  "name": "Credit Card Audit",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 16,
+  "of": 22,
+  "goal": "Find the business costs in your card spending, then swap tax tips with a partner.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "Your latest credit card statement, on paper or a screen, and a pen.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Circle the work costs on your statement",
+    "time": "3:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What tax tips can you share?",
+    "time": "2:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-16-credit-card-audit.pptx",
+  "pdf": "decks/work-for-yourself-16-credit-card-audit.pdf"
+ },
+ {
+  "slug": "work-for-yourself-17-warnings",
+  "name": "Warnings",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 17,
+  "of": 22,
+  "goal": "Hear the risks: working alone, too much free time, too much travel, and saving for slow months.",
+  "time": "4 min",
+  "minutes": 4,
+  "size": "Any size",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Nothing for people to bring.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Four warnings about working for yourself",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "Which warning worries you most?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-17-warnings.pptx",
+  "pdf": "decks/work-for-yourself-17-warnings.pdf"
+ },
+ {
+  "slug": "work-for-yourself-18-next-steps",
+  "name": "Next Steps",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 18,
+  "of": 22,
+  "goal": "Leave with four next steps for starting your freelance practice, each with a date.",
+  "time": "4 min",
+  "minutes": 4,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Four next steps after the workshop",
+    "time": "1:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Put a date on each next step",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Which step will you do this week?",
+    "time": "1:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-18-next-steps.pptx",
+  "pdf": "decks/work-for-yourself-18-next-steps.pdf"
+ },
+ {
+  "slug": "work-for-yourself-19-dancing-with-fears",
+  "name": "Dancing with Fears",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 19,
+  "of": 22,
+  "goal": "Name the fears that come with working for yourself, and see how many people share the same fears.",
+  "time": "4 min",
+  "minutes": 4,
+  "size": "Any size",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Nothing for people to bring.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Five common fears about freelancing",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "Which of these fears do you share?",
+    "time": "2:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-19-dancing-with-fears.pptx",
+  "pdf": "decks/work-for-yourself-19-dancing-with-fears.pdf"
+ },
+ {
+  "slug": "work-for-yourself-20-fear-inventory",
+  "name": "Fear Inventory",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 20,
+  "of": 22,
+  "goal": "List every fear you have about starting a freelance practice, then talk the fears through with a partner.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Write down all of your fears",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How many of your fears are shared?",
+    "time": "3:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-20-fear-inventory.pptx",
+  "pdf": "decks/work-for-yourself-20-fear-inventory.pdf"
+ },
+ {
+  "slug": "work-for-yourself-21-fear-dance",
+  "name": "Fear Dance",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 21,
+  "of": 22,
+  "goal": "Stand up, shake off your fears and breathe out.",
+  "time": "3 min",
+  "minutes": 3,
+  "size": "Any size",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Room to stand and move. Music is optional.",
+  "tags": [
+   "fun",
+   "five-minute",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Stand up and find some space",
+    "time": "0:30",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Shake off your fears",
+    "time": "1:30",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Breathe out slowly",
+    "time": "1:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-21-fear-dance.pptx",
+  "pdf": "decks/work-for-yourself-21-fear-dance.pdf"
+ },
+ {
+  "slug": "work-for-yourself-22-find-your-dap",
+  "name": "Find Your DAP",
+  "series": "Work for Yourself",
+  "seriesSlug": "work-for-yourself",
+  "n": 22,
+  "of": 22,
+  "goal": "Set a do-anything price for a job you don't want, and say the price to a partner playing the client.",
+  "time": "5 min",
+  "minutes": 5,
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "alone": false,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "serious",
+   "playful + creative"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Your do-anything price",
+    "time": "1:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Set your price for a job you don't want",
+    "time": "2:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Can you say your DAP out loud?",
+    "time": "2:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/work-for-yourself-22-find-your-dap.pptx",
+  "pdf": "decks/work-for-yourself-22-find-your-dap.pdf"
+ },
+ {
+  "slug": "ai-agents-01-how-should-you-use-ai",
+  "name": "How Should You Use AI?",
+  "series": "AI Agents Workshop",
+  "seriesSlug": "ai-agents",
+  "n": 1,
+  "of": 6,
+  "goal": "See what's been made with AI and decide where AI actually helps you.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Any size",
+  "mode": "Solo or group",
+  "alone": true,
+  "materials": "A projector for the show and tell. People need nothing else.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Show what you've made with AI this month",
+    "time": "6:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Walk through one AI workflow",
+    "time": "4:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "What AI can and cannot do",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "Where would AI actually help you?",
+    "time": "2:00",
+    "who": "Alone or in pairs"
+   }
+  ],
+  "pptx": "decks/ai-agents-01-how-should-you-use-ai.pptx",
+  "pdf": "decks/ai-agents-01-how-should-you-use-ai.pdf"
+ },
+ {
+  "slug": "ai-agents-02-brainstorm-3-5-ideas",
+  "name": "Brainstorm 3–5 Ideas",
+  "series": "AI Agents Workshop",
+  "seriesSlug": "ai-agents",
+  "n": 2,
+  "of": 6,
+  "goal": "List 3–5 things you care about making with AI.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "Paper and a pen for everyone.",
+  "tags": [
+   "playful + creative"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Build one thing in four steps",
+    "time": "1:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Five kinds of things Claude can build",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "List 3–5 ideas that would help your work now",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "Which idea do you care about most?",
+    "time": "2:00",
+    "who": "Alone or in pairs"
+   }
+  ],
+  "pptx": "decks/ai-agents-02-brainstorm-3-5-ideas.pptx",
+  "pdf": "decks/ai-agents-02-brainstorm-3-5-ideas.pdf"
+ },
+ {
+  "slug": "ai-agents-03-10-claude-commandments",
+  "name": "10 Claude Commandments",
+  "series": "AI Agents Workshop",
+  "seriesSlug": "ai-agents",
+  "n": 3,
+  "of": 6,
+  "goal": "Learn ten prompts that start a project well and keep your work with Claude on track.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Any size",
+  "mode": "Solo or group",
+  "alone": true,
+  "materials": "A projector to show the commandments. People can follow along on paper or a laptop.",
+  "tags": [
+   "serious",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Starting a project",
+    "time": "4:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Collaborating with Claude",
+    "time": "4:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "Which commandment will you try first?",
+    "time": "2:00",
+    "who": "Alone or in pairs"
+   }
+  ],
+  "pptx": "decks/ai-agents-03-10-claude-commandments.pptx",
+  "pdf": "decks/ai-agents-03-10-claude-commandments.pdf"
+ },
+ {
+  "slug": "ai-agents-04-build-with-ai-cowork-artifacts",
+  "name": "Build with AI: Cowork + Artifacts",
+  "series": "AI Agents Workshop",
+  "seriesSlug": "ai-agents",
+  "n": 4,
+  "of": 6,
+  "goal": "Build one thing you care about with Claude Cowork and Artifacts.",
+  "time": "60 min",
+  "minutes": 60,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop with Claude for everyone, and a projector for the prompt tips.",
+  "tags": [
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Write your best first prompt",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Build your idea in Claude Cowork",
+    "time": "50:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What did Claude build for you?",
+    "time": "5:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/ai-agents-04-build-with-ai-cowork-artifacts.pptx",
+  "pdf": "decks/ai-agents-04-build-with-ai-cowork-artifacts.pdf"
+ },
+ {
+  "slug": "ai-agents-05-iterate-with-ai",
+  "name": "Iterate with AI",
+  "series": "AI Agents Workshop",
+  "seriesSlug": "ai-agents",
+  "n": 5,
+  "of": 6,
+  "goal": "Improve what you built by testing the build and asking for changes.",
+  "time": "15 min",
+  "minutes": 15,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A laptop with Claude for everyone, with the build from the last workshop open.",
+  "tags": [
+   "serious"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Ask for changes in one clear format",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Test your build and screenshot problems",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Send Claude your changes",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What got better after your changes?",
+    "time": "2:00",
+    "who": "In pairs"
+   }
+  ],
+  "pptx": "decks/ai-agents-05-iterate-with-ai.pptx",
+  "pdf": "decks/ai-agents-05-iterate-with-ai.pdf"
+ },
+ {
+  "slug": "ai-agents-06-share-and-final-tips",
+  "name": "Share + Final Tips",
+  "series": "AI Agents Workshop",
+  "seriesSlug": "ai-agents",
+  "n": 6,
+  "of": 6,
+  "goal": "Show what you made and leave with a few emotional tips for keeping going.",
+  "time": "10 min",
+  "minutes": 10,
+  "size": "Whole class",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Laptops with each person's build open, and a projector for showing work.",
+  "tags": [
+   "fun"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Get a link to share your build",
+    "time": "2:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What did you make, and who is the build for?",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Final emotional tips for keeping going",
+    "time": "3:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/ai-agents-06-share-and-final-tips.pptx",
+  "pdf": "decks/ai-agents-06-share-and-final-tips.pdf"
+ },
+ {
+  "slug": "other-01-failure-by-design",
+  "name": "Failure by Design",
+  "series": "Standalone workshops",
+  "seriesSlug": "standalone",
+  "n": 1,
+  "of": null,
+  "goal": "Rethink failure: name three of your own fails, then help a partner get unstuck.",
+  "time": "45 min",
+  "minutes": 45,
+  "size": "About 100, in pairs",
+  "mode": "Pairs + group",
+  "alone": false,
+  "materials": "Paper and a pen for everyone, plus a fail wall: a wall for sticky notes, or a shared online board.",
+  "tags": [
+   "serious",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Things I've made, and how each one failed",
+    "time": "8:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Tell your first failure story",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What happened after your recent fail?",
+    "time": "6:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "talk",
+    "title": "Tell your second failure story",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Help your partner get unstuck",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "talk",
+    "title": "Tell your third failure story",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Brainstorm ways to feel less stressed",
+    "time": "5:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "What did your failure lead to?",
+    "time": "6:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/other-01-failure-by-design.pptx",
+  "pdf": "decks/other-01-failure-by-design.pdf"
+ },
+ {
+  "slug": "other-02-wtf-just-happened",
+  "name": "WTF Just Happened",
+  "series": "Standalone workshops",
+  "seriesSlug": "standalone",
+  "n": 2,
+  "of": null,
+  "goal": "Reflect on a semester with a Year Passport, a pipe cleaner sculpture and one word from a partner.",
+  "time": "60 min",
+  "minutes": 60,
+  "size": "Whole group",
+  "mode": "Group + pairs",
+  "alone": false,
+  "materials": "Pipe cleaners and a printed Year Passport for everyone, pens, and room to walk around.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "share",
+    "title": "Which cat are you feeling like today?",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Fill in your Year Passport",
+    "time": "10:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Sculpt your semester in pipe cleaners",
+    "time": "10:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Walk the room and find a partner",
+    "time": "4:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "share",
+    "title": "What's one word for your partner's semester?",
+    "time": "18:00",
+    "who": "In pairs"
+   },
+   {
+    "type": "share",
+    "title": "How did finding your word feel?",
+    "time": "10:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Find the people whose words you want to hear",
+    "time": "5:00",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/other-02-wtf-just-happened.pptx",
+  "pdf": "decks/other-02-wtf-just-happened.pdf"
+ },
+ {
+  "slug": "other-03-how-to-dance-alone",
+  "name": "How To Dance Alone",
+  "series": "Standalone workshops",
+  "seriesSlug": "standalone",
+  "n": 3,
+  "of": null,
+  "goal": "Dance freely on your own, guided from warm-up to release.",
+  "time": "45 min",
+  "minutes": 45,
+  "size": "Any size",
+  "mode": "Solo",
+  "alone": true,
+  "materials": "A blindfold for anyone who wants one (closed eyes work too), music with a DJ or speaker, and an open floor.",
+  "tags": [
+   "fun",
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "This is not a class about dance moves",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Find your own space on the floor",
+    "time": "3:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Wake up your body one part at a time",
+    "time": "12:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Build a bubble around yourself",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Dance down to the floor and back up",
+    "time": "5:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Notice what your body is holding",
+    "time": "10:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Slow down and thank your body",
+    "time": "5:00",
+    "who": "Alone"
+   }
+  ],
+  "pptx": "decks/other-03-how-to-dance-alone.pptx",
+  "pdf": "decks/other-03-how-to-dance-alone.pdf"
+ },
+ {
+  "slug": "other-04-tonos-art-and-music",
+  "name": "Tonos Art + Music",
+  "series": "Standalone workshops",
+  "seriesSlug": "standalone",
+  "n": 4,
+  "of": null,
+  "goal": "Look closely at two artworks, sit in a minute of silence, react with music, then share in small groups.",
+  "time": "55 min",
+  "minutes": 55,
+  "size": "Breakouts of 3",
+  "mode": "Group",
+  "alone": false,
+  "materials": "A video call with breakout rooms, two artworks to share on screen, and the Tonos app on everyone's phone.",
+  "tags": [
+   "playful + creative",
+   "standalone"
+  ],
+  "steps": [
+   {
+    "type": "talk",
+    "title": "Meet the hosts and set up Tonos",
+    "time": "10:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "talk",
+    "title": "Look closely at the first artwork",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Sit in silence with the first artwork",
+    "time": "1:00",
+    "who": "Alone"
+   },
+   {
+    "type": "you",
+    "title": "Turn your reaction into music with Tonos",
+    "time": "9:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "What did your Tonos song feel like?",
+    "time": "5:00",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Make a Tonos song for the second artwork",
+    "time": "15:00",
+    "who": "Alone"
+   },
+   {
+    "type": "share",
+    "title": "How did your two reactions differ?",
+    "time": "10:00",
+    "who": "In threes"
+   }
+  ],
+  "pptx": "decks/other-04-tonos-art-and-music.pptx",
+  "pdf": "decks/other-04-tonos-art-and-music.pdf"
+ },
+ {
+  "slug": "other-05-music-video-week",
+  "name": "Music Video Week",
+  "series": "Standalone workshops",
+  "seriesSlug": "standalone",
+  "n": 5,
+  "of": null,
+  "goal": "Plan, shoot and edit a music video, then screen the videos at a cinema night.",
+  "time": "3 days",
+  "minutes": null,
+  "size": "Small groups",
+  "mode": "Group",
+  "alone": false,
+  "materials": "Phones or cameras, laptops with editing software, a phone to play the song, and a screen for cinema night.",
+  "tags": [
+   "fun",
+   "playful + creative"
+  ],
+  "steps": [
+   {
+    "type": "you",
+    "title": "Plan one music video",
+    "time": "Day 1",
+    "who": "Small groups"
+   },
+   {
+    "type": "talk",
+    "title": "Teach the cameras and one golden rule",
+    "time": "Day 1",
+    "who": "Whole room"
+   },
+   {
+    "type": "you",
+    "title": "Shoot the whole song, start to finish",
+    "time": "Day 2",
+    "who": "Small groups"
+   },
+   {
+    "type": "you",
+    "title": "Edit the video together",
+    "time": "Day 3",
+    "who": "Small groups"
+   },
+   {
+    "type": "share",
+    "title": "What did each group make?",
+    "time": "Day 3",
+    "who": "Whole room"
+   }
+  ],
+  "pptx": "decks/other-05-music-video-week.pptx",
+  "pdf": "decks/other-05-music-video-week.pdf"
+ }
+]

@@ -1,0 +1,1366 @@
+[
+ {
+  "out": "info-arch-18-insight-gifts.pptx",
+  "name": "Insight Gifts",
+  "series": "Information Architecture",
+  "seq": "workshop 18 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 18 OF 34",
+  "goal": "Come up with 2–3 gifts that show a dream company a real insight about its work.",
+  "facts": "25 min  ·  Any size  ·  Solo or group",
+  "time": "25 min",
+  "size": "Any size",
+  "mode": "Solo or group",
+  "materials": "A laptop or paper for each person, a list of companies people would love to work for, and a screen with sound.",
+  "tags": "serious  ·  playful + creative",
+  "prep": [
+   "Gather two or three insight gifts to show: your own, or examples you admire",
+   "Cue up Shane Wighton's video, How To Get Hired By A Startup When You Don't Know Anyone",
+   "Ask everyone to bring a list of companies they would love to work for"
+  ],
+  "total": "25:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Examples",
+    "title": "An insight gift can be your cover letter",
+    "body": [
+     "A gift shows a company a real insight about its work",
+     "A website version of a program's PDF workbook",
+     "A bug report and new product line for a camera maker",
+     "A plan for a design school to fund tuition with tea bowls"
+    ],
+    "time": "10:00",
+    "who": "Whole room",
+    "notes": "Show your own insight gifts, or two or three you admire. The first run showed three of the teacher's: a full website version of the PDF workbook from Harvard's Human Flourishing Program, a bug report and well-scoped new product line for a camera design company, and a proposal for how a Japanese design school could cover its students' tuition with matcha tea bowls. Each gift did the job of a cover letter by showing the work instead of describing the work."
+   },
+   {
+    "type": "talk",
+    "short": "Video",
+    "title": "Watch Shane Wighton's video on getting hired",
+    "body": [
+     "How To Get Hired By A Startup When You Don't Know Anyone, by Shane Wighton",
+     "Watch for what the maker built, and for whom",
+     "Notice what the gift shows that a resume can't"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The first run gave the video a 5-minute slot, so cue up the part you want to show. Afterwards, ask the room what the gift proved about the maker."
+   },
+   {
+    "type": "you",
+    "short": "Brainstorm",
+    "title": "Brainstorm 2–3 insight gifts for each company",
+    "body": [
+     "Open your list of companies you'd love to work for",
+     "Add a column called Insight Gift Ideas",
+     "Write 2–3 things you could design for each company"
+    ],
+    "time": "10:00",
+    "who": "Alone or in pairs",
+    "notes": "In the first run everyone added the column to their jobsheet, a spreadsheet of co-op jobs they had built the week before. Any list of dream companies works. Push for designed things, not more applications: a prototype, a redesign, a map, a short study."
+   }
+  ],
+  "teach": [
+   "Run Insight Gifts once people have a list of dream companies",
+   "Short on time: show one example and skip the video",
+   "Make one of the gifts a later assignment, as the first run did"
+  ],
+  "learn": [
+   "List five companies you would love to work for",
+   "Write 2–3 gift ideas for each company, then make the smallest one",
+   "Send the gift with a short, friendly note and see who writes back"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Part of a job-search block in a portfolio class. Instead of sending another application, people plan small made things that prove they understand a company's work."
+ },
+ {
+  "out": "info-arch-19-cover-letter-melee.pptx",
+  "name": "Cover Letter Melee",
+  "series": "Information Architecture",
+  "seq": "workshop 19 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 19 OF 34",
+  "goal": "Play an overworked hiring manager and pick 3 letters from a packet in 15 minutes.",
+  "facts": "20 min  ·  Small groups  ·  Group",
+  "time": "20 min",
+  "size": "Small groups",
+  "mode": "Group",
+  "materials": "One printed packet of cover letters for each small group, and a timer the room can see.",
+  "tags": "fun  ·  serious  ·  standalone",
+  "prep": [
+   "Print one packet of ten or more cover letters for each group",
+   "Use the class's own letters with permission, or sample letters",
+   "Split the room into small groups",
+   "Have a timer the room can see"
+  ],
+  "total": "20:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Pick 3",
+    "title": "Pick 3 people to interview",
+    "body": [
+     "You're an overworked designer at Company Co., hiring help",
+     "Friday, 6pm: you finished only half your work this week",
+     "A packet of cover letters arrived, and you can interview only 3 people",
+     "Read as much as you can and track who you pick"
+    ],
+    "time": "15:00",
+    "who": "In small groups",
+    "notes": "Read the scene out loud, slowly, then start the 15-minute timer. The time pressure is the point: a real hiring manager skims, and people feel which letters survive a skim. In the first run the packet held the class's own cover letters from the week before."
+   },
+   {
+    "type": "share",
+    "short": "Debrief",
+    "title": "What made a cover letter good or bad?",
+    "body": [
+     "What did you notice?",
+     "What made a good cover letter?",
+     "What made a bad cover letter?",
+     "What will you change in yours?"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "Collect answers on the board. In the first run everyone could revise their cover letters for free until midnight that night, which turned the debrief straight into action."
+   }
+  ],
+  "teach": [
+   "Run the melee right after people write their first cover letters",
+   "Offer a free revision deadline so the lessons land at once",
+   "Pair the melee with a short talk on telling a story in a letter"
+  ],
+  "learn": [
+   "Find five sample cover letters and give yourself 5 minutes to pick one",
+   "Reread your own letter as if you had 30 seconds to spare",
+   "Ask a friend which line of your letter they remember"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "A role-play from a job-search block. People read cover letters the way a tired hiring manager does, and learn in minutes what makes a letter worth an interview."
+ },
+ {
+  "out": "info-arch-20-critique-my-portfolio.pptx",
+  "name": "Critique My Portfolio",
+  "series": "Information Architecture",
+  "seq": "workshop 20 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 20 OF 34",
+  "goal": "Practice giving critique on the teacher's own portfolio before critiquing each other.",
+  "facts": "10 min  ·  Whole class  ·  Group",
+  "time": "10 min",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "The teacher's portfolio on a projector or big screen, and a timer for the volunteer facilitator.",
+  "tags": "serious",
+  "prep": [
+   "Open your own portfolio on the projector",
+   "Write the four phases of the Critical Response Process on the board",
+   "Pick a volunteer facilitator with a timer"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Setup",
+    "title": "One volunteer runs the critique",
+    "body": [
+     "One volunteer is the facilitator and keeps time",
+     "Everyone else gives feedback on the teacher's portfolio",
+     "Each phase gets 2 minutes"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The four phases come from Liz Lerman's Critical Response Process. The first run taught the phases with the word SLANG: Say what was meaningful, Listen to their questions, Ask Neutral questions, Gift your opinions. This workshop came right after a 5-minute talk on telling stories in a cover letter and a 10-minute introduction to the Critical Response Process."
+   },
+   {
+    "type": "share",
+    "short": "Meaning",
+    "title": "What was meaningful in this portfolio?",
+    "body": [
+     "Start with what worked",
+     "Use the frame: “I appreciated X about the project.”",
+     "Name the project and the moment"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "Keep the room on statements of meaning. If someone slips into advice, the facilitator holds the advice for the last phase."
+   },
+   {
+    "type": "share",
+    "short": "Questions",
+    "title": "What does the designer want to know?",
+    "body": [
+     "The designer asks the room questions about the portfolio",
+     "Feedbackers ask: “What would you like my thoughts on first?”",
+     "Answer the designer's questions before anything else"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "As the designer, ask two or three real questions about your own portfolio. Show the openness you want people to show later."
+   },
+   {
+    "type": "share",
+    "short": "Neutral",
+    "title": "What were you hoping for?",
+    "body": [
+     "Ask questions with no opinion hidden inside",
+     "Try: “What were you hoping for by doing Y?”",
+     "Avoid advice dressed up as a question"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "A neutral question has no right answer. If a question starts with “Have you thought about…”, the question is an opinion and waits for the next phase."
+   },
+   {
+    "type": "share",
+    "short": "Opinions",
+    "title": "May I share an opinion?",
+    "body": [
+     "Ask before you give an opinion",
+     "Try: “I have an opinion about Z, would you like to hear it?”",
+     "The designer can say no"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The designer's right to decline an opinion is what makes the room feel safe. Thank the room, and point to Portfolio CRP in Threes, where everyone gets a turn as the designer."
+   }
+  ],
+  "teach": [
+   "Critique your own work first, so people see the process is safe",
+   "Follow with Portfolio CRP in Threes, next in the series",
+   "Watch for opinions sneaking into the earlier phases"
+  ],
+  "learn": [
+   "Ask a friend to run the four phases on your portfolio",
+   "Write your questions for the designer phase before you start",
+   "Read Liz Lerman's writing on the Critical Response Process"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "The teacher goes first. Before people critique each other, they practice the Critical Response Process on the teacher's own portfolio, which shows the process is safe and fair."
+ },
+ {
+  "out": "info-arch-21-portfolio-crp-in-threes.pptx",
+  "name": "Portfolio CRP in Threes",
+  "series": "Information Architecture",
+  "seq": "workshop 21 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 21 OF 34",
+  "goal": "Run Liz Lerman's Critical Response Process on each other's portfolios in groups of three.",
+  "facts": "40 min  ·  Groups of 3  ·  Group",
+  "time": "40 min",
+  "size": "Groups of 3",
+  "mode": "Group",
+  "materials": "A laptop with a portfolio for each person, and a timer for each group's facilitator.",
+  "tags": "serious",
+  "prep": [
+   "Ask everyone to bring a laptop with their portfolio ready",
+   "Write the four phases on the board, with a sample sentence for each",
+   "Seat people in threes"
+  ],
+  "total": "40:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Roles",
+    "title": "Three roles and four phases",
+    "body": [
+     "Roles: one designer, one facilitator, one feedbacker",
+     "The facilitator keeps time: 2 minutes per phase",
+     "Phases: meaning, the designer's questions, neutral questions, opinions",
+     "Rotate roles until everyone has been the designer"
+    ],
+    "time": "4:00",
+    "who": "Whole room",
+    "notes": "The phases come from Liz Lerman's Critical Response Process, taught in the first run as SLANG: Say what was meaningful (“I appreciated X about the project”), Listen to their questions (“What would you like my thoughts on first?”), Ask Neutral questions (“What were you hoping for by doing Y?”), Gift your opinions (“I have an opinion about Z, would you like to hear it?”)."
+   },
+   {
+    "type": "you",
+    "short": "Round 1",
+    "title": "Critique the first portfolio",
+    "body": [
+     "Designer: show your portfolio and ask your questions",
+     "Facilitator: call the next phase every 2 minutes",
+     "Feedbacker: go through the four phases in order"
+    ],
+    "time": "12:00",
+    "who": "In threes",
+    "notes": "Four phases take 8 minutes; the rest is setup and handover. The first run gave the whole activity 40 minutes, so the three 12-minute rounds are a suggestion."
+   },
+   {
+    "type": "you",
+    "short": "Round 2",
+    "title": "Switch roles and critique the second portfolio",
+    "body": [
+     "Pass the designer role to the next person",
+     "Facilitator: call the next phase every 2 minutes",
+     "Feedbacker: go through the four phases in order"
+    ],
+    "time": "12:00",
+    "who": "In threes",
+    "notes": "Walk between groups and listen for opinions creeping into the early phases. A quiet reminder to the facilitator is enough."
+   },
+   {
+    "type": "you",
+    "short": "Round 3",
+    "title": "Switch roles and critique the third portfolio",
+    "body": [
+     "Pass the designer role to the last person",
+     "Facilitator: call the next phase every 2 minutes",
+     "Designers: write down the first change you'll make"
+    ],
+    "time": "12:00",
+    "who": "In threes",
+    "notes": "When the last round ends, ask each designer to note one change to make first. In the next class the first run gave the same exercise another 10 minutes."
+   }
+  ],
+  "teach": [
+   "Run Critique My Portfolio first, so people have seen the phases",
+   "Short on time: one 10-minute round, as the next class in the first run did",
+   "Watch the facilitators: good timekeeping keeps opinions in their place"
+  ],
+  "learn": [
+   "Ask two friends to take the facilitator and feedbacker roles",
+   "Write your questions for the designer phase in advance",
+   "Rerun the process after you revise and compare the notes"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Follows Critique My Portfolio. Now everyone gets a full Critical Response Process on their own portfolio, with a facilitator keeping the feedback kind and useful."
+ },
+ {
+  "out": "info-arch-22-incorporating-feedback.pptx",
+  "name": "Incorporating Feedback",
+  "series": "Information Architecture",
+  "seq": "workshop 22 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 22 OF 34",
+  "goal": "See how the teacher used the class's feedback, then turn your own feedback into a list of changes.",
+  "facts": "5 min  ·  Any size  ·  Solo",
+  "time": "5 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "Each person's feedback notes from the last critique, and paper and a pen.",
+  "tags": "five-minute  ·  serious",
+  "prep": [
+   "Make three or four real changes to your own work from the class's feedback",
+   "Put before and after views of the changes on screen",
+   "Ask everyone to bring their feedback notes from the last critique"
+  ],
+  "total": "5:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Example",
+    "title": "What I changed after your feedback",
+    "body": [
+     "Added text labels to tiles that had no text in the image",
+     "Made a past tile bounce",
+     "Spread the tiles out more",
+     "Changed the About tile image"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "These are the four changes the teacher made to their own portfolio after the class's critique in the first run. Swap in your own changes. The point is to show that feedback turns into small, specific edits, and that the teacher takes the class's feedback seriously."
+   },
+   {
+    "type": "you",
+    "short": "List",
+    "title": "Turn your feedback into a list of changes",
+    "body": [
+     "Reread your feedback notes",
+     "Rewrite each note as one specific change",
+     "Circle the change you'll make first"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "The original slide only shows the teacher's changes. This step is one way to turn the example into a workshop for everyone."
+   }
+  ],
+  "teach": [
+   "Open the class after any critique with Incorporating Feedback",
+   "Make your changes visible: before and after beats a list",
+   "Stretch to 15 minutes and let people make the first change in class"
+  ],
+  "learn": [
+   "Gather the last feedback you got on a project",
+   "Rewrite each comment as one small, specific change",
+   "Make the easiest change today and show the person who gave the note"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "A five-minute opener after a critique. The teacher shows real changes made from the class's feedback, which closes the loop and shows what good revision looks like."
+ },
+ {
+  "out": "info-arch-23-steal-like-a-designer.pptx",
+  "name": "Steal Like a Designer",
+  "series": "Information Architecture",
+  "seq": "workshop 23 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 23 OF 34",
+  "goal": "Collect references for your portfolio and save the best ones to Are.na.",
+  "facts": "15 min  ·  Any size  ·  Solo",
+  "time": "15 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop and a free Are.na account for each person.",
+  "tags": "playful + creative  ·  standalone",
+  "prep": [
+   "Pick five or six portfolios that do something unexpected",
+   "Include your own older portfolio if you have one",
+   "Ask everyone to make a free Are.na account before class"
+  ],
+  "total": "15:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Examples",
+    "title": "Good designers steal from references",
+    "body": [
+     "Look at portfolios that break the usual template",
+     "Example: Bruno Simon's portfolio, built as a driving game",
+     "Name one feature you would borrow from each portfolio",
+     "Save what you like in one place, like Are.na"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The first run showed six portfolios on screen: Bruno Simon's driving game, several portfolios by other designers, and the teacher's own old site. For each portfolio, ask the room what they would steal."
+   },
+   {
+    "type": "you",
+    "short": "Collect",
+    "title": "Collect references in an Are.na channel",
+    "body": [
+     "Make an Are.na channel for your portfolio",
+     "Save at least ten references: layouts, type, motion, whole sites",
+     "Add a note to each block saying what you'd steal"
+    ],
+    "time": "8:00",
+    "who": "Alone",
+    "notes": "The original slide is a short talk that ends with Are.na as the place to save what you like. The collecting and sharing steps are one way to run this workshop, and ten references is a suggested target."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "What will you steal first?",
+    "body": [
+     "Show your favorite reference",
+     "Say which feature you'll steal and where the feature goes in your portfolio"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "Ask two or three people to share. Steal features, not whole identities."
+   }
+  ],
+  "teach": [
+   "Run Steal Like a Designer before people redesign their portfolios",
+   "Ask people to name two features to steal in the next assignment",
+   "Watch for copying whole sites: steal features, not identities"
+  ],
+  "learn": [
+   "Start an Are.na channel for one project you're working on",
+   "Save one reference every day for a week",
+   "Build one stolen feature into your work and note where the idea came from"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "A short reference hunt before a portfolio rebuild. People look at portfolios that break the mold, then start a habit of saving and naming what they would borrow."
+ },
+ {
+  "out": "info-arch-24-make-a-cup-of-tea.pptx",
+  "name": "Make a Cup of Tea",
+  "series": "Information Architecture",
+  "seq": "workshop 24 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 24 OF 34",
+  "goal": "Write instructions for making a cup of tea, and learn how exact you need to be with AI.",
+  "facts": "20 min  ·  Pairs  ·  Pairs + group",
+  "time": "20 min",
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "materials": "Paper and a pen for each pair. A kettle, tea and cups are optional, for acting out the steps.",
+  "tags": "fun  ·  playful + creative  ·  standalone",
+  "prep": [
+   "Have paper and pens for every pair",
+   "Optional: set out a kettle, tea bags, cups and milk",
+   "Have a short example of your own AI workflow ready to show"
+  ],
+  "total": "20:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Write",
+    "title": "Write instructions for making a cup of tea",
+    "body": [
+     "Write step-by-step instructions together",
+     "Assume the reader has never made tea",
+     "Number every step"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "The original slide only asks: make a cup of tea – how would you write those instructions? These steps are one way to run this workshop."
+   },
+   {
+    "type": "you",
+    "short": "Follow",
+    "title": "Follow another pair's tea instructions exactly",
+    "body": [
+     "Swap instructions with another pair",
+     "Act out each step exactly as written, and nothing more",
+     "Mark every spot where the instructions broke down"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "Encourage people to be painfully literal, like a machine. If the instructions never say to fill the kettle, the kettle stays empty."
+   },
+   {
+    "type": "talk",
+    "short": "AI",
+    "title": "AI follows instructions just as literally",
+    "body": [
+     "AI can make your ideas interactive, polished and sharper, and help you research",
+     "AI cannot have good ideas for you",
+     "Show the AI what's wrong with screenshots",
+     "Write each change as a problem and an expectation"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "In the first run this led into the teacher's own way of building a portfolio with AI. The change format on the slide was: Problem: this is what's happening. Expectation: what I want to happen."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "What did your tea instructions leave out?",
+    "body": [
+     "Read out the step that broke down first",
+     "How would you rewrite that step for an AI?"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "Collect the gaps on the board. Most are things a person knows without being told, which is exactly what an AI needs spelled out."
+   }
+  ],
+  "teach": [
+   "Run the tea exercise before anyone uses AI to build a project",
+   "Real tea makes the exercise funnier: bring a kettle if you can",
+   "Follow with time to write a real prompt for a real project"
+  ],
+  "learn": [
+   "Write tea instructions and ask a friend to follow the steps literally",
+   "Rewrite the steps that failed",
+   "Use the problem and expectation format in your next AI prompt"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Opens a class on designing with AI. A familiar task shows how much people leave unsaid, which is exactly what trips up an AI collaborator."
+ },
+ {
+  "out": "info-arch-25-ux-experience-audit-field-trip.pptx",
+  "name": "UX Experience Audit field trip",
+  "series": "Information Architecture",
+  "seq": "workshop 25 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 25 OF 34",
+  "goal": "Audit the experience at a place nearby, then score the place on desirability, feasibility and viability.",
+  "facts": "60 min  ·  Pairs  ·  Pairs + group",
+  "time": "60 min",
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "materials": "A phone for photos and notes, and paper and a pen, for each pair, and places under 5 minutes' walk away.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "List a few businesses within a 5-minute walk",
+   "Plan to walk to one place yourself with anyone who wants to join",
+   "Put the three kinds of data and the three scores on screen",
+   "Set a firm time for everyone to be back"
+  ],
+  "total": "60:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Data",
+    "title": "An audit needs three kinds of data",
+    "body": [
+     "Qualitative: descriptions of what works and what doesn't",
+     "Quantitative: numbers, like customers, staff or wait time",
+     "Hands-on: interviews and small experiments",
+     "Back all three up with photos, video or screenshots"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "In the first run a short data visualization talk came first: kinds of data (qualitative words and quantitative numbers) and ways to gather data (observation, surveys, interviews and experiments). The slide calls the third kind interactive."
+   },
+   {
+    "type": "you",
+    "short": "Plan",
+    "title": "Pick a place under 5 minutes' walk away",
+    "body": [
+     "Brainstorm a business you can visit today",
+     "Share your pick with the class",
+     "Plan one of each kind of data you'll gather there"
+    ],
+    "time": "10:00",
+    "who": "In pairs",
+    "notes": "In the first run the teacher walked to the campus coffee shop with anyone who wanted to join. Keep the 5-minute limit firm, or the walk eats the audit."
+   },
+   {
+    "type": "you",
+    "short": "Audit",
+    "title": "Audit the place's experience",
+    "body": [
+     "Journal what works well and what doesn't",
+     "Record numbers for one part of the experience, like time to get served",
+     "Take photos, video or screenshots",
+     "Score the place on desirability, feasibility and viability"
+    ],
+    "time": "35:00",
+    "who": "In pairs",
+    "notes": "Desirability: do people want this? Feasibility: can the technology and setup deliver the experience? Viability: will the business make money? The slide gives one hour for the whole trip; the split between planning, audit and share-out is a suggestion."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "What's the biggest design problem you found?",
+    "body": [
+     "Name the place and the problem",
+     "Show one photo and one number",
+     "Give your three scores"
+    ],
+    "time": "10:00",
+    "who": "Whole room",
+    "notes": "The first run set a time for everyone to be back for this share-out. The audit then fed a project: an insight gift for a dream company."
+   }
+  ],
+  "teach": [
+   "Run the audit right after a talk on kinds of data",
+   "Shorter version: one shop for 15 minutes, as in the Dunkin' UX Audit",
+   "Watch for pairs who only describe: push for one number"
+  ],
+  "learn": [
+   "Audit a shop you visit often, with one number and one photo",
+   "Score the shop on desirability, feasibility and viability",
+   "Sketch one change that would fix the biggest problem"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "A field trip that starts a data visualization unit. People leave the classroom, gather real data about a real experience, and come back with a design problem worth solving."
+ },
+ {
+  "out": "info-arch-26-sleep-survey-data-viz.pptx",
+  "name": "Sleep Survey Data Viz",
+  "series": "Information Architecture",
+  "seq": "workshop 26 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 26 OF 34",
+  "goal": "Turn the class's sleep data into one graph and one poetic graphic, then present both.",
+  "facts": "45 min  ·  Any size  ·  Solo or group",
+  "time": "45 min",
+  "size": "Any size",
+  "mode": "Solo or group",
+  "materials": "A short sleep survey the class fills in, a laptop and paper for each person, and a projector.",
+  "tags": "playful + creative  ·  standalone",
+  "prep": [
+   "Make a short online survey on student sleep, starting with: How many hours did you sleep last night?",
+   "Link the survey to a spreadsheet everyone can read",
+   "Have a few good and bad data graphics ready to show"
+  ],
+  "total": "45:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Survey",
+    "title": "Answer the class sleep survey",
+    "body": [
+     "Today's design topic: student sleep",
+     "Suggest a question or two to add to the survey",
+     "Answer the survey on a phone or laptop",
+     "Watch the answers fill the spreadsheet"
+    ],
+    "time": "15:00",
+    "who": "Whole room",
+    "notes": "The original slide shows the topic, the first question (How many hours did you sleep last night?) and a link to the survey. Adding questions together is one way to fill the 15 minutes."
+   },
+   {
+    "type": "you",
+    "short": "Make",
+    "title": "Turn two sleep insights into two graphics",
+    "body": [
+     "Choose 2 insights from the sleep data",
+     "Turn one insight into a graph",
+     "Turn the other insight into a poetic graphic",
+     "Save both graphics where the class can see the work"
+    ],
+    "time": "15:00",
+    "who": "Alone or in groups",
+    "notes": "A poetic graphic makes people feel the insight rather than read the numbers: a melting clock, a pillow chart, a drawing. In the first run both graphics went into each person's design journal."
+   },
+   {
+    "type": "share",
+    "short": "Present",
+    "title": "What do your graphics say about sleep?",
+    "body": [
+     "Show your graph and your poetic graphic",
+     "Say the insight in one sentence",
+     "Which graphic would convince someone to change?"
+    ],
+    "time": "15:00",
+    "who": "Whole room",
+    "notes": "Keep each presentation under a minute. The first run's big idea: people trust data but don't understand data, and a good visualization helps them understand and believe you."
+   }
+  ],
+  "teach": [
+   "Open with a short talk on when data graphics help and when graphics mislead",
+   "Any quick survey works: commute time, coffee, screen time",
+   "Watch for poetic graphics that lose the number: keep both"
+  ],
+  "learn": [
+   "Track your own sleep for a week",
+   "Make one graph and one poetic graphic from the week",
+   "Ask a friend which graphic made them care more"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Data visualization from data the room makes itself. Everyone answers a sleep survey, then turns the results into a plain graph and a poetic graphic, and learns how each one persuades."
+ },
+ {
+  "out": "info-arch-27-dunkin-ux-audit.pptx",
+  "name": "Dunkin' UX Audit",
+  "series": "Information Architecture",
+  "seq": "workshop 27 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 27 OF 34",
+  "goal": "Audit a nearby Dunkin', or any nearby coffee shop, in 15 minutes and score the shop's experience.",
+  "facts": "30 min  ·  Any size  ·  Solo or group",
+  "time": "30 min",
+  "size": "Any size",
+  "mode": "Solo or group",
+  "materials": "A phone for photos and notes for each person, and a Dunkin' or any coffee shop within a short walk.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Check that a Dunkin' or any nearby coffee shop is a short walk away",
+   "Put the three kinds of data and the three scores on screen",
+   "Set a time for everyone to be back"
+  ],
+  "total": "30:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Plan",
+    "title": "Plan three kinds of data to gather",
+    "body": [
+     "Qualitative: descriptions of what works and what doesn't",
+     "Quantitative: numbers, like customers, staff or wait time",
+     "Interactive: a short interview with a customer"
+    ],
+    "time": "5:00",
+    "who": "Alone or in pairs",
+    "notes": "In the first run a 5-minute talk on kinds of data and ways to gather data came first."
+   },
+   {
+    "type": "you",
+    "short": "Audit",
+    "title": "Audit the coffee shop for 15 minutes",
+    "body": [
+     "Walk over, then audit for 15 minutes",
+     "Journal what works well and what doesn't",
+     "Count one part of the experience and take photos",
+     "Score the shop on desirability, feasibility and viability"
+    ],
+    "time": "20:00",
+    "who": "Alone or in pairs",
+    "notes": "The slide gives 30 minutes in all, with 15 at the shop; the time for walking is an estimate. Desirability: do people want this? Feasibility: can the setup work? Viability: will the shop make money? In the first run the shop was the Dunkin' on campus."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "What would you fix first at the coffee shop?",
+    "body": [
+     "Name the problem you found",
+     "Back up the problem with one number or photo",
+     "Give your three scores"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The original slide has no share-out; this short one is a suggestion. In the first run the audit led straight into each person's own research assignment."
+   }
+  ],
+  "teach": [
+   "Use the Dunkin' UX Audit as a quick version of the full field trip",
+   "Pick a shop everyone knows, so the share-out compares notes",
+   "Watch for scores without reasons: ask for the evidence"
+  ],
+  "learn": [
+   "Audit your usual coffee shop on your next visit",
+   "Time three customers from line to coffee",
+   "Sketch one fix and score the fix on the same three measures"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "A fast, close-to-campus version of the experience audit. Everyone visits the same everyday place, so the room can compare data and scores straight away."
+ },
+ {
+  "out": "info-arch-28-share-out-with-card-suit-feedback.pptx",
+  "name": "Share-out with Card-suit Feedback",
+  "series": "Information Architecture",
+  "seq": "workshop 28 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 28 OF 34",
+  "goal": "Show your work in 2 minutes, and give everyone else fast written feedback with card-suit symbols.",
+  "facts": "45 min  ·  Whole class  ·  Group",
+  "time": "45 min",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "Paper slips marked ♦ and ♠ and a pen for everyone, a projector for presenters, and a timer.",
+  "tags": "serious",
+  "prep": [
+   "Cut a stack of paper slips: one per presenter for each person",
+   "Mark each slip with a ♦ and a ♠, or put the suits on screen",
+   "Set the presenting order and connect the projector"
+  ],
+  "total": "45:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Suits",
+    "title": "Feedback comes in two suits today",
+    "body": [
+     "For each presenter, write one ♦ and one ♠ on a slip",
+     "♦ diamond: something that shines",
+     "♠ spade: something to dig into",
+     "No ♥ or ♣ today. Sign your slip."
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The original slide asks for one ♦ and one ♠, and no ♥ or ♣, without saying what each suit means; the class had used all four suits earlier in the course. The meanings here are one way to read the suits, so use your own key if you have one."
+   },
+   {
+    "type": "you",
+    "short": "Present",
+    "title": "Show your portfolio in 2 minutes",
+    "body": [
+     "Each person shows their portfolio for 2 minutes",
+     "Everyone else writes a ♦ and a ♠ for that presenter",
+     "Hand the signed slips to the presenter"
+    ],
+    "time": "40:00",
+    "who": "One at a time",
+    "notes": "Keep strict time: at 2 minutes each, 40 minutes fits about 15 people with changeovers. The first run's prompt was simply: show us your portfolio!"
+   },
+   {
+    "type": "share",
+    "short": "Read",
+    "title": "What do your slips agree on?",
+    "body": [
+     "Read every slip you got",
+     "Circle any point that comes up more than once"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "This last step isn't on the original slide; it gives people a moment with their feedback before moving on. In the first run desk crits came next."
+   }
+  ],
+  "teach": [
+   "Use card-suit feedback whenever a share-out has more than ten people",
+   "Follow the share-out with Desk Crits, as the first run did",
+   "Watch for vague diamonds: ask people to name the exact thing"
+  ],
+  "learn": [
+   "Show your work to three friends for 2 minutes each",
+   "Ask each friend for one ♦ and one ♠ on paper",
+   "Turn the spades into a to-do list"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "A fast share-out for a big room. Every presenter leaves with a stack of short, signed notes, and the two suits keep each note short and focused."
+ },
+ {
+  "out": "info-arch-29-desk-crits.pptx",
+  "name": "Desk Crits",
+  "series": "Information Architecture",
+  "seq": "workshop 29 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 29 OF 34",
+  "goal": "Get a short one-on-one critique, turn each note into an action, and show the teacher what changed.",
+  "facts": "60 min  ·  Whole class  ·  One on one",
+  "time": "60 min",
+  "size": "Whole class",
+  "mode": "One on one",
+  "materials": "Each person's work in progress and a notebook, and a sign-up sheet or board with columns for names.",
+  "tags": "serious",
+  "prep": [
+   "Draw sign-up columns on the board",
+   "Plan what people work on while they wait for a crit",
+   "Keep a timer at your desk"
+  ],
+  "total": "60:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Sign up",
+    "title": "Sign up for a desk crit",
+    "body": [
+     "Add your name to a sign-up column",
+     "You get two meetings with the teacher: 4 minutes, then 1 minute",
+     "Work on your project while you wait"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "In one class the first run gave each person a single 3-minute crit; in the next class, a 4-minute crit and a 1-minute follow-up. The two-meeting version is shown here."
+   },
+   {
+    "type": "you",
+    "short": "First crit",
+    "title": "Get a 4-minute crit and act on the notes",
+    "body": [
+     "Show your work in progress",
+     "Take notes during the crit and number each note",
+     "Turn each note into an action step",
+     "Work through the action steps until your second meeting"
+    ],
+    "time": "40:00",
+    "who": "One on one",
+    "notes": "With about 10 people, first meetings take around 40 minutes. Everyone not in a crit keeps working."
+   },
+   {
+    "type": "share",
+    "short": "Second crit",
+    "title": "What changed since your first crit?",
+    "body": [
+     "Show the teacher what you changed",
+     "Get one more note in 1 minute",
+     "Keep working on the remaining action steps"
+    ],
+    "time": "17:00",
+    "who": "One on one",
+    "notes": "The quick second meeting tells people their changes are seen. The 17 minutes allow for 1-minute check-ins plus time to keep working; the split of the hour is a suggestion."
+   }
+  ],
+  "teach": [
+   "Hold desk crits in the week before a big deadline",
+   "Larger class: keep crits to 3 minutes and skip the second meeting",
+   "Watch for notes nobody writes down: ask to see the numbered list"
+  ],
+  "learn": [
+   "Ask a mentor for a 4-minute look at your work",
+   "Number every note and turn each note into an action",
+   "Book a 1-minute follow-up to show what changed"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Short, focused one-on-one feedback in a working class. Numbered notes and a quick second meeting turn critique into visible progress."
+ },
+ {
+  "out": "info-arch-30-toothbrush-interview-deep-dive.pptx",
+  "name": "Toothbrush Interview Deep-dive",
+  "series": "Information Architecture",
+  "seq": "workshop 30 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 30 OF 34",
+  "goal": "Interview each other round robin about brushing your teeth, to find insights for a client brief.",
+  "facts": "25 min  ·  Groups of 3  ·  Group",
+  "time": "25 min",
+  "size": "Groups of 3",
+  "mode": "Group",
+  "materials": "The client brief on screen, and paper and pens for each group's note-taker.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Put the Crust brief on screen, or write your own brief about an everyday product",
+   "Have paper and pens for note-taking",
+   "Seat people in threes"
+  ],
+  "total": "25:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Brief",
+    "title": "Crust wants a better toothbrush",
+    "body": [
+     "Crust, an off-brand oral care company, is hiring you to launch a better toothbrush",
+     "Crust doesn't know what would make a toothbrush better",
+     "Your job: find out by interviewing real people"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "Crust is the client brief from the first run. Any everyday product with a vague brief works the same way."
+   },
+   {
+    "type": "you",
+    "short": "Plan",
+    "title": "Plan your toothbrush interview questions",
+    "body": [
+     "What kinds of questions would you ask?",
+     "What insights or stories are you looking for?",
+     "What would help Crust understand desirability, feasibility and viability?"
+    ],
+    "time": "7:00",
+    "who": "In threes",
+    "notes": "The slide gives these three questions to think about before interviewing. The 7 minutes is a suggestion within the slide's 25."
+   },
+   {
+    "type": "you",
+    "short": "Interview",
+    "title": "Interview each other about brushing your teeth",
+    "body": [
+     "One person interviews, one takes notes, one answers",
+     "Ask about each other's whole oral care routine",
+     "5 minutes per interview, then rotate roles"
+    ],
+    "time": "15:00",
+    "who": "In threes",
+    "notes": "Call time every 5 minutes so each person plays every role. Good follow-ups ask about real moments: when did you last skip brushing, and what happened right before?"
+   }
+  ],
+  "teach": [
+   "Follow with Interview Synthesis and 30 Bad Ideas, next in the series",
+   "Remind interviewers to talk less and ask about real moments",
+   "Swap Crust for any client and everyday product"
+  ],
+  "learn": [
+   "Interview three friends about one daily routine",
+   "Have someone else take notes so you can listen",
+   "Look for the moment in each story where the routine breaks down"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Starts a three-part design research session. A playful client brief turns a daily routine into real interview practice, with every person interviewing, taking notes and answering."
+ },
+ {
+  "out": "info-arch-31-interview-synthesis.pptx",
+  "name": "Interview Synthesis",
+  "series": "Information Architecture",
+  "seq": "workshop 31 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 31 OF 34",
+  "goal": "Turn your interview notes into 3 insights for a client, each backed by a quote.",
+  "facts": "25 min  ·  Groups of 3  ·  Group",
+  "time": "25 min",
+  "size": "Groups of 3",
+  "mode": "Group",
+  "materials": "Each group's interview notes, sticky notes and pens, and wall or table space for sorting.",
+  "tags": "serious",
+  "prep": [
+   "Have sticky notes and pens for every group",
+   "Clear wall or table space for sorting",
+   "Put the do and don't list on screen"
+  ],
+  "total": "25:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Rules",
+    "title": "Synthesis means ideas, not quotes",
+    "body": [
+     "Don't list quotes: list ideas",
+     "Don't organize by interviewee: organize by problem area",
+     "Don't make your audience work hard: hit the audience with the insight"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The slide's last line read: slap them in the face with insight. A good synthesis makes the point obvious at a glance."
+   },
+   {
+    "type": "you",
+    "short": "Share notes",
+    "title": "Share your interview notes and feedback",
+    "body": [
+     "Read each other's interview notes",
+     "Give each other feedback on your interview styles"
+    ],
+    "time": "5:00",
+    "who": "In threes",
+    "notes": "Keep interview feedback kind and specific: one thing that worked, one thing to try next time."
+   },
+   {
+    "type": "you",
+    "short": "Insights",
+    "title": "Write 3 insights for Crust",
+    "body": [
+     "Put one idea per sticky note and group the notes by problem area",
+     "Write 3 high-level insights to guide Crust's product",
+     "Find 1 quote that backs up each insight"
+    ],
+    "time": "12:00",
+    "who": "In threes",
+    "notes": "The original slide gives 20 minutes for sharing notes, giving feedback and writing insights; the split across these steps is a suggestion. In the first run the insights went into each person's design journal."
+   },
+   {
+    "type": "share",
+    "short": "Read out",
+    "title": "Which insight matters most for Crust?",
+    "body": [
+     "Read your 3 insights and quotes aloud",
+     "Pick the insight a designer could act on first"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "This short read-out is a suggestion. The first run went straight on to 30 Bad Ideas."
+   }
+  ],
+  "teach": [
+   "Run Interview Synthesis right after the Toothbrush Interview Deep-dive",
+   "Push for insights a designer can act on, not summaries",
+   "Follow with 30 Bad Ideas, which builds on these insights"
+  ],
+  "learn": [
+   "Write each idea from your interview notes on a sticky note",
+   "Group the notes by problem, not by person",
+   "Write one insight per group and test each insight on a friend"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "The middle of a three-part research session. Groups turn raw interview notes into a few sharp insights a client could act on."
+ },
+ {
+  "out": "info-arch-32-30-bad-ideas.pptx",
+  "name": "30 Bad Ideas",
+  "series": "Information Architecture",
+  "seq": "workshop 32 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 32 OF 34",
+  "goal": "Sketch 30 bad ideas, star the best on desirability, feasibility and viability, and keep the top 2.",
+  "facts": "45 min  ·  Groups of 3  ·  Solo or group",
+  "time": "45 min",
+  "size": "Groups of 3",
+  "mode": "Solo or group",
+  "materials": "Paper and pens for everyone, and a design brief everyone is working on.",
+  "tags": "fun  ·  playful + creative  ·  standalone",
+  "prep": [
+   "Pick a brief: the first run used a better toothbrush for Crust",
+   "Have plenty of paper and pens",
+   "Put the three ways to star ideas on screen"
+  ],
+  "total": "45:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Sketch",
+    "title": "Sketch 30 bad ideas",
+    "body": [
+     "Aim for 30 quick sketches for the brief",
+     "Bad is fine: silly, impossible and expensive all count",
+     "Add a few words to each sketch"
+    ],
+    "time": "10:00",
+    "who": "Alone or in groups",
+    "notes": "The slide gives two rounds of 5 minutes. Calling the ideas bad takes the pressure off and gets more ideas onto paper."
+   },
+   {
+    "type": "you",
+    "short": "Star",
+    "title": "Star the best of the bad ideas",
+    "body": [
+     "Star the 3 most desirable: people want the idea",
+     "Star the 3 most feasible: the idea can be made",
+     "Star the 3 most viable: the idea could make money"
+    ],
+    "time": "3:00",
+    "who": "Alone or in groups",
+    "notes": "An idea can earn more than one star. Stars are quick votes, not a final decision."
+   },
+   {
+    "type": "you",
+    "short": "Pick",
+    "title": "Choose your top 2 ideas and flesh out both",
+    "body": [
+     "Pick the 2 ideas with the most stars",
+     "Sketch each idea in more detail",
+     "Note who each idea is for"
+    ],
+    "time": "7:00",
+    "who": "Alone or in groups",
+    "notes": "The slide gives this idea prototyping block 20 minutes in all; the split across sketching, starring and picking is a suggestion."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "What will you prototype?",
+    "body": [
+     "Say who you're designing for",
+     "Say who you interviewed",
+     "Show your top 2 ideas and say which one you'll prototype"
+    ],
+    "time": "25:00",
+    "who": "Whole room",
+    "notes": "In the first run this share-out took 25 minutes: each person told the room who their insight gift was for, who they had interviewed and what they planned to prototype. In a smaller room, give each person 1 minute."
+   }
+  ],
+  "teach": [
+   "Run 30 Bad Ideas after Interview Synthesis, so the ideas answer real insights",
+   "Shorter version: skip the share-out and keep the 20-minute sprint",
+   "Celebrate the worst ideas: some lead to the best"
+  ],
+  "learn": [
+   "Fill a page with 30 bad ideas for one problem you have",
+   "Star ideas on desirability, feasibility and viability",
+   "Make a quick prototype of the winner"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Ends a three-part research session. Permission to be bad gets people past their first obvious idea, and three simple scores pick the ideas worth prototyping."
+ },
+ {
+  "out": "info-arch-33-semester-reflection-and-poll.pptx",
+  "name": "Semester Reflection and Poll",
+  "series": "Information Architecture",
+  "seq": "workshop 33 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 33 OF 34",
+  "goal": "Look back at everything the class covered, then answer a quick 1-to-10 poll about the semester.",
+  "facts": "15 min  ·  Whole class  ·  Group",
+  "time": "15 min",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "A phone for each person to answer the poll, and a list of the semester's topics on screen.",
+  "tags": "serious",
+  "prep": [
+   "List every big topic and workshop from the semester on one slide",
+   "Set up a one-question poll with a 1-to-10 scale",
+   "Decide whether to show the poll results live"
+  ],
+  "total": "15:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Recap",
+    "title": "Look back at the whole semester",
+    "body": [
+     "Professionalism and trust",
+     "Wireframes and Steal Like a Designer",
+     "Youspam, the job engine and cover letters",
+     "Critical Response Process and card-suit feedback",
+     "Interviews, the Crust toothbrush and the Dunkin' audit",
+     "Data visualization, portfolios and insight gifts"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "This is the first run's list, from a slide titled How did we get here? Youspam was a short update email to everyone people knew, and the job engine was a spreadsheet of jobs to apply for. Swap in your own semester, and pause on each line long enough for people to remember the day."
+   },
+   {
+    "type": "share",
+    "short": "Remember",
+    "title": "Which workshop stuck with you most?",
+    "body": [
+     "Pick one workshop you'll use again",
+     "Tell a neighbor which workshop, and why",
+     "Two or three people share with the room"
+    ],
+    "time": "6:00",
+    "who": "In pairs",
+    "notes": "This sharing step isn't on the original slides. The 15 minutes for the reflection and poll is an estimate, and this step is one way to use the time."
+   },
+   {
+    "type": "you",
+    "short": "Poll",
+    "title": "Answer the 1-to-10 poll",
+    "body": [
+     "Open the poll on your phone",
+     "Answer on a scale from 1 to 10",
+     "Be honest: the poll helps the next class"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "The original poll slide gives 2 minutes and shows a 1-to-10 scale, but the deck text doesn't include the question. One option: how ready do you feel for your job search?"
+   },
+   {
+    "type": "share",
+    "short": "Results",
+    "title": "What do the poll results tell the class?",
+    "body": [
+     "Look at the spread of answers",
+     "What would move your answer up one point?"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "Keep the results talk short and warm. The first run went on to desk crits in the same class."
+   }
+  ],
+  "teach": [
+   "Run the reflection in the second-to-last class, before final crits",
+   "Keep the poll anonymous so people answer honestly",
+   "Use the results to tune the next run of the course"
+  ],
+  "learn": [
+   "List everything you learned this term on one page",
+   "Rate your own progress from 1 to 10",
+   "Write one thing that would move your rating up a point"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "A short pause near the end of the course. Seeing the whole semester on one screen shows people how far they've come, and the poll gives the teacher honest feedback."
+ },
+ {
+  "out": "info-arch-34-final-crit-and-audience-choice.pptx",
+  "name": "Final Crit and Audience Choice",
+  "series": "Information Architecture",
+  "seq": "workshop 34 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 34 OF 34",
+  "goal": "Present finished work in 3 minutes, take 3 minutes of feedback from guest critics, and vote for a favorite.",
+  "facts": "3 + 3 min each  ·  Whole class  ·  Group",
+  "time": "6 min each",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "Each person's finished work on a screen, one or two guest critics, a quick vote, and a small prize.",
+  "tags": "serious",
+  "prep": [
+   "Invite one or two guest design critics",
+   "Set the presenting order and test the projector",
+   "Set up a quick vote and pick a prize",
+   "Bring a treat to celebrate: the first run had donuts"
+  ],
+  "total": "13:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Welcome",
+    "title": "Meet the critics and the run of show",
+    "body": [
+     "Each presenter gets 3 minutes to present and 3 minutes of feedback",
+     "The next presenter sets up during feedback",
+     "Take notes on your favorite project for the audience choice vote"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "Introduce the guest critics. In the first run two guest design critics joined, and the audience choice award came with a prize."
+   },
+   {
+    "type": "you",
+    "short": "Present",
+    "title": "Present your insight gift in 3 minutes",
+    "body": [
+     "Show the work on your website",
+     "Where are you focusing?",
+     "What's the problem?",
+     "What are your solutions?"
+    ],
+    "time": "3:00",
+    "who": "One presenter",
+    "notes": "Repeat this step and the next for every presenter. Six minutes each means about 90 minutes for 15 people. In the first run the finished work was each person's insight gift for a dream company."
+   },
+   {
+    "type": "share",
+    "short": "Feedback",
+    "title": "What would make the insight gift stronger?",
+    "body": [
+     "Guest critics give feedback first, then the class",
+     "The presenter listens and takes notes",
+     "The next presenter gets ready"
+    ],
+    "time": "3:00",
+    "who": "Critics + class",
+    "notes": "Keep feedback to 3 minutes so the room keeps its energy. Thank each presenter by name before the next one starts."
+   },
+   {
+    "type": "you",
+    "short": "Vote",
+    "title": "Vote for the audience choice award",
+    "body": [
+     "Look over your notes on every project",
+     "Vote for your favorite",
+     "Announce the winner and hand over the prize"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The first run closed with a class photo."
+   }
+  ],
+  "teach": [
+   "Book guest critics early: outside eyes make the final crit feel real",
+   "Afterwards, set Give the Gift: send each insight gift to the company with a good cover letter",
+   "Ask people aiming at the same company to coordinate before sending"
+  ],
+  "learn": [
+   "Present your project to friends in 3 minutes, with a timer",
+   "Ask for 3 minutes of feedback and write every note down",
+   "Send the finished project to the people you made the project for"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "The last class. Everyone presents finished work to guest critics in a tight 3-and-3 format, and an audience vote ends the semester on a celebration."
+ }
+]

@@ -1,0 +1,259 @@
+[
+ {
+  "out": "design-magic-01-name-tag-challenge.pptx",
+  "name": "Name Tag Challenge",
+  "series": "Design Magic",
+  "seq": "workshop 1 of 22",
+  "kicker": "DESIGN MAGIC  ·  WORKSHOP 1 OF 22",
+  "goal": "Make a name tag that three people can read, from one sheet of paper and what's in your bag.",
+  "facts": "15 min  ·  Any group size  ·  Solo",
+  "time": "15 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "One sheet of paper per person, plus whatever people already have with them. Nothing else.",
+  "tags": "fun  ·  playful + creative  ·  standalone",
+  "prep": [
+   "Have one sheet of plain paper for each person",
+   "Hand out nothing else: what people have with them is the toolbox",
+   "Leave room for people to stand and walk around",
+   "Have a timer the room can see"
+  ],
+  "total": "15:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Make",
+    "title": "Design the craziest name tag you can",
+    "body": [
+     "Use only one sheet of paper",
+     "Add anything you have with you",
+     "Your name has to stay readable"
+    ],
+    "time": "12:00",
+    "who": "Alone",
+    "notes": "Read the task, the limit and the goal out loud, then start the timer. Hand out nothing beyond the paper: the limit is the point. The first run was one 15-minute block; the 12 and 3 minute split here is a suggestion."
+   },
+   {
+    "type": "share",
+    "short": "Test",
+    "title": "Can three people read your name?",
+    "body": [
+     "Show your tag to three people near you",
+     "Each one reads your name out loud",
+     "Notice which tags read easily, and why"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "Get everyone standing. A name nobody can read is useful to notice, not a failure. Close by asking what made the easiest tags easy to read."
+   }
+  ],
+  "teach": [
+   "Run the challenge on the first day, before people know each other's names",
+   "Ask everyone to wear their tag for the rest of the session",
+   "Short on time: cut making to 8 minutes"
+  ],
+  "learn": [
+   "Make a sign for your desk from one sheet of paper and what you have on you",
+   "Ask three people to read the sign from across the room",
+   "Try again with a new limit, like no pens"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "The first Design Magic workshop, used as a first-day icebreaker. It puts design under a tight limit and tests the result on real people straight away."
+ },
+ {
+  "out": "mediums-01-how-to-read-readings.pptx",
+  "name": "How to Read Readings",
+  "series": "Mediums Proseminar",
+  "seq": "workshop 1 of 29",
+  "kicker": "MEDIUMS PROSEMINAR  ·  WORKSHOP 1 OF 29",
+  "goal": "Get into a hard text together: word snippets, eyes-closed reactions, then a dictionary of your own.",
+  "facts": "15 min  ·  Whole class  ·  Pairs and whole group",
+  "time": "15 min",
+  "size": "Whole class",
+  "mode": "Pairs + group",
+  "materials": "A printed page of a hard reading for everyone, single words from it on slips, pens, phones or dictionaries, and a whiteboard.",
+  "tags": "theoretical  ·  playful + creative  ·  standalone",
+  "prep": [
+   "Pick one dense page. The first run used Baudrillard's Simulacra and Simulation.",
+   "Print the page for everyone",
+   "Cut single words from the page onto slips, two for each pair",
+   "Clear space on the whiteboard for sentences"
+  ],
+  "total": "15:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Snippets",
+    "title": "Make one sentence from two words",
+    "body": [
+     "In pairs, take two words from today's reading",
+     "Write one sentence that uses both",
+     "Add the sentence to the whiteboard"
+    ],
+    "time": "3:00",
+    "who": "In pairs",
+    "notes": "Hand each pair two word slips. Any sentence counts, and silly is fine. As sentences go up, read a few aloud."
+   },
+   {
+    "type": "you",
+    "short": "Read",
+    "title": "Read the page",
+    "body": [
+     "Read the one-page snippet on your own",
+     "Get as far as you can in three minutes"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "Keep the room quiet. Don't explain the text first: the next step asks how it felt to read it cold."
+   },
+   {
+    "type": "share",
+    "short": "React",
+    "title": "Close your eyes. Raise your hand if…",
+    "body": [
+     "you enjoyed reading this",
+     "you read a quarter, half, three quarters or all of the page",
+     "you understood everything",
+     "there were words you didn't know",
+     "you thought: I'm too tired for this",
+     "you thought: this changes how I see my own work"
+    ],
+    "time": "3:00",
+    "who": "Eyes closed",
+    "notes": "Read each prompt slowly and let people answer with their eyes closed, so nobody sees who admits what. The first run also asked: did you find it annoying, did you find the writing inspiring, and did you think 'I love this and am good at it'."
+   },
+   {
+    "type": "you",
+    "short": "Write",
+    "title": "Write your own dictionary",
+    "body": [
+     "Underline every word you couldn't use in a sentence",
+     "Look each one up and write down the definition",
+     "Write three new sentences with the word"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "Three minutes is short. Ask people to finish one word properly rather than skim many."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "Share with your partner",
+    "body": [
+     "Read one of your sentences aloud",
+     "What do you hope to get out of the readings?",
+     "What do you think will be hardest?"
+    ],
+    "time": "3:00",
+    "who": "In pairs",
+    "notes": "If there's time, ask two or three people to share their answers with the room."
+   }
+  ],
+  "teach": [
+   "Run this workshop on the first day of a reading-heavy class",
+   "Swap in any dense page from your own reading list",
+   "Watch the eyes-closed hands: they show how the room feels about reading"
+  ],
+  "learn": [
+   "Pick a page you've been putting off",
+   "Underline every word you couldn't use, then write your own dictionary",
+   "Answer the two questions in a notebook"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in the Mediums Proseminar, Harvard GSD, September 2025.",
+  "cover_notes": "Opens a reading-heavy seminar. Everyone meets a hard text together, says honestly how it felt, and leaves with a way to handle unfamiliar words."
+ },
+ {
+  "out": "work-for-yourself-02-energy-audit.pptx",
+  "name": "Energy Audit",
+  "series": "Work for Yourself",
+  "seq": "workshop 2 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 2 OF 22",
+  "goal": "Notice which work gives you energy and which drains it, then share what you learned.",
+  "facts": "About 10 min  ·  Pairs  ·  Solo, then pairs",
+  "time": "10 min",
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "materials": "Paper and a pen for everyone.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Have paper and pens ready",
+   "Seat people in pairs",
+   "Have the four zones slide ready, or draw the grid on the board"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Four zones",
+    "title": "Four zones of work",
+    "time": "2:00",
+    "who": "Whole room",
+    "grid": {
+     "cols": [
+      "This work energizes you",
+      "This work drains you"
+     ],
+     "rows": [
+      "People pay you for this work",
+      "No one pays for this work"
+     ],
+     "cells": [
+      [
+       "Zone of genius",
+       "Zone of excellence"
+      ],
+      [
+       "Hobbies",
+       "Zone of incompetence"
+      ]
+     ],
+     "highlight": [
+      0,
+      0
+     ]
+    },
+    "notes": "Walk through the grid. Work people pay you for that also energizes you is your zone of genius. Paid work that drains you is your zone of excellence. Unpaid work that energizes you is a hobby. Unpaid work that drains you is your zone of incompetence."
+   },
+   {
+    "type": "you",
+    "short": "Sort",
+    "title": "Sort your work into the four zones",
+    "body": [
+     "Draw the grid on your paper",
+     "Write everything you do, paid or not, in the zone where each task fits",
+     "Circle what lands in your zone of genius"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "The original slide says only 'energy audit: you do'. These three steps are one way to run it."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "What did your grid show you?",
+    "body": [
+     "Show your partner your grid",
+     "Tell them one thing that surprised you"
+    ],
+    "time": "3:00",
+    "who": "In pairs",
+    "notes": "Next in the series is the Job Audit, which lists everything anyone has paid you to do. It builds on this grid."
+   }
+  ],
+  "teach": [
+   "Run the Energy Audit early in a career or freelance session, before talking about rates",
+   "Follow the Energy Audit with the Job Audit, next in the series",
+   "Keep the grid on screen while people work"
+  ],
+  "learn": [
+   "Fill in the grid for your last month of work",
+   "Ask a friend where they'd put your work, and compare",
+   "Pick one thing to move toward your zone of genius"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Opens the freelance series. Before anyone talks about rates or clients, people look at which work they would happily keep being paid to do."
+ }
+]

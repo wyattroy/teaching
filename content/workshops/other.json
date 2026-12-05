@@ -1,0 +1,634 @@
+[
+ {
+  "out": "other-01-failure-by-design.pptx",
+  "name": "Failure by Design",
+  "series": "Standalone workshops",
+  "part_of": "",
+  "kicker": "STANDALONE WORKSHOP",
+  "goal": "Rethink failure: name three of your own fails, then help a partner get unstuck.",
+  "facts": "45 min  ·  About 100, in pairs  ·  Pairs + group",
+  "time": "45 min",
+  "size": "About 100, in pairs",
+  "mode": "Pairs + group",
+  "materials": "Paper and a pen for everyone, plus a fail wall: a wall for sticky notes, or a shared online board.",
+  "tags": "serious  ·  playful + creative  ·  standalone",
+  "prep": [
+   "Pick three failures of your own to tell, with a picture of each",
+   "Have paper and pens for everyone",
+   "Set up a fail wall: a wall for sticky notes, or an online board people can post to from their phones",
+   "Have a timer the room can see"
+  ],
+  "total": "45:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Intro",
+    "title": "Things I've made, and how each one failed",
+    "body": [
+     "Ask everyone to close their eyes for a moment",
+     "Show things you've made, how each one failed and how you learned",
+     "Today: three of my fails, three of yours, then a fail wall"
+    ],
+    "time": "8:00",
+    "who": "Whole room",
+    "notes": "The first slide only says 'close your eyes'. One way to use that slide: ask people to picture something they made that didn't go to plan. The original deck then shows Wyatt's own work, the ways each piece failed and what Wyatt learned from each one. Use your own work. The slides give no times for the talks, so the talk times here are estimates. The activity times come from the timers on the original slides."
+   },
+   {
+    "type": "talk",
+    "short": "My fail 1",
+    "title": "Tell your first failure story",
+    "body": [
+     "Tell a real failure of your own, with a picture",
+     "In the first run: a filmmaking fail",
+     "Save what happened next for later"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The original deck tells each story in two halves: the fail first, then, after the pairs have shared, what came of the fail. Come back to the second half between the two pair prompts in the next step."
+   },
+   {
+    "type": "share",
+    "short": "Fail 1",
+    "title": "What happened after your recent fail?",
+    "body": [
+     "Write a sentence or two about a recent failure (1 min)",
+     "Turn to the person next to you, introduce yourself and share your fail (3 min)",
+     "Tell your partner what happened after. Did anything positive come from the fail? (2 min)"
+    ],
+    "time": "6:00",
+    "who": "In pairs",
+    "notes": "Run the three prompts one at a time, each with a visible timer. Before the last prompt, tell the second half of your own story: what came of your fail. The original deck uses a 'silent fox' hand signal to bring the room back to quiet between prompts."
+   },
+   {
+    "type": "talk",
+    "short": "My fail 2",
+    "title": "Tell your second failure story",
+    "body": [
+     "Tell a fail from a project that got stuck",
+     "In the first run: a virtual reality fail",
+     "Again, save what happened next for later"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "As before, tell the fail now and come back with what came of the fail before the last prompt in the next step."
+   },
+   {
+    "type": "you",
+    "short": "Unstick",
+    "title": "Help your partner get unstuck",
+    "body": [
+     "Write a sentence or two about a project that feels stuck (1 min)",
+     "Tell your partner about the stuck project (2 min)",
+     "Help your partner find what's beneath the problem: why does the project matter? (2 min)"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "The slides give two minutes for helping. If both partners want a turn, give two minutes each and add two minutes to the workshop."
+   },
+   {
+    "type": "talk",
+    "short": "My fail 3",
+    "title": "Tell your third failure story",
+    "body": [
+     "Tell a fail about working with other people",
+     "In the first run: a collaboration fail",
+     "Save what came of the fail for the next step"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "Keep this story short so the last pair round and the fail wall have time."
+   },
+   {
+    "type": "you",
+    "short": "Less stress",
+    "title": "Brainstorm ways to feel less stressed",
+    "body": [
+     "Write a sentence or two about something stressing you (1 min)",
+     "Tell your partner about the stress (2 min)",
+     "Brainstorm how your partner could feel less stressed while still learning (2 min)"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "Offer the slide's examples to get pairs going: change goals, change expectations, change outcome, change process."
+   },
+   {
+    "type": "share",
+    "short": "Fail wall",
+    "title": "What did your failure lead to?",
+    "body": [
+     "Add your failure to the fail wall",
+     "Write your fail in one sentence",
+     "Write what the fail led to in one sentence",
+     "Add a picture if you like"
+    ],
+    "time": "6:00",
+    "who": "Whole room",
+    "notes": "The slide gives two minutes to post. Use the rest to read a few posts aloud and close with the last slides: failure can lead to new ventures, new insight and new situations. Go forth and fail!"
+   }
+  ],
+  "teach": [
+   "Tell your own failures first and keep the stories honest: the room follows your lead",
+   "Short on time: run two rounds instead of three and keep the fail wall",
+   "Keep the timers tight and use a quiet signal to bring pairs back"
+  ],
+  "learn": [
+   "Write down three recent fails: one finished, one stuck, one stressful",
+   "For each fail, write what the fail led to or could lead to",
+   "Ask a friend to help you get unstuck on the stuck project"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run as a guest session in a first-year design class at Wentworth Institute of Technology, November 2025.",
+  "cover_notes": "A session that makes failure normal. The facilitator goes first with three honest fails, so pairs feel safe to name their own, help each other get unstuck and post to a shared fail wall."
+ },
+ {
+  "out": "other-02-wtf-just-happened.pptx",
+  "name": "WTF Just Happened",
+  "series": "Standalone workshops",
+  "part_of": "",
+  "kicker": "STANDALONE WORKSHOP",
+  "goal": "Reflect on a semester with a Year Passport, a pipe cleaner sculpture and one word from a partner.",
+  "facts": "60 min  ·  Whole group  ·  Group + pairs",
+  "time": "60 min",
+  "size": "Whole group",
+  "mode": "Group + pairs",
+  "materials": "Pipe cleaners and a printed Year Passport for everyone, pens, and room to walk around.",
+  "tags": "fun  ·  playful + creative  ·  standalone",
+  "prep": [
+   "Print and fold a Year Passport for each person: a cover, a name page, five prompt pages and a back cover for the word",
+   "Put out a pile of pipe cleaners and some pens",
+   "Pick a few numbered cat pictures with different moods for the check-in",
+   "Clear space for everyone to walk around"
+  ],
+  "total": "60:00",
+  "steps": [
+   {
+    "type": "share",
+    "short": "Check in",
+    "title": "Which cat are you feeling like today?",
+    "body": [
+     "Show a set of numbered cat pictures, each with a different mood",
+     "Raise your hand for the cat that matches how you feel"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The doc's check-in: 'Raise your hand if you're feeling like cat 1, 2, 3, 4…'. Any set of funny mood pictures works. The doc gives no times; the times in this deck are estimates for a 60-minute session."
+   },
+   {
+    "type": "you",
+    "short": "Passport",
+    "title": "Fill in your Year Passport",
+    "body": [
+     "Draw yourself in one line, add your details and sign",
+     "What did you want to learn, and what did you learn?",
+     "Which values of yours got stronger?",
+     "What was your north star, and what do you wonder now?"
+    ],
+    "time": "10:00",
+    "who": "Alone",
+    "notes": "The passport prompts in full: This semester I wanted to learn ___ (about myself) and ___ (about ___). I actually learned 1, 2, 3. The values I came in with that have been reinforced since being here are 1, 2, 3. When I started, I thought my north star was this (my statement of purpose). Now I have the following questions about my north star: 1, 2, 3. The instructions page says every prompt is a modifiable suggestion and suggests about 10 minutes."
+   },
+   {
+    "type": "you",
+    "short": "Sculpt",
+    "title": "Sculpt your semester in pipe cleaners",
+    "body": [
+     "Make the sculpture abstract, or show a single moment",
+     "The sculpture could be you, or an object that mattered"
+    ],
+    "time": "10:00",
+    "who": "Alone",
+    "notes": "Any shape counts. The sculpture is something to talk about with a partner, not art to judge."
+   },
+   {
+    "type": "you",
+    "short": "Partner",
+    "title": "Walk the room and find a partner",
+    "body": [
+     "Walk around the room slowly",
+     "Make eye contact with everyone and try to say: thanks for being here",
+     "After a minute or two, the next person you make eye contact with is your partner",
+     "Sit down together"
+    ],
+    "time": "4:00",
+    "who": "Whole room",
+    "notes": "The doc doesn't say how long to walk. Call time after a minute or two, then let pairs form."
+   },
+   {
+    "type": "share",
+    "short": "One word",
+    "title": "What's one word for your partner's semester?",
+    "body": [
+     "Decide who's 1 and who's 2",
+     "Partner 1 reads the passport and shows the sculpture",
+     "Partner 2 listens and finds one word",
+     "Agree on the word, write the word on the back cover, then swap"
+    ],
+    "time": "18:00",
+    "who": "In pairs",
+    "notes": "The doc calls this a listening activity from adult development. The listener's only job at first is to listen, try to understand and find ONE word. Then the listener shares thoughts and suggests words, and the pair talks until they agree. The word goes on the passport's back cover as a word mantra. Give each partner about nine minutes."
+   },
+   {
+    "type": "share",
+    "short": "Circle",
+    "title": "How did finding your word feel?",
+    "body": [
+     "Wear your passport as a name badge",
+     "Go around the room and share each word",
+     "Talk together about how the activity felt"
+    ],
+    "time": "10:00",
+    "who": "Whole room",
+    "notes": "Bring everyone into one conversation. Hearing every word in a row is the moment the room sees the whole semester at once."
+   },
+   {
+    "type": "you",
+    "short": "Mingle",
+    "title": "Find the people whose words you want to hear",
+    "body": [
+     "Walk around and find people with words you want to hear more about",
+     "Talk to those people!"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "An open ending: let the conversations run as long as the event allows."
+   }
+  ],
+  "teach": [
+   "Run the workshop at the end of a semester or year",
+   "Short on time: skip the sculpture and pair up after the passport",
+   "Every passport prompt is a suggestion: change the prompts to fit your group"
+  ],
+  "learn": [
+   "Fill in a Year Passport for your own last few months",
+   "Make a pipe cleaner sculpture and ask a friend for one word",
+   "Put your one word somewhere you'll see every day"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run at an end-of-semester gathering for Harvard GSD design students, December 2025.",
+  "cover_notes": "A playful end-of-semester reflection. People look back on their own, make something with their hands, and leave with one word a partner found for their semester."
+ },
+ {
+  "out": "other-03-how-to-dance-alone.pptx",
+  "name": "How To Dance Alone",
+  "series": "Standalone workshops",
+  "part_of": "",
+  "kicker": "STANDALONE WORKSHOP",
+  "goal": "Dance freely on your own, guided from warm-up to release.",
+  "facts": "45 min  ·  Any size  ·  Solo",
+  "time": "45 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A blindfold for anyone who wants one (closed eyes work too), music with a DJ or speaker, and an open floor.",
+  "tags": "fun  ·  playful + creative  ·  standalone",
+  "prep": [
+   "Bring a soft blindfold for each person, and keep blindfolds optional",
+   "Plan the music: a steady beat to start, one big final song, then something mellow",
+   "Clear an open floor with room for everyone to dance apart",
+   "Have water nearby"
+  ],
+  "total": "45:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Intro",
+    "title": "This is not a class about dance moves",
+    "body": [
+     "Tell a story about feeling watched on a dance floor",
+     "If your body can move, that counts as dancing",
+     "Today: build a bubble of safety on any dance floor, then dance freely inside the bubble"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The script opens with Wyatt's own story: at fifteen, Wyatt loved to dance but was scared to look stupid, until Wyatt's sister described one person dancing alone in the corner of a party, just feeling the music. Trying the same thing, Wyatt found the key was closing the eyes: safer, in the body instead of the head, dancing for yourself and not for others. Tell your own version. The script gives no times; the times here are estimates for a 45-minute session."
+   },
+   {
+    "type": "talk",
+    "short": "Space",
+    "title": "Find your own space on the floor",
+    "body": [
+     "Taking away sight takes away the feeling of being watched",
+     "Wear a blindfold, or just close your eyes",
+     "Stop, rest or get water any time, quietly, then rejoin"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The script hands out blindfolds for the whole class. Keep blindfolds optional: closed eyes work too. Ask people to spread out so no one bumps into anyone."
+   },
+   {
+    "type": "you",
+    "short": "Warm-up",
+    "title": "Wake up your body one part at a time",
+    "body": [
+     "Take three big breaths, then wiggle to the beat on the spot",
+     "Halve your speed, halve again, then stand still",
+     "Dance with one part at a time, from your feet up to your face",
+     "Bring the whole body back in, from the feet up"
+    ],
+    "time": "12:00",
+    "who": "Alone",
+    "notes": "The script's order: right foot, right knee, right leg, then the left side; pause; hips (swivel, pump, side to side, write your name with a hip, an hourglass); chest; right shoulder, elbow, hand and fingers; left shoulder, elbow, hand and fingers; stop everything; neck, gently; then dance with just your face. Then bring in the whole body, from the feet up, and wiggle as one thing."
+   },
+   {
+    "type": "you",
+    "short": "Bubble",
+    "title": "Build a bubble around yourself",
+    "body": [
+     "Reach out a hand and feel the edge of your space",
+     "Find where the bubble wraps under and above you",
+     "No one can see you in here, so dance",
+     "Which parts of the song come through your hands? Your legs?"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "From the script: imagine a thin bubble separating you inside your space from everything out there. You're just in here, alone, for you."
+   },
+   {
+    "type": "you",
+    "short": "Floor",
+    "title": "Dance down to the floor and back up",
+    "body": [
+     "Remember what holds you up: the floor",
+     "Reach down and thank the floor",
+     "Sensing others nearby, move gently down to sit, lie or wiggle",
+     "Then come back up"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "Watch the room here: people can't see, so remind everyone to move slowly and gently near the floor. The script's line: don't let the floor seduce you."
+   },
+   {
+    "type": "you",
+    "short": "Release",
+    "title": "Notice what your body is holding",
+    "body": [
+     "Where is tension stored? Your stomach? Your shoulders?",
+     "Move to celebrate and protect any part that hurts",
+     "Breathe into a feeling your body holds, then let go",
+     "Invite your inner three-year-old to dance with total joy"
+    ],
+    "time": "10:00",
+    "who": "Alone",
+    "notes": "The script also asks when people last cried, and where they hold shame, guilt or embarrassment, then thanks those feelings and lets them go. Go only as deep as feels okay for your group, and remind people they can stop at any time. Cue one final big song here."
+   },
+   {
+    "type": "you",
+    "short": "Close",
+    "title": "Slow down and thank your body",
+    "body": [
+     "With a mellow song, release all movement and stand still",
+     "Feel your body still pulse, rock and breathe",
+     "Move again with the smallest movements you can make",
+     "Give yourself a hug, then take off your blindfold"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "Ask for a super mellow song. Closing words from the script: this body, this bubble, is always there for you, and you have a map back to the bubble now. Thank everyone for being themselves and being here."
+   }
+  ],
+  "teach": [
+   "Keep blindfolds optional and remind people they can stop or step out any time",
+   "Work with a DJ who can follow your cues for the big song and the mellow ending",
+   "Short on time: warm up only a few body parts"
+  ],
+  "learn": [
+   "Put on one song at home, close your eyes and dance alone",
+   "Run the warm-up one body part at a time",
+   "Next time you're on a dance floor, close your eyes and build your bubble"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run at The Shire camp, Burning Man, 2019.",
+  "cover_notes": "A guided, eyes-closed dance for anyone who has felt watched on a dance floor. Taking away sight takes away the audience, so people can dance for themselves."
+ },
+ {
+  "out": "other-04-tonos-art-and-music.pptx",
+  "name": "Tonos Art + Music",
+  "series": "Standalone workshops",
+  "part_of": "",
+  "kicker": "STANDALONE WORKSHOP",
+  "goal": "Look closely at two artworks, sit in a minute of silence, react with music, then share in small groups.",
+  "facts": "55 min  ·  Breakouts of 3  ·  Group",
+  "time": "55 min",
+  "size": "Breakouts of 3",
+  "mode": "Group",
+  "materials": "A video call with breakout rooms, two artworks to share on screen, and the Tonos app on everyone's phone.",
+  "tags": "playful + creative  ·  standalone",
+  "prep": [
+   "Ask everyone to install and try the Tonos app before the call; the download is big",
+   "Pick two artworks that feel very different from each other",
+   "Split the roles: one host for the art, one for app help, one to explain the music",
+   "Set up breakout rooms of three"
+  ],
+  "total": "55:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Welcome",
+    "title": "Meet the hosts and set up Tonos",
+    "body": [
+     "Introduce the hosts",
+     "Check everyone has the Tonos app open and working",
+     "Tonos turns your emotions into a short piece of music",
+     "Keep your eyes open and react to the painting"
+    ],
+    "time": "10:00",
+    "who": "Whole room",
+    "notes": "The plan's first rows: introductions (5 min), orientation to make sure everyone has Tonos on their phone and working (3 min), and what Tonos is, why the team made the app and how the app works (2 min). The plan's caveats: don't close your eyes, and say what specifically in the painting triggered each feeling. Wyatt and composer Luís built Tonos when Luís asked Wyatt about a way to turn emotions into music."
+   },
+   {
+    "type": "talk",
+    "short": "Artwork 1",
+    "title": "Look closely at the first artwork",
+    "body": [
+     "Share the first artwork on screen",
+     "Talk through ways of looking at the art",
+     "Point out ways to read emotion in the artwork"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The first run used Inside Outside as the first piece."
+   },
+   {
+    "type": "you",
+    "short": "Silence",
+    "title": "Sit in silence with the first artwork",
+    "body": [
+     "One minute of silence",
+     "Keep your eyes on the artwork",
+     "Notice what you feel, and what in the painting makes you feel that way"
+    ],
+    "time": "1:00",
+    "who": "Alone",
+    "notes": "Hold the full minute, even if the silence feels long on a video call."
+   },
+   {
+    "type": "you",
+    "short": "Tonos 1",
+    "title": "Turn your reaction into music with Tonos",
+    "body": [
+     "Open Tonos and make a song from your reaction to the first artwork",
+     "Note what in the painting triggered each feeling"
+    ],
+    "time": "9:00",
+    "who": "Alone",
+    "notes": "Hosts make their own Tonos songs too, to share in the next step."
+   },
+   {
+    "type": "share",
+    "short": "Share 1",
+    "title": "What did your Tonos song feel like?",
+    "body": [
+     "The hosts share the songs they made",
+     "A musician breaks down how the music was built",
+     "Share your song code in the chat if you like"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "In the plan, the hosts share their own Tonos songs and the composer deconstructs the music, then the group shares out, with an invitation to post song codes in the chat. The plan gives no time for the hosts' part, so it sits inside these five minutes."
+   },
+   {
+    "type": "you",
+    "short": "Artwork 2",
+    "title": "Make a Tonos song for the second artwork",
+    "body": [
+     "Introduce the second artwork",
+     "Look closely, then make a new Tonos song"
+    ],
+    "time": "15:00",
+    "who": "Alone",
+    "notes": "The plan gives 5 minutes to introduce the second piece and 10 minutes for the second Tonos. The first run used Bosc Pears with Plums."
+   },
+   {
+    "type": "share",
+    "short": "Breakouts",
+    "title": "How did your two reactions differ?",
+    "body": [
+     "Come back together, then split into breakout rooms of three",
+     "Compare your songs and what triggered each one",
+     "Share your songs in the chat if you like"
+    ],
+    "time": "10:00",
+    "who": "In threes",
+    "notes": "The plan's last rows: come back together, then 3-person breakout rooms (5 min), and a final share-out of two very different Tonos reactions to the first piece, with an invitation to share the songs (5 min). Suggest people listen to their songs again in a week to see if the feelings come back."
+   }
+  ],
+  "teach": [
+   "Run the workshop with three hosts: one for the art, one for the app, one for the music",
+   "No Tonos? Ask people to name or hum a song that matches their reaction",
+   "Suggest people listen to their songs again in a week"
+  ],
+  "learn": [
+   "Sit in silence with one artwork for a full minute",
+   "Make a Tonos song, or write down what your reaction would sound like",
+   "Listen again in a week and notice which feelings come back"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run online in 2021, co-led with Nora and Luís.",
+  "cover_notes": "An online session that pairs close looking with music. Tonos, a phone app Wyatt made with composer Luís, turns each person's reaction to a painting into a short song, which makes feelings easy to compare."
+ },
+ {
+  "out": "other-05-music-video-week.pptx",
+  "name": "Music Video Week",
+  "series": "Standalone workshops",
+  "part_of": "",
+  "kicker": "STANDALONE WORKSHOP",
+  "goal": "Plan, shoot and edit a music video, then screen the videos at a cinema night.",
+  "facts": "3 days  ·  Small groups  ·  Group",
+  "time": "3 days",
+  "size": "Small groups",
+  "mode": "Group",
+  "materials": "Phones or cameras, laptops with editing software, a phone to play the song, and a screen for cinema night.",
+  "tags": "fun  ·  playful + creative",
+  "prep": [
+   "Know how to shoot and edit video, and how to use the cameras you'll lend out",
+   "Bring your own laptop with editing software",
+   "Make a flyer in the languages people at your venue read",
+   "Charge batteries, clear memory cards and test any microphones"
+  ],
+  "total": "3 days",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Plan",
+    "title": "Plan one music video",
+    "body": [
+     "Fewer than 3 people: make one video. More: split into groups",
+     "Pick a song and listen together: what emotions come up?",
+     "Choose one location with several angles",
+     "Choose who will be on camera",
+     "Confirm the shoot time with everyone, twice"
+    ],
+    "time": "Day 1",
+    "who": "Small groups",
+    "notes": "The song in the first run was a Marcel Khalife song a resident suggested on the spot; a second group sang an Ethiopian pop song a cappella. One location is best: there are always several angles in one place. The performer can be someone from the class, or another resident, volunteer or local who likes to sing, dance or be on camera. Confirm the shoot time again and again: in the first run the performer arrived an hour late and the shoot nearly didn't happen."
+   },
+   {
+    "type": "talk",
+    "short": "Gear",
+    "title": "Teach the cameras and one golden rule",
+    "body": [
+     "Show how to use the cameras",
+     "Hold steady on one angle for 5–10 seconds",
+     "Don't zoom or pan while recording"
+    ],
+    "time": "Day 1",
+    "who": "Whole room",
+    "notes": "Wyatt forgot to teach the steady-shot rule in the first run, and very little of one student's footage was usable because the angle kept changing, even though the focus was sharp. Before the shoot, charge batteries, clear memory cards, test any microphones and load the song onto your phone."
+   },
+   {
+    "type": "you",
+    "short": "Shoot",
+    "title": "Shoot the whole song, start to finish",
+    "body": [
+     "Scout the location first and find your angles",
+     "Play the song and have the performer sing along",
+     "Hit record and don't stop until the song ends",
+     "Film the whole song at least 4 times",
+     "Spend 30 minutes on B-roll: hands, faces, walking, laughing"
+    ],
+    "time": "Day 2",
+    "who": "Small groups",
+    "notes": "Shoot one video at a time; with two videos, shoot the second in a later session the same day. Have the performer really sing, even if you won't use the audio: the energy is better. Record your own steady backup angle for the whole song, in case the student angles don't work out. Let the students call 'That's a wrap!'. Afterwards, offload the footage, charge batteries and format the memory cards."
+   },
+   {
+    "type": "you",
+    "short": "Edit",
+    "title": "Edit the video together",
+    "body": [
+     "Before class, sync all the footage on one timeline",
+     "Watch each take and cut out the shaky parts",
+     "Decide together which angle to show when",
+     "Pick the best B-roll, add titles and export"
+    ],
+    "time": "Day 3",
+    "who": "Small groups",
+    "notes": "Do the pre-editing alone before students arrive: make a project in any editor, import the footage and sync every take onto one timeline. Watching the uncut B-roll together was crucial in the first run: students saw for themselves why steadier, longer shots matter. Upload the videos as unlisted until every participant agrees to the videos going online."
+   },
+   {
+    "type": "share",
+    "short": "Cinema night",
+    "title": "What did each group make?",
+    "body": [
+     "Load the videos on the projector computer",
+     "Introduce the evening: these videos were made here, for songs the makers chose",
+     "Screen the films and celebrate the makers and performers"
+    ],
+    "time": "Day 3",
+    "who": "Whole room",
+    "notes": "The doc doesn't say when the cinema night falls. The evening of Day 3, or the venue's next movie night, both work. Watch the students be proud and the actors be proud and bashful."
+   }
+  ],
+  "teach": [
+   "Always film your own steady backup angle in case the student angles don't work out",
+   "Confirm the shoot time again and again: one late performer can sink the day",
+   "Check every participant is happy before any video goes online"
+  ],
+  "learn": [
+   "Pick a song and shoot one music video in a single location",
+   "Record the whole song at least 4 times from different angles",
+   "Watch your uncut footage and notice where you needed steadier shots"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run as a three-day film class at a refugee community hub.",
+  "cover_notes": "A three-day film class where a group makes a music video for a song they choose, from planning to a public screening. The cinema night gives everyone, including the performers, something to be proud of."
+ }
+]

@@ -1,0 +1,493 @@
+[
+ {
+  "out": "ai-agents-01-how-should-you-use-ai.pptx",
+  "name": "How Should You Use AI?",
+  "series": "AI Agents Workshop",
+  "seq": "workshop 1 of 6",
+  "kicker": "AI AGENTS WORKSHOP  ·  WORKSHOP 1 OF 6",
+  "goal": "See what's been made with AI and decide where AI actually helps you.",
+  "facts": "15 min  ·  Any size  ·  Solo or group",
+  "time": "15 min",
+  "size": "Any size",
+  "mode": "Solo or group",
+  "materials": "A projector for the show and tell. People need nothing else.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Pick three or four things you made with AI recently, with a screenshot or live version of each",
+   "Choose one of those pieces to walk through, from first prompt to finished work",
+   "Have the can and cannot lists ready on a slide or the board"
+  ],
+  "total": "15:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Show and tell",
+    "title": "Show what you've made with AI this month",
+    "body": [
+     "Show three or four real things you made with AI recently",
+     "Say what you asked for and what surprised you",
+     "Keep the examples real, recent and a little messy"
+    ],
+    "time": "6:00",
+    "who": "Whole room",
+    "notes": "The first run showed four things Wyatt made with AI in one month: an insight gift to win over a prospective client, data visualizations based on research, a 3D slicer for gingerbread that replaced Blender, and a completely finished web game, Pastry Pirates. Use your own recent work, not someone else's demos. While showing the slicer, Wyatt shared one lesson: if something seems difficult, it's often because you're not asking the right questions. The original slides give no times, so the times in this deck are estimates."
+   },
+   {
+    "type": "talk",
+    "short": "One workflow",
+    "title": "Walk through one AI workflow",
+    "body": [
+     "Generate: Claude prompts Gemini for three versions",
+     "Compare: an artifact shows each option in place",
+     "Decide: mark each piece Pass or Problem",
+     "Ship: Claude adds the approved art to the project"
+    ],
+    "time": "4:00",
+    "who": "Whole room",
+    "notes": "The first run walked through how the art for Pastry Pirates gets made. Generate: Wyatt describes the art needed and finds reference images; Claude writes prompts and calls Gemini's API with the reference picture to make three versions. Compare: Claude builds a page that lays each option on the real background, at phone and laptop size. Decide: each piece gets a Pass or Problem and a note; a Problem goes back to the first step and only a Pass moves on. Ship: Claude sizes the art, adds the art to the game and deploys to a staging site, where Wyatt plays the game before the art reaches players. Swap in any workflow of your own that has a clear start and finish."
+   },
+   {
+    "type": "talk",
+    "short": "Can and cannot",
+    "title": "What AI can and cannot do",
+    "body": [
+     "AI can make your ideas interactive",
+     "AI can make your ideas polished and sharper",
+     "AI can research your ideas",
+     "AI cannot have good ideas"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The slide reads: What AI can do: make your ideas interactive, make them polished, make them sharper, and research them. What AI cannot do: have good ideas. Pause on the last line before moving on: the good ideas are the part people bring."
+   },
+   {
+    "type": "share",
+    "short": "Decide",
+    "title": "Where would AI actually help you?",
+    "body": [
+     "Name one part of your work AI could help with",
+     "Name one part that needs your own good ideas",
+     "Tell a neighbor, or write both down"
+    ],
+    "time": "2:00",
+    "who": "Alone or in pairs",
+    "notes": "The original slides end on the can and cannot lists. This short share is one way to close the workshop, so everyone leaves with a decision about where AI fits in their own work."
+   }
+  ],
+  "teach": [
+   "Use your own recent work for the show and tell: real and recent beats polished demos",
+   "Short on time: show two things and skip the workflow walk-through",
+   "Follow with Brainstorm 3–5 Ideas, next in the series"
+  ],
+  "learn": [
+   "List what you've made with AI in the last month, if anything",
+   "Sort your work into what AI could help with and what only you can do",
+   "Try AI on one task from the can list this week"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run with Harvard GSD students, October 2026.",
+  "cover_notes": "Opens the AI Agents Workshop. People see real things made with AI before anyone opens a laptop, then decide where AI helps and where their own ideas matter most."
+ },
+ {
+  "out": "ai-agents-02-brainstorm-3-5-ideas.pptx",
+  "name": "Brainstorm 3–5 Ideas",
+  "series": "AI Agents Workshop",
+  "seq": "workshop 2 of 6",
+  "kicker": "AI AGENTS WORKSHOP  ·  WORKSHOP 2 OF 6",
+  "goal": "List 3–5 things you care about making with AI.",
+  "facts": "10 min  ·  Any size  ·  Solo",
+  "time": "10 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "Paper and a pen for everyone.",
+  "tags": "playful + creative",
+  "prep": [
+   "Have paper and pens ready",
+   "Have the four build steps on a slide or the board: brainstorm, prompt, iterate, share",
+   "Have the five idea types ready to show"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Four steps",
+    "title": "Build one thing in four steps",
+    "body": [
+     "Brainstorm: list ideas worth building",
+     "Prompt: ask Claude to build one idea",
+     "Iterate: test the build and ask for changes",
+     "Share: show what you made"
+    ],
+    "time": "1:00",
+    "who": "Whole room",
+    "notes": "The overview slide sets the goal for the whole build: use Claude Cowork and Artifacts to make an artifact that solves a real project for a real class right now. The four steps are Brainstorm, Prompt, Iterate and Share. This workshop covers the brainstorm; the rest of the series covers the other three. The original slides give no times, so the times in this deck are estimates."
+   },
+   {
+    "type": "talk",
+    "short": "Idea types",
+    "title": "Five kinds of things Claude can build",
+    "body": [
+     "A tool that takes in your data",
+     "A research roundup on your topic",
+     "An analysis tool",
+     "An interactive visualization",
+     "A guide that teaches you another program"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The slide lists these possible ideas: ingesting data, doing research aggregation, creating an analysis tool, interactive visualization, and teaching you to use another program. Read the list as starters, not limits."
+   },
+   {
+    "type": "you",
+    "short": "Brainstorm",
+    "title": "List 3–5 ideas that would help your work now",
+    "body": [
+     "Think of an assignment or project you have right now",
+     "Write 3–5 things Claude could build to make that work better",
+     "Stuck? Start from one of the five idea types"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "The slide's goal: come up with 3–5 ideas of things that could make your assignments better right now. Push for ideas people care about, not ideas that only sound impressive."
+   },
+   {
+    "type": "share",
+    "short": "Pick one",
+    "title": "Which idea do you care about most?",
+    "body": [
+     "Star the idea you'd be proudest to show",
+     "Check that the idea solves a problem you have now"
+    ],
+    "time": "2:00",
+    "who": "Alone or in pairs",
+    "notes": "The original slides go straight from the brainstorm to building. This short step is one way to make sure everyone starts the build with one clear idea."
+   }
+  ],
+  "teach": [
+   "Ask people to come with a real assignment or project in mind",
+   "Short on time: skip the idea types and go straight to the list",
+   "Follow with the 10 Claude Commandments and Build with AI, next in the series"
+  ],
+  "learn": [
+   "Write 3–5 ideas that would make this week's work easier",
+   "Ask a friend which idea they would use",
+   "Take your favorite idea into Build with AI: Cowork + Artifacts"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run with Harvard GSD students, October 2026.",
+  "cover_notes": "The first hands-on step of the AI Agents Workshop. Everyone leaves with a short list of real things worth building, so the build that follows starts from something they care about."
+ },
+ {
+  "out": "ai-agents-03-10-claude-commandments.pptx",
+  "name": "10 Claude Commandments",
+  "series": "AI Agents Workshop",
+  "seq": "workshop 3 of 6",
+  "kicker": "AI AGENTS WORKSHOP  ·  WORKSHOP 3 OF 6",
+  "goal": "Learn ten prompts that start a project well and keep your work with Claude on track.",
+  "facts": "10 min  ·  Any size  ·  Solo or group",
+  "time": "10 min",
+  "size": "Any size",
+  "mode": "Solo or group",
+  "materials": "A projector to show the commandments. People can follow along on paper or a laptop.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Have the ten commandments on a slide, or print a copy for everyone",
+   "Try a few commandments yourself first, so you can give a real example of each"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Starting",
+    "title": "Starting a project",
+    "body": [
+     "1  “Build me a…” then dictate all your thoughts",
+     "2  “Ask me questions” – 8 to 12 – before you start working",
+     "3  “Reference this sketch” and turn the sketch into an SVG, image or behavior",
+     "4  “Do research” as a top expert and propose 3–5 recommendations",
+     "5  “Create a tuner” artifact with 10 to 20 dials"
+    ],
+    "time": "4:00",
+    "who": "Whole room",
+    "notes": "Read each commandment in full. 1: “Build me a… (then dictate all your thoughts)”. 2: “Ask me questions – 8 to 12 using the UI – before you start working, to clarify my design intention” (or: “Be an expert XYZ journalist and ask me 20 questions for me to dictate answers to”). 3: “Reference this sketch and turn it into (an svg, image, behavior)”. 4: “Do research into ABC, as a top XYZ expert, to propose 3–5 recommendations based on how real world, professional teams and products do this”. 5: “Create a tuner artifact with 10 to 20 dials so I can show you what I mean”. The original slides give no times, so the times in this deck are estimates."
+   },
+   {
+    "type": "talk",
+    "short": "Collaborating",
+    "title": "Collaborating with Claude",
+    "body": [
+     "6  “Always explain simply”, then teach me the terminology",
+     "7  “When I say ‘catchphrase:’ it means all of this: ‘meaning’”",
+     "8  “Give me feedback” to learn how to direct you better",
+     "9  “Document your learnings” somewhere durable",
+     "10  “I'm having this problem working with you. What are the best 3 ways to fix it?”"
+    ],
+    "time": "4:00",
+    "who": "Whole room",
+    "notes": "Read each commandment in full. 6: “Always explain simply with a non-jargon plain-English analogy/story; then teach me the terminology”. 7: “When I say ‘catchphrase:’ it means all of this: ‘meaning’”. 8: “Give me feedback to learn how to direct you better”. 9: “Document your learnings somewhere durable that will teach future sessions.” 10: “I'm having this problem working with you. What are the best 3 ways to fix it? Tell me, then do those, then record in a durable way future sessions will remember.”"
+   },
+   {
+    "type": "share",
+    "short": "Try one",
+    "title": "Which commandment will you try first?",
+    "body": [
+     "Pick one commandment for your next session",
+     "Tell a neighbor why you picked that one"
+    ],
+    "time": "2:00",
+    "who": "Alone or in pairs",
+    "notes": "The original slide only lists the ten commandments. This short share is one way to make the list stick: each person leaves with one to try."
+   }
+  ],
+  "teach": [
+   "Leave the commandments on screen while people build, so they can copy them into prompts",
+   "Short on time: show the slide and let people pick one commandment",
+   "Pairs well with Build with AI: Cowork + Artifacts, next in the series"
+  ],
+  "learn": [
+   "Start your next project with commandments 1 and 2",
+   "After a session, try commandment 9 and read what Claude writes down",
+   "Write an eleventh commandment of your own"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run with Harvard GSD students, October 2026.",
+  "cover_notes": "Ten prompts Wyatt uses with Claude: five for starting a project and five for working together. They give a beginner a strong first message and a way out when the work gets stuck."
+ },
+ {
+  "out": "ai-agents-04-build-with-ai-cowork-artifacts.pptx",
+  "name": "Build with AI: Cowork + Artifacts",
+  "series": "AI Agents Workshop",
+  "seq": "workshop 4 of 6",
+  "kicker": "AI AGENTS WORKSHOP  ·  WORKSHOP 4 OF 6",
+  "goal": "Build one thing you care about with Claude Cowork and Artifacts.",
+  "facts": "60 min  ·  Any size  ·  Solo",
+  "time": "60 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop with Claude for everyone, and a projector for the prompt tips.",
+  "tags": "playful + creative  ·  standalone",
+  "prep": [
+   "Ask everyone to bring a laptop with Claude installed and signed in",
+   "Try a build yourself first, so you know where people get stuck",
+   "Have the 10 Claude Commandments on screen or printed",
+   "Ask people to bring one idea from Brainstorm 3–5 Ideas"
+  ],
+  "total": "60:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Prompt",
+    "title": "Write your best first prompt",
+    "body": [
+     "Start with “Build me a…” and dictate all your thoughts",
+     "Ask Claude to ask you 8 to 12 questions first",
+     "Say who the build is for and what problem the build solves"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "Point back to commandments 1 and 2. The overview slide frames the build as making an artifact that solves a real project for a real class right now. In a later run in a portfolio class, this block was 60 minutes: write your best prompt, see if AI can make a more streamlined version of your work, then keep working while the teacher goes around and answers questions. The 5, 50 and 5 minute split here is a suggestion."
+   },
+   {
+    "type": "you",
+    "short": "Build",
+    "title": "Build your idea in Claude Cowork",
+    "body": [
+     "Send your prompt and answer Claude's questions",
+     "Have Claude make an artifact you can open and use",
+     "Keep the build small: one tool, one page or one game",
+     "Raise a hand when you're stuck"
+    ],
+    "time": "50:00",
+    "who": "Alone",
+    "notes": "Walk the room the whole time and answer questions. Most questions are about what to ask Claude next: point people to the 10 Claude Commandments. If someone finishes early, move them on to Iterate with AI."
+   },
+   {
+    "type": "share",
+    "short": "Show",
+    "title": "What did Claude build for you?",
+    "body": [
+     "Show your artifact to the person next to you",
+     "Name one thing that works and one thing to fix next"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "The original slide moves straight on to iterating. This short share is one way to end the build: the thing to fix next becomes the first change in Iterate with AI."
+   }
+  ],
+  "teach": [
+   "Walk the room the whole time; most questions are about what to ask next",
+   "Short on time: cut the build to 30 minutes and keep the idea small",
+   "Follow with Iterate with AI, next in the series"
+  ],
+  "learn": [
+   "Pick one idea and send Claude a “Build me a…” prompt",
+   "Use the build for a real task this week and note what's missing",
+   "Try a second idea in a separate session"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run with Harvard GSD students, October 2026.",
+  "cover_notes": "The main build of the AI Agents Workshop. Everyone makes one thing they care about with Claude Cowork and Artifacts, which the next two workshops improve and share."
+ },
+ {
+  "out": "ai-agents-05-iterate-with-ai.pptx",
+  "name": "Iterate with AI",
+  "series": "AI Agents Workshop",
+  "seq": "workshop 5 of 6",
+  "kicker": "AI AGENTS WORKSHOP  ·  WORKSHOP 5 OF 6",
+  "goal": "Improve what you built by testing the build and asking for changes.",
+  "facts": "15 min  ·  Any size  ·  Solo",
+  "time": "15 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop with Claude for everyone, with the build from the last workshop open.",
+  "tags": "serious",
+  "prep": [
+   "Make sure everyone has a build from Build with AI: Cowork + Artifacts open",
+   "Have the change format on screen: Changes I want, Problem, Expectation"
+  ],
+  "total": "15:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Format",
+    "title": "Ask for changes in one clear format",
+    "body": [
+     "Take screenshots of what's wrong",
+     "Write “Changes I want:”",
+     "Problem: this is what's happening",
+     "Expectation: what I want to happen"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The slide's format: Changes I want: Problem: this is what's happening. Expectation: what I want to happen. Show one example on screen before people start. The original slides give no times, so the times in this deck are estimates."
+   },
+   {
+    "type": "you",
+    "short": "Test",
+    "title": "Test your build and screenshot problems",
+    "body": [
+     "Use your build the way a real person would",
+     "Screenshot every spot that looks or works wrong",
+     "Write a problem and an expectation for each screenshot"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "The slide lists the steps but not this split into testing and asking. These two steps are one way to run the workshop."
+   },
+   {
+    "type": "you",
+    "short": "Ask",
+    "title": "Send Claude your changes",
+    "body": [
+     "Paste your screenshots and your list of changes",
+     "Ask for comment boxes on each section of the artifact",
+     "Ask for 10–20 dials of settings to tune to your taste"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "The slide's exact suggestions: “In your artifact, add text boxes that let me write inline comments to you on each section and copy paste those to you.” and “…and also add 10–20 dials of relevant settings that I can tune to my taste.”"
+   },
+   {
+    "type": "share",
+    "short": "Compare",
+    "title": "What got better after your changes?",
+    "body": [
+     "Show a neighbor your build before and after",
+     "Name one change Claude got right the first time"
+    ],
+    "time": "2:00",
+    "who": "In pairs",
+    "notes": "The original slide has no share step. This short share is one way to close, and it sets up Share + Final Tips, next in the series."
+   }
+  ],
+  "teach": [
+   "Model one round live: screenshot, write the change, send, check",
+   "Short on time: skip the dials and do one round of changes",
+   "Watch for vague requests; ask for a problem and an expectation each time"
+  ],
+  "learn": [
+   "Do three rounds of changes on one build",
+   "Ask a friend to use the build and screenshot each confusing spot",
+   "Ask Claude for a tuner with dials and tune the build to your taste"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run with Harvard GSD students, October 2026.",
+  "cover_notes": "Most of the work with AI happens after the first build. This workshop gives people one clear format for asking for changes, so every round makes the build better."
+ },
+ {
+  "out": "ai-agents-06-share-and-final-tips.pptx",
+  "name": "Share + Final Tips",
+  "series": "AI Agents Workshop",
+  "seq": "workshop 6 of 6",
+  "kicker": "AI AGENTS WORKSHOP  ·  WORKSHOP 6 OF 6",
+  "goal": "Show what you made and leave with a few emotional tips for keeping going.",
+  "facts": "10 min  ·  Whole class  ·  Group",
+  "time": "10 min",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "Laptops with each person's build open, and a projector for showing work.",
+  "tags": "fun",
+  "prep": [
+   "Ask everyone to have their build open and ready to show",
+   "Set up the projector so people can switch laptops quickly",
+   "Decide the order for showing, or ask for volunteers"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Get a link",
+    "title": "Get a link to share your build",
+    "body": [
+     "Easy: there's a sharable link in the top right",
+     "Don't want people to know Claude helped? Ask Claude:",
+     "“Build this artifact as a standalone HTML file I can upload or email to someone”"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The slide's second tip is for people who don't want others to know they made the build with Claude: a standalone HTML file can be uploaded or emailed. The original slides give no times, so the times in this deck are estimates."
+   },
+   {
+    "type": "share",
+    "short": "Show",
+    "title": "What did you make, and who is the build for?",
+    "body": [
+     "Show your build on the projector",
+     "Say who the build is for and what the build does",
+     "Name one thing you'd change next"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The slides don't spell out how to run the showing. With a big group, ask three or four volunteers to show the room and have everyone else show a neighbor."
+   },
+   {
+    "type": "talk",
+    "short": "Final tips",
+    "title": "Final emotional tips for keeping going",
+    "body": [
+     "Not working? Ask Claude what you should do differently",
+     "Don't understand something? Say that",
+     "Not having fun? Say so. Claude will help guide you.",
+     "Too many ideas? Run several sessions at once, but beware multitasking scatterbrain",
+     "Have fun! Build cool things!"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The slide is called Final (Emotional) Tips. In full: If something's not working: ask Claude what you should do differently. If you don't understand something: say that. If you aren't having fun: say it. Claude will help guide. If you have too many ideas: you can do multiple sessions at once. But beware multitasking scatterbrain! Have fun! Build cool things!"
+   }
+  ],
+  "teach": [
+   "Celebrate unfinished builds as much as finished ones",
+   "Big group: show in pairs first, then pick three builds to show the room",
+   "End on the final tips, so people leave knowing how to keep going alone"
+  ],
+  "learn": [
+   "Send your build's link to one person who would use the build",
+   "Ask that person what they would change",
+   "Keep the final tips next to your screen for your next session"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run with Harvard GSD students, October 2026.",
+  "cover_notes": "Closes the AI Agents Workshop. People show what they built, learn how to share the build, and leave with tips for when working with Claude gets frustrating."
+ }
+]

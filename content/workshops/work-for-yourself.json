@@ -1,0 +1,1526 @@
+[
+ {
+  "out": "work-for-yourself-01-what-might-you-do.pptx",
+  "name": "What Might You Do?",
+  "series": "Work for Yourself",
+  "seq": "workshop 1 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 1 OF 22",
+  "goal": "List what you might do for money, and find which ideas sit in your zone of genius.",
+  "facts": "5 min  ·  Any group size  ·  Solo",
+  "time": "5 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "Paper and a pen for everyone, and the four-zone grid on a screen or board.",
+  "tags": "serious",
+  "prep": [
+   "Have paper and pens ready",
+   "Put the four-zone grid on screen, or draw the grid on the board",
+   "Write the question on the board: what might you do for money?"
+  ],
+  "total": "5:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Four zones",
+    "title": "What might you do for money?",
+    "grid": {
+     "cols": [
+      "This work energizes you",
+      "This work drains you"
+     ],
+     "rows": [
+      "People pay you for this work",
+      "No one pays for this work"
+     ],
+     "cells": [
+      [
+       "Zone of genius",
+       "Zone of excellence"
+      ],
+      [
+       "Hobbies",
+       "Zone of incompetence"
+      ]
+     ],
+     "highlight": [
+      0,
+      0
+     ]
+    },
+    "time": "1:30",
+    "who": "Whole room",
+    "notes": "Ask the question first and give the room a moment to think. Then walk through the grid. Work people pay you for that also energizes you is your zone of genius. Paid work that drains you is your zone of excellence: you're good at the work and people pay for the work, but the work costs you energy. Unpaid work that energizes you is a hobby. Unpaid work that drains you is your zone of incompetence. In the original deck the question and the grid are two slides; here they share one."
+   },
+   {
+    "type": "you",
+    "short": "List",
+    "title": "List what you might do for money",
+    "body": [
+     "Write down five or more things someone might pay you to do",
+     "Include skills nobody has paid you for yet",
+     "Write each idea in the zone where the idea fits",
+     "Circle the ideas in your zone of genius"
+    ],
+    "time": "2:30",
+    "who": "Alone",
+    "notes": "The original slides go straight from the grid into the Energy Audit. This listing step is one way to run What Might You Do? on its own. Push for range: a skill people already ask you for counts, even if nobody has paid for the skill yet."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "What's in your zone of genius?",
+    "body": [
+     "Call out one idea from your zone of genius",
+     "Listen for ideas you hadn't thought of for yourself"
+    ],
+    "time": "1:00",
+    "who": "Whole room",
+    "notes": "This share step is added so the deck works on its own. Take four or five answers. Next in the series is the Energy Audit, which sorts everything you already do, paid or not, into the same grid."
+   }
+  ],
+  "teach": [
+   "Ask the question before you show the grid",
+   "Short on time: show the grid and skip the listing",
+   "Follow What Might You Do? with the Energy Audit"
+  ],
+  "learn": [
+   "Place each money idea on the grid",
+   "Ask a friend which of your ideas they would pay for",
+   "Read Gay Hendricks' The Big Leap, the source of the zone of genius"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Opens the Work for Yourself session with one question: what might you do for money? The four-zone grid helps people tell paid work they love from paid work that drains them."
+ },
+ {
+  "out": "work-for-yourself-03-job-audit.pptx",
+  "name": "Job Audit",
+  "series": "Work for Yourself",
+  "seq": "workshop 3 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 3 OF 22",
+  "goal": "List ten years of paid and free work, then spot two ways to earn and one trap.",
+  "facts": "10 min  ·  Pairs  ·  Solo, then pairs",
+  "time": "10 min",
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "materials": "Paper and a pen for everyone.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Have paper and pens ready",
+   "Seat people in pairs",
+   "Put both prompts on screen: paid work first, then free work"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Paid work",
+    "title": "List everything you've been paid to do",
+    "body": [
+     "Go back ten years",
+     "Count big jobs, small gigs and side work",
+     "Write one line for each job"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "The original slide asks for everything anyone has paid you to do in the last decade, then everything you did for free for another person. Here the two lists are two steps. Encourage people to keep going past the obvious jobs."
+   },
+   {
+    "type": "you",
+    "short": "Free work",
+    "title": "Add the work you did for free",
+    "body": [
+     "List everything you did for free for another person",
+     "Favors, volunteering and help for friends all count"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "Free work often shows what people already trust you with. A favor people keep asking for might be a service."
+   },
+   {
+    "type": "share",
+    "short": "Two and one",
+    "title": "What could your partner make money with?",
+    "body": [
+     "Swap lists with your partner",
+     "Write down two things your partner could make money with",
+     "Add one trap your partner might fall into",
+     "Switch roles halfway through"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "The original share slide says: help your partner write down two things they could make money with and one trap they might fall into. A trap might be paid work that drains your partner, from the zone of excellence in the Energy Audit. Call time halfway so both partners get a turn."
+   }
+  ],
+  "teach": [
+   "Run the Job Audit after the Energy Audit",
+   "Short on time: list paid work only",
+   "Watch for people who skip free work: free work often points to a service"
+  ],
+  "learn": [
+   "Write your own ten-year list of paid and free work",
+   "Ask a friend to name two ways to earn and one trap",
+   "Circle the jobs you'd happily take again"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Follows the Energy Audit. A partner reads the list with fresh eyes and often spots ways to earn that the writer took for granted."
+ },
+ {
+  "out": "work-for-yourself-04-setting-your-rate.pptx",
+  "name": "Setting Your Rate",
+  "series": "Work for Yourself",
+  "seq": "workshop 4 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 4 OF 22",
+  "goal": "Weigh hourly against project pricing, retainers, pass-through costs and discounts.",
+  "facts": "8 min  ·  Any group size  ·  Solo",
+  "time": "8 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "Paper and a pen for everyone.",
+  "tags": "serious",
+  "prep": [
+   "Have paper and pens ready",
+   "Put the four pricing choices on screen",
+   "Think of one example from your own work for each choice"
+  ],
+  "total": "8:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Four choices",
+    "title": "Four choices in setting your rate",
+    "body": [
+     "Hourly, or one price for the whole project",
+     "A monthly retainer, or a one-off job",
+     "Direct pass-through costs, or your time",
+     "When to offer a discount"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The original slide lists these four choices without detail; these explanations are one way to talk through the choices. Hourly means you bill for the time you spend; per project means one agreed price for the whole job. A retainer is a set fee each month to keep you available; a one-off is a single job. Pass-through costs are things you buy for the client, like materials or prints, billed on top of your time. Wyatt sums up rates this way: be flexible, price high, offer discounts."
+   },
+   {
+    "type": "you",
+    "short": "Choose",
+    "title": "Choose how you'd price your next job",
+    "body": [
+     "Pick a job you'd like to do next",
+     "Choose hourly or per project, retainer or one-off",
+     "List any costs you'd pass through to the client",
+     "Note when you'd offer a discount"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "This step is added so the deck works on its own. Nobody needs a number yet: Name Your Target and the Competitor Audit, later in the series, put numbers on these choices."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "Which pricing choice felt hardest?",
+    "body": [
+     "Share one choice you made and why",
+     "Hear how others price the same kind of work"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "This share step is added. Take a few answers, and listen for people who default to hourly without thinking."
+   }
+  ],
+  "teach": [
+   "Give a real example from your own work for each choice",
+   "Short on time: skip the solo step",
+   "Pricing norms and rules change, so check current rules"
+  ],
+  "learn": [
+   "Price one past job two ways and compare",
+   "Ask a freelancer you know how they price",
+   "Use the Competitor Audit to set a number"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Opens the money part of the session. Before anyone sets a number, people see the choices that shape any rate."
+ },
+ {
+  "out": "work-for-yourself-05-name-your-target.pptx",
+  "name": "Name Your Target",
+  "series": "Work for Yourself",
+  "seq": "workshop 5 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 5 OF 22",
+  "goal": "Work out the monthly income you need, from a year of what you actually spend.",
+  "facts": "6 min  ·  Any group size  ·  Solo",
+  "time": "6 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "Paper, a pen and access to your own bank statements or banking app.",
+  "tags": "serious",
+  "prep": [
+   "Ask people ahead of time to have their bank statements or banking app handy",
+   "Say up front that nobody has to share a number",
+   "Put the steps on screen"
+  ],
+  "total": "6:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Spending",
+    "title": "Find your average monthly spending",
+    "body": [
+     "Open your bank account or statements",
+     "Write down what you spent each month for the past year",
+     "Average the twelve months"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "The original slide says: log in to your bank account, write down how much you've spent each month for the past year, and average the months. Three minutes is short. A rough figure from a few months is enough to start, and people can finish the year at home."
+   },
+   {
+    "type": "you",
+    "short": "Double",
+    "title": "Double your average to set a target",
+    "body": [
+     "Multiply your monthly average by two, for taxes and surprises",
+     "The result is what you need to earn each month to live",
+     "Anything you earn above the target can go to savings"
+    ],
+    "time": "1:00",
+    "who": "Alone",
+    "notes": "Doubling is the original slide's rule of thumb: the extra covers taxes and unforeseen circumstances. Say clearly that the doubling is a rule of thumb, not tax advice."
+   },
+   {
+    "type": "share",
+    "short": "Feelings",
+    "title": "How does knowing your target feel?",
+    "body": [
+     "Keep your number to yourself",
+     "How does knowing your target feel?",
+     "Does earning that much on your own seem possible?"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The original share slide says people don't need to share the specific number. Ask for feelings, not figures. A show of hands on the last question works well."
+   }
+  ],
+  "teach": [
+   "Let people keep their numbers private",
+   "Tax rules change, so people should check current rules for their own situation",
+   "Follow Name Your Target with Estimate Project Timeline"
+  ],
+  "learn": [
+   "Average a full year of spending and double the average",
+   "Compare your target with last year's income",
+   "Work out how many projects would reach your target"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Turns a vague hope about income into one monthly number. People work from what they actually spend and keep the number to themselves."
+ },
+ {
+  "out": "work-for-yourself-06-estimate-project-timeline.pptx",
+  "name": "Estimate Project Timeline",
+  "series": "Work for Yourself",
+  "seq": "workshop 6 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 6 OF 22",
+  "goal": "Find the hourly wage that would let one project every three months cover your target.",
+  "facts": "6 min  ·  Any group size  ·  Solo",
+  "time": "6 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "Paper, a pen and a monthly income target, such as the one from Name Your Target.",
+  "tags": "serious",
+  "prep": [
+   "Run Name Your Target first, or ask people to bring a rough monthly target",
+   "Have paper, pens and calculators ready",
+   "Have one example project to show"
+  ],
+  "total": "6:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Hours",
+    "title": "Estimate the hours one project takes",
+    "body": [
+     "Pick one real project you could do, start to finish",
+     "List the stages, from first call to final delivery",
+     "Add up the hours for every stage"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "In the original deck, the first slide of this exercise shows only the title and a picture. These steps are one way to run the estimate. If people get stuck, have them use a project they've already done."
+   },
+   {
+    "type": "you",
+    "short": "Wage",
+    "title": "Work out the hourly wage you'd need",
+    "body": [
+     "Multiply your monthly target by three",
+     "Divide the result by your project's hours",
+     "The answer is the hourly wage that lets one project every three months cover your living costs"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "The original slide says: calculate the hourly wage you'd need to be paid to do one project like that every three months and reach your target living expense number. The bullets are the arithmetic. For example, a target of 4,000 a month and a 120-hour project gives 12,000 divided by 120, or 100 an hour."
+   },
+   {
+    "type": "share",
+    "short": "Feasible?",
+    "title": "Does that hourly wage seem feasible?",
+    "body": [
+     "Would you need to find a project every month?",
+     "Or could one project a year be enough?",
+     "Keep your numbers to yourself if you prefer"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "These questions come from the original share slide. Next in the series is the Competitor Audit, which checks the wage against what others charge."
+   }
+  ],
+  "teach": [
+   "Have people do the arithmetic on paper",
+   "Long on time: try a second, bigger project",
+   "Tax rules change, so people should check current rules for their own situation"
+  ],
+  "learn": [
+   "Estimate hours for a past project, then compare with the real hours",
+   "Track your hours on your next job",
+   "Try one project a month, then one a year"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Links a monthly income target to the work itself. One project every three months makes the needed hourly wage easy to see, and easy to question."
+ },
+ {
+  "out": "work-for-yourself-07-competitor-audit.pptx",
+  "name": "Competitor Audit",
+  "series": "Work for Yourself",
+  "seq": "workshop 7 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 7 OF 22",
+  "goal": "Find the top price for work like yours, then double the price to set your hourly rate.",
+  "facts": "8 min  ·  Any group size  ·  Solo",
+  "time": "8 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop or phone for searching, plus paper and a pen.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Ask everyone to bring a laptop or phone",
+   "Have paper and pens ready",
+   "Put the steps on screen"
+  ],
+  "total": "8:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Search",
+    "title": "Find the most anyone charges for your work",
+    "body": [
+     "Search the web, or ask an AI chatbot, what people charge for work like yours",
+     "Look for the highest price, not the average",
+     "Notice how the top-priced people present their work"
+    ],
+    "time": "4:00",
+    "who": "Alone",
+    "notes": "The original slide says to use Google or ChatGPT to find the maximum anyone charges for your work. The third bullet is added: seeing how the top people present their work helps with Finding Gigs, next in the series."
+   },
+   {
+    "type": "you",
+    "short": "Double",
+    "title": "Double the top price to set your rate",
+    "body": [
+     "Multiply the highest price by two",
+     "Turn the result into an hourly amount",
+     "That amount is your rate: you're faster, more reliable and more delightful to work with",
+     "You can always discount later, but the rate is what you're worth"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "This step follows the original slide closely. If the top price is per project, divide by a rough number of hours to make the price hourly. Expect pushback: the point is to start high, since you can always discount later."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "How does having a rate feel?",
+    "body": [
+     "How does having an hourly rate and a monthly target feel?",
+     "Does earning at that rate seem feasible?",
+     "How will you find gigs at that rate?"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "These questions come from the original share slide. The last question leads into Finding Gigs, next in the series."
+   }
+  ],
+  "teach": [
+   "Push for the top price, not a typical one",
+   "Short on time: use prices people already know",
+   "Rates and rules vary by field and place; check current norms"
+  ],
+  "learn": [
+   "Note the prices of three people who do your work",
+   "Say your rate out loud until the rate feels normal",
+   "Quote your new rate on your next job"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Sets an hourly rate by aiming high on purpose. Doubling the top price feels bold, and the share step lets people say how bold the rate feels."
+ },
+ {
+  "out": "work-for-yourself-08-finding-gigs.pptx",
+  "name": "Finding Gigs",
+  "series": "Work for Yourself",
+  "seq": "workshop 8 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 8 OF 22",
+  "goal": "Learn how gigs find you: steady outreach, a regular update email and a current website.",
+  "facts": "6 min  ·  Any group size  ·  Group",
+  "time": "6 min",
+  "size": "Any size",
+  "mode": "Group",
+  "materials": "Nothing for people to bring. A screen helps for showing an update email and a website.",
+  "tags": "serious",
+  "prep": [
+   "Pick an example update email to show, ideally your own",
+   "Pick an example of a current portfolio website",
+   "Put the four ideas on screen"
+  ],
+  "total": "6:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Four ideas",
+    "title": "Four ideas about finding gigs",
+    "body": [
+     "Good people want to work with good people",
+     "Everyone sucks at their job, so being reliable stands out",
+     "Marketing can be a gift",
+     "Friends love hiring friends"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The original slide lists these four lines. Wyatt glosses the second line elsewhere: everyone sucks at their job, so your reliability is a superpower. Marketing can be a gift when you share work people enjoy seeing, rather than pushing a sale."
+   },
+   {
+    "type": "talk",
+    "short": "Two habits",
+    "title": "Two habits that bring in gigs",
+    "body": [
+     "Send everyone you know a regular update on your work",
+     "The first run showed Wyatt's own update email, called [wyattspam]",
+     "Keep your website current, so people who click through see your newest work"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The original deck gives one slide to [wyattspam] and one to updating your website, each with a picture. Show an example of each. Start Your Engine and Build Your [you]spam List, next in the series, put these habits into practice."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "Which habit will you start first?",
+    "body": [
+     "Do you already send updates to people you know?",
+     "When did you last update your website?",
+     "Which friend might hire you, or know someone who would?"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "This share step is added so the deck works on its own. Take a few answers from the room."
+   }
+  ],
+  "teach": [
+   "Show a real update email, yours or one you admire",
+   "Short on time: teach the four ideas only",
+   "Follow Finding Gigs with Start Your Engine"
+  ],
+  "learn": [
+   "Reread your last outreach: a gift or an ask?",
+   "Add your newest project to your website",
+   "List five friends who might hire you"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Introduces the outreach habits behind the gig-finding workshops. Work tends to come from people who already know and like you, so the job is to keep those people up to date."
+ },
+ {
+  "out": "work-for-yourself-09-start-your-engine.pptx",
+  "name": "Start Your Engine",
+  "series": "Work for Yourself",
+  "seq": "workshop 9 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 9 OF 22",
+  "goal": "Draft an outreach email with the 90/9/1 rule and get feedback from your partner.",
+  "facts": "10 min  ·  Pairs  ·  Solo, then pairs",
+  "time": "10 min",
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "materials": "A laptop or phone with email for everyone.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Ask everyone to bring a laptop or phone",
+   "Seat people in pairs",
+   "Put the 90/9/1 rule on screen"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "90/9/1",
+    "title": "The 90/9/1 rule for outreach",
+    "body": [
+     "90% gift: fun things you've just made that will be cool to look at",
+     "9% offer: “Accepting new projects for March through August”",
+     "1% ask: “Can you think of anyone you might connect me to?”"
+    ],
+    "time": "1:30",
+    "who": "Whole room",
+    "notes": "These three lines come from the original slide. The gift carries the email; the offer and the ask take one line each."
+   },
+   {
+    "type": "you",
+    "short": "Draft",
+    "title": "Write an outreach email or text",
+    "body": [
+     "Lead with the gift: show what you've just made",
+     "Add one line that says when you're taking new projects",
+     "End with one small ask for introductions",
+     "Keep the email as a draft for now"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "The original slide says: write an outbound email or text. The bullets are one way to guide the draft. Nobody sends anything in class, so people can revise after feedback."
+   },
+   {
+    "type": "share",
+    "short": "Feedback",
+    "title": "What would make you open the email?",
+    "body": [
+     "Show your draft to your partner",
+     "Partner: say what would make you more excited to open the email",
+     "Partner: say what would make the email feel more like homework",
+     "Switch roles halfway through"
+    ],
+    "time": "3:30",
+    "who": "In pairs",
+    "notes": "These prompts come from the original share slide. Call time halfway so both drafts get feedback."
+   }
+  ],
+  "teach": [
+   "Show your own update email as an example",
+   "Long on time: revise and get a second round of feedback",
+   "Watch for drafts that open with the ask"
+  ],
+  "learn": [
+   "Write your email with the 90/9/1 rule",
+   "Send the email to one friend first and ask: gift or homework?",
+   "Then send the email to your [you]spam list"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Turns the Finding Gigs ideas into a real draft. The 90/9/1 rule keeps outreach generous, and a partner says whether the email reads as a gift or as homework."
+ },
+ {
+  "out": "work-for-yourself-10-build-your-youspam-list.pptx",
+  "name": "Build Your [you]spam List",
+  "series": "Work for Yourself",
+  "seq": "workshop 10 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 10 OF 22",
+  "goal": "Start a list of everyone who should hear about your work.",
+  "facts": "10 min  ·  Any group size  ·  Solo",
+  "time": "10 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop with access to your own email contacts, for everyone.",
+  "tags": "serious",
+  "prep": [
+   "Ask everyone to bring a laptop with access to their email contacts",
+   "Put the two questions on screen",
+   "Tell people their lists stay private"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "[you]spam",
+    "title": "What a [you]spam list is for",
+    "body": [
+     "[you]spam is your own regular update email, named after Wyatt's [wyattspam]",
+     "Put your own name in the brackets",
+     "The list holds everyone who should hear about your work"
+    ],
+    "time": "1:00",
+    "who": "Whole room",
+    "notes": "This short framing step is added so the deck works on its own. If the room hasn't seen Finding Gigs or Start Your Engine, explain that the list feeds a regular update email."
+   },
+   {
+    "type": "you",
+    "short": "Sort",
+    "title": "Go through your email contacts",
+    "body": [
+     "Open your email contacts",
+     "For each name, ask: do you recognize the name?",
+     "Then ask: would the person remember you?",
+     "If yes to both, add the person to your list"
+    ],
+    "time": "7:00",
+    "who": "Alone",
+    "notes": "The original slide says: go through Gmail's contacts with two filters, do you recognize their name and do you think they'd remember you, and if yes to both, add them to the list. Any email or phone contacts work. Seven minutes won't cover everyone; people can finish at home."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "How did building your list feel?",
+    "body": [
+     "Exciting, scary or easy?",
+     "How many names did you get through?",
+     "Keep the names on your list private"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "These questions come from the original share slide. Ask about feelings and counts, never names."
+   }
+  ],
+  "teach": [
+   "Keep everyone's contacts private",
+   "Short on time: aim for twenty names in three minutes",
+   "Pair the [you]spam list with Start Your Engine"
+  ],
+  "learn": [
+   "Go through all your contacts with the two questions",
+   "Send your first update to ten people",
+   "Add new people after every project"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Builds the list behind a regular update email. Two quick questions keep the list to people who know you, so the update lands as news from a friend."
+ },
+ {
+  "out": "work-for-yourself-11-managing-clients.pptx",
+  "name": "Managing Clients",
+  "series": "Work for Yourself",
+  "seq": "workshop 11 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 11 OF 22",
+  "goal": "Learn six habits for working well with clients, like replying within 24 hours.",
+  "facts": "7 min  ·  Any group size  ·  Solo",
+  "time": "7 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "Paper and a pen for everyone.",
+  "tags": "serious",
+  "prep": [
+   "Have paper and pens ready",
+   "Put the six habits on screen",
+   "Prepare a short story from your own work for one or two habits"
+  ],
+  "total": "7:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Six habits",
+    "title": "Six habits with clients",
+    "body": [
+     "Be a humble butler",
+     "Reply within 24 hours",
+     "Arrive two minutes early",
+     "Reverse negotiate",
+     "Deliver the day before each deadline, and set deadlines later than you think you need",
+     "Manage expectations"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The original slide lists these six habits without detail. 'Humble butler' and 'reverse negotiate' are Wyatt's own phrases; explain each phrase in your own words, with a story from your own work if you have one. Managing Expectations, next in the series, practices the last habit."
+   },
+   {
+    "type": "you",
+    "short": "Pick",
+    "title": "Pick the habit you need most",
+    "body": [
+     "Choose the one habit you find hardest",
+     "Write one thing you'll do differently with your next client"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "This step is added so the deck works on its own."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "Which habit will you work on first?",
+    "body": [
+     "Share the habit you picked and why",
+     "Share one thing you'll do differently"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "This share step is added. Take a few answers."
+   }
+  ],
+  "teach": [
+   "Tell a story from your own work for each habit",
+   "Short on time: skip the solo step",
+   "Follow Managing Clients with Managing Expectations"
+  ],
+  "learn": [
+   "Rate yourself on each habit after your next job",
+   "Ask a past client which habit to improve",
+   "Reply to every client within 24 hours for a month"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Six short habits for working with clients. Wyatt calls client work deeply human, easy to botch and wonderful to nail."
+ },
+ {
+  "out": "work-for-yourself-12-managing-expectations.pptx",
+  "name": "Managing Expectations",
+  "series": "Work for Yourself",
+  "seq": "workshop 12 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 12 OF 22",
+  "goal": "Pitch your whole process to a partner in one minute, then hear what's still unclear.",
+  "facts": "5 min  ·  Pairs  ·  Pairs",
+  "time": "5 min",
+  "size": "Pairs",
+  "mode": "Pairs",
+  "materials": "A partner. Paper and a pen help for planning.",
+  "tags": "five-minute  ·  serious  ·  standalone",
+  "prep": [
+   "Seat people in pairs",
+   "Have a timer the room can see",
+   "Put the task on screen"
+  ],
+  "total": "5:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Plan",
+    "title": "Plan your process from today to delivery",
+    "body": [
+     "Your partner is hiring you for your service",
+     "Jot down each stage, from today until final delivery"
+    ],
+    "time": "1:00",
+    "who": "Alone",
+    "notes": "This one-minute planning step is added. The original slide goes straight to the pitch."
+   },
+   {
+    "type": "you",
+    "short": "Pitch",
+    "title": "Explain your process in one minute",
+    "body": [
+     "Walk your partner from today to final delivery",
+     "Stop when the minute is up",
+     "Switch roles"
+    ],
+    "time": "2:00",
+    "who": "In pairs",
+    "notes": "Time each pitch at one minute, and call 'switch' after the first minute."
+   },
+   {
+    "type": "share",
+    "short": "Feedback",
+    "title": "What are you still unsure of?",
+    "body": [
+     "Partner: say what you're still unsure of",
+     "Note each gap to cover with your next real client"
+    ],
+    "time": "2:00",
+    "who": "In pairs",
+    "notes": "The original slide asks the partner to give feedback: what are you still unsure of? Each gap is a question a real client is likely to ask."
+   }
+  ],
+  "teach": [
+   "Run Managing Expectations after Managing Clients",
+   "Long on time: pitch again with the gaps filled",
+   "Watch for pitches that skip price or timing"
+  ],
+  "learn": [
+   "Write your process as five stages",
+   "Pitch your process to a friend and ask what's unclear",
+   "Make a one-page process sheet for new clients"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "A one-minute pitch shows where your process is still fuzzy. A partner playing the client names the gaps a real client would ask about."
+ },
+ {
+  "out": "work-for-yourself-13-contracts.pptx",
+  "name": "Contracts",
+  "series": "Work for Yourself",
+  "seq": "workshop 13 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 13 OF 22",
+  "goal": "Learn what a simple contract is for, and start a contract template of your own.",
+  "facts": "7 min  ·  Any group size  ·  Solo",
+  "time": "7 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop, or paper and a pen, for everyone.",
+  "tags": "serious",
+  "prep": [
+   "Have laptops or paper ready",
+   "Put the five points on screen",
+   "Have your own contract template to show, if you use one"
+  ],
+  "total": "7:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Contracts",
+    "title": "What a simple contract is for",
+    "body": [
+     "A contract is mostly a way to manage expectations",
+     "A simple contract doesn't need to be legally binding",
+     "Ask an AI chatbot to help with the wording",
+     "Keep a template in a shared document to reuse",
+     "Wyatt no longer uses contracts and relies on rapport"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "These points come from the original slide, which says 'gpt the words' and 'create a Google Doc template'. Wyatt puts the idea this way: contracts are helpful, but not in the ways you think. This is not legal advice; for large or risky jobs, suggest people get proper legal help."
+   },
+   {
+    "type": "you",
+    "short": "Template",
+    "title": "Start your own contract template",
+    "body": [
+     "Open a new document",
+     "Add a heading for each detail every job needs",
+     "Save the template somewhere easy to copy for each client"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "This step is added so the deck works on its own. Write a Contract, next in the series, lists details to cover: timing, output, price, licensing, usage and contingency."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "When did unclear expectations cost you?",
+    "body": [
+     "Think of a job where expectations didn't match",
+     "What would a written agreement have changed?"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "This share step is added. Take two or three stories."
+   }
+  ],
+  "teach": [
+   "Say clearly that this workshop is not legal advice",
+   "Short on time: skip the template",
+   "Follow Contracts with Write a Contract"
+  ],
+  "learn": [
+   "Draft a one-page contract template",
+   "Have an AI chatbot tidy the wording, then read every line",
+   "Use the template on your next job"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Reframes contracts as a tool for managing expectations. Wyatt's view: contracts are helpful, but not in the ways you think."
+ },
+ {
+  "out": "work-for-yourself-14-write-a-contract.pptx",
+  "name": "Write a Contract",
+  "series": "Work for Yourself",
+  "seq": "workshop 14 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 14 OF 22",
+  "goal": "Write a short contract to hire your partner, and learn which details a contract needs.",
+  "facts": "8 min  ·  Pairs  ·  Pairs",
+  "time": "8 min",
+  "size": "Pairs",
+  "mode": "Pairs",
+  "materials": "Paper and a pen, or a laptop, for everyone.",
+  "tags": "serious",
+  "prep": [
+   "Seat people in pairs",
+   "Have paper, pens or laptops ready",
+   "Put the list of details on screen"
+  ],
+  "total": "8:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Agree",
+    "title": "Agree on a job to hire your partner for",
+    "body": [
+     "Ask what service your partner offers",
+     "Agree on one small job you'd hire your partner to do"
+    ],
+    "time": "1:00",
+    "who": "In pairs",
+    "notes": "This short step is added so each pair agrees on a job before writing."
+   },
+   {
+    "type": "you",
+    "short": "Write",
+    "title": "Write a contract to hire your partner",
+    "body": [
+     "Cover timing, output and price",
+     "Decide whether you need licensing, usage and contingency terms",
+     "Keep the contract to one page or less"
+    ],
+    "time": "4:00",
+    "who": "Alone",
+    "notes": "The original slide says: write a 'contract' to hire your partner to do their skill for you. What details do you need? Timing, output, price. Licensing? Usage? Contingency? Licensing and usage say who may use the work, where and for how long. Contingency says what happens if plans change."
+   },
+   {
+    "type": "share",
+    "short": "Swap",
+    "title": "Would you sign your partner's contract?",
+    "body": [
+     "Swap contracts with your partner",
+     "Read the contract as the person being hired",
+     "Name one detail the contract is missing"
+    ],
+    "time": "3:00",
+    "who": "In pairs",
+    "notes": "This share step is added. Reading the contract from the other side shows what's unclear."
+   }
+  ],
+  "teach": [
+   "Say clearly that this workshop is not legal advice",
+   "Run Write a Contract after Contracts",
+   "Watch for contracts with no price or no deadline"
+  ],
+  "learn": [
+   "Write a contract for a job you want next",
+   "Ask a friend to read the contract as your client",
+   "Turn the contract into a template"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "People learn what a contract needs by writing one for a real person in the room. Swapping sides shows which details a client would ask about."
+ },
+ {
+  "out": "work-for-yourself-15-usa-taxes.pptx",
+  "name": "USA Taxes",
+  "series": "Work for Yourself",
+  "seq": "workshop 15 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 15 OF 22",
+  "goal": "Learn the basics of freelance taxes in the US.",
+  "facts": "6 min  ·  Any group size  ·  Group",
+  "time": "6 min",
+  "size": "Any size",
+  "mode": "Group",
+  "materials": "Nothing for people to bring.",
+  "tags": "serious",
+  "prep": [
+   "Put both lists on screen: costs that often count and costs that don't",
+   "Check current US tax rules before you teach",
+   "Be ready to say this workshop is not tax advice"
+  ],
+  "total": "6:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Deductions",
+    "title": "What counts as a work cost",
+    "body": [
+     "Many costs of creative work can be deductible",
+     "Often yes: part of your rent, work travel, work meals, transport and most gear",
+     "Usually no: clothes, groceries and anything you don't use for work"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The original slide says '(almost) everything is deductible for creatives' and lists all travel, all restaurant meals and all transport. What counts, and how much, depends on current rules and on how each cost relates to your work, so present these as examples, not promises."
+   },
+   {
+    "type": "talk",
+    "short": "Set-up",
+    "title": "Set up your taxes simply",
+    "body": [
+     "Use tax software, like TurboTax",
+     "Open a separate credit card for work costs",
+     "If you hire others, you may need to file 1099 forms",
+     "Choose a structure: sole proprietor, LLC or S-Corp"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "These points come from the original slide. Each point deserves a closer look with a tax professional; the choice of structure especially depends on income and situation."
+   },
+   {
+    "type": "share",
+    "short": "Questions",
+    "title": "What's your biggest tax question?",
+    "body": [
+     "Share one tax question you have right now",
+     "If you've freelanced before, what surprised you at tax time?"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "This share step is added. Collect questions rather than answering every one, and point people to a tax professional for their own situation."
+   }
+  ],
+  "teach": [
+   "These slides are US-specific; swap in local rules elsewhere",
+   "Tax rules change, so people should check current rules for their own situation",
+   "Follow USA Taxes with the Credit Card Audit"
+  ],
+  "learn": [
+   "Sort last month's spending into work and personal",
+   "Read a current freelancer tax guide",
+   "Talk to a tax professional before your first big job"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "A short, US-specific look at freelance taxes. The aim is to show that tracking work costs pays off, not to replace a tax professional."
+ },
+ {
+  "out": "work-for-yourself-16-credit-card-audit.pptx",
+  "name": "Credit Card Audit",
+  "series": "Work for Yourself",
+  "seq": "workshop 16 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 16 OF 22",
+  "goal": "Find the business costs in your card spending, then swap tax tips with a partner.",
+  "facts": "5 min  ·  Pairs  ·  Solo, then pairs",
+  "time": "5 min",
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "materials": "Your latest credit card statement, on paper or a screen, and a pen.",
+  "tags": "serious",
+  "prep": [
+   "Ask people ahead of time to bring their latest card statement",
+   "Tell people they keep their numbers to themselves",
+   "Keep the USA Taxes lists on screen as a guide"
+  ],
+  "total": "5:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Circle",
+    "title": "Circle the work costs on your statement",
+    "body": [
+     "Open your latest credit card statement",
+     "Circle every cost you had for your work",
+     "Add up the circled costs"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "The original slide says: look at your credit card bill, circle what's deductible, add the costs up; this is how much you could save on your income every year. How much the total actually saves depends on current rules and your situation."
+   },
+   {
+    "type": "share",
+    "short": "Tips",
+    "title": "What tax tips can you share?",
+    "body": [
+     "Keep your numbers to yourself",
+     "Share one tax tip with your partner",
+     "Is your tax situation different from your partner's?"
+    ],
+    "time": "2:00",
+    "who": "In pairs",
+    "notes": "These questions come from the original share slide."
+   }
+  ],
+  "teach": [
+   "Let people keep their numbers to themselves",
+   "Tax rules change, so people should check current rules for their own situation",
+   "Run the Credit Card Audit after USA Taxes"
+  ],
+  "learn": [
+   "Circle the work costs on three months of statements",
+   "Multiply a typical month by twelve",
+   "Open a separate card for work costs"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Makes deductions concrete with each person's own spending. People keep their numbers private and swap tips instead."
+ },
+ {
+  "out": "work-for-yourself-17-warnings.pptx",
+  "name": "Warnings",
+  "series": "Work for Yourself",
+  "seq": "workshop 17 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 17 OF 22",
+  "goal": "Hear the risks: working alone, too much free time, too much travel, and saving for slow months.",
+  "facts": "4 min  ·  Any group size  ·  Group",
+  "time": "4 min",
+  "size": "Any size",
+  "mode": "Group",
+  "materials": "Nothing for people to bring.",
+  "tags": "serious",
+  "prep": [
+   "Put the four warnings on screen",
+   "Prepare a short story from your own work for one warning"
+  ],
+  "total": "4:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Warnings",
+    "title": "Four warnings about working for yourself",
+    "body": [
+     "Working alone",
+     "Too much free time",
+     "Too much travel",
+     "Keeping savings to even out the slow months"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The original slide lists these four warnings in a few words each. Expand on each warning from your own experience: who you talk to when you work alone, how you shape free time, how travel adds up, and how much you save for slow months."
+   },
+   {
+    "type": "share",
+    "short": "Guard",
+    "title": "Which warning worries you most?",
+    "body": [
+     "Pick the warning that worries you most",
+     "Name one way to guard against that risk"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "This share step is added so the deck works on its own."
+   }
+  ],
+  "teach": [
+   "Tell one honest story from your own freelance life",
+   "Short on time: show the slide and take one question",
+   "Pair Warnings with the fear workshops"
+  ],
+  "learn": [
+   "Write down which warning fits your life now",
+   "Plan a regular way to work alongside others",
+   "Set a savings goal for slow months"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "A short, honest look at the downsides of freelance life, so people go in with clear eyes."
+ },
+ {
+  "out": "work-for-yourself-18-next-steps.pptx",
+  "name": "Next Steps",
+  "series": "Work for Yourself",
+  "seq": "workshop 18 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 18 OF 22",
+  "goal": "Leave with four next steps for starting your freelance practice, each with a date.",
+  "facts": "4 min  ·  Any group size  ·  Solo",
+  "time": "4 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "Paper and a pen for everyone.",
+  "tags": "serious",
+  "prep": [
+   "Put the next steps on screen",
+   "Have paper and pens ready"
+  ],
+  "total": "4:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Next steps",
+    "title": "Four next steps after the workshop",
+    "body": [
+     "Finish your [you]spam list",
+     "Update your website",
+     "Send your first note out",
+     "Open a separate credit card, if you want to deduct work costs",
+     "Then profit, and fly: be free!"
+    ],
+    "time": "1:00",
+    "who": "Whole room",
+    "notes": "These steps come from the original slide, which ends with 'profit' and 'fly! (be free!!!)'. End on that energy."
+   },
+   {
+    "type": "you",
+    "short": "Dates",
+    "title": "Put a date on each next step",
+    "body": [
+     "Write each next step on your paper",
+     "Give each step a date this month",
+     "Circle the step you'll do first"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "This step is added so the deck works on its own: a date turns a list into a plan."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "Which step will you do this week?",
+    "body": [
+     "Call out the step you'll do first",
+     "Say the day you'll do the step"
+    ],
+    "time": "1:00",
+    "who": "Whole room",
+    "notes": "This share step is added. Saying a day out loud helps people follow through."
+   }
+  ],
+  "teach": [
+   "Run Next Steps near the end of a session",
+   "A work card is a personal choice, and tax rules change, so check current rules",
+   "Short on time: skip the dates"
+  ],
+  "learn": [
+   "Do your first next step today",
+   "Tell a friend your dates",
+   "Add a fifth step of your own"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Closes the practical part of the session with four concrete actions. Dates turn the list into a plan."
+ },
+ {
+  "out": "work-for-yourself-19-dancing-with-fears.pptx",
+  "name": "Dancing with Fears",
+  "series": "Work for Yourself",
+  "seq": "workshop 19 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 19 OF 22",
+  "goal": "Name the fears that come with working for yourself, and see how many people share the same fears.",
+  "facts": "4 min  ·  Any group size  ·  Group",
+  "time": "4 min",
+  "size": "Any size",
+  "mode": "Group",
+  "materials": "Nothing for people to bring.",
+  "tags": "serious",
+  "prep": [
+   "Put the five fears on screen",
+   "Pick one fear of your own to name first"
+  ],
+  "total": "4:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Five fears",
+    "title": "Five common fears about freelancing",
+    "body": [
+     "What if I can't deliver on my high rate?",
+     "Committing to the unknown",
+     "Not knowing when the next gig will come in",
+     "Imposter syndrome",
+     "What happens if a client relationship sours?"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "These five fears come from the original slide. Wyatt sums the fears up this way: everyone wonders; you simply try."
+   },
+   {
+    "type": "share",
+    "short": "Hands up",
+    "title": "Which of these fears do you share?",
+    "body": [
+     "Read each fear aloud",
+     "Raise a hand for each fear you feel too",
+     "Look around and notice how many hands go up"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "This share step is added so the deck works on its own. Seeing other hands go up is the point: the fears are common."
+   }
+  ],
+  "teach": [
+   "Name one of your own fears first",
+   "Let anyone sit out without saying why",
+   "Follow Dancing with Fears with the Fear Inventory"
+  ],
+  "learn": [
+   "Write down which fear you feel most",
+   "Ask a freelancer you admire which fear stays",
+   "Read The Fear Book by Cheri Huber"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Brings feelings into the room after the practical work. The session's agenda calls this part moving with fears."
+ },
+ {
+  "out": "work-for-yourself-20-fear-inventory.pptx",
+  "name": "Fear Inventory",
+  "series": "Work for Yourself",
+  "seq": "workshop 20 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 20 OF 22",
+  "goal": "List every fear you have about starting a freelance practice, then talk the fears through with a partner.",
+  "facts": "5 min  ·  Pairs  ·  Solo, then pairs",
+  "time": "5 min",
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "materials": "Paper and a pen for everyone.",
+  "tags": "serious",
+  "prep": [
+   "Have paper and pens ready",
+   "Seat people in pairs",
+   "Tell people their lists stay private unless they choose to share"
+  ],
+  "total": "5:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Write",
+    "title": "Write down all of your fears",
+    "body": [
+     "Write every fear you have about actually starting a freelance practice",
+     "Be honest and vulnerable",
+     "Nobody else will read your list"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "These instructions come from the original slide."
+   },
+   {
+    "type": "share",
+    "short": "Tell",
+    "title": "How many of your fears are shared?",
+    "body": [
+     "Tell your partner about your fears",
+     "Count how many fears you share",
+     "Say only what you're comfortable saying"
+    ],
+    "time": "3:00",
+    "who": "In pairs",
+    "notes": "These prompts come from the original share slide. Follow with the Fear Dance to shake the fears off."
+   }
+  ],
+  "teach": [
+   "Share one of your own fears first",
+   "Let people choose which fears to say aloud",
+   "Follow the Fear Inventory with the Fear Dance"
+  ],
+  "learn": [
+   "Write your own fear inventory",
+   "Next to each fear, write one small step",
+   "Reread the list after your first gig"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "Writing fears down and saying the fears to a partner makes the fears smaller, and shows how many fears people share."
+ },
+ {
+  "out": "work-for-yourself-21-fear-dance.pptx",
+  "name": "Fear Dance",
+  "series": "Work for Yourself",
+  "seq": "workshop 21 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 21 OF 22",
+  "goal": "Stand up, shake off your fears and breathe out.",
+  "facts": "3 min  ·  Any group size  ·  Group",
+  "time": "3 min",
+  "size": "Any size",
+  "mode": "Group",
+  "materials": "Room to stand and move. Music is optional.",
+  "tags": "fun  ·  five-minute  ·  standalone",
+  "prep": [
+   "Clear space for everyone to stand and move",
+   "Have upbeat music ready, if you like"
+  ],
+  "total": "3:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Get up",
+    "title": "Stand up and find some space",
+    "body": [
+     "Get up from your seat",
+     "Leave room around you to move"
+    ],
+    "time": "0:30",
+    "who": "Whole room",
+    "notes": "The original slide lists three moves: get up, shake off, breathe out. The timings here are one way to run the Fear Dance. Invite anyone who can't stand to move in their seat."
+   },
+   {
+    "type": "you",
+    "short": "Shake off",
+    "title": "Shake off your fears",
+    "body": [
+     "Shake your hands, arms, shoulders and legs",
+     "Picture each fear falling away",
+     "Keep moving until the timer stops"
+    ],
+    "time": "1:30",
+    "who": "Whole room",
+    "notes": "Join in yourself: people relax when the facilitator moves first."
+   },
+   {
+    "type": "you",
+    "short": "Breathe out",
+    "title": "Breathe out slowly",
+    "body": [
+     "Take a deep breath in",
+     "Breathe out slowly, all the way",
+     "Repeat three times"
+    ],
+    "time": "1:00",
+    "who": "Whole room",
+    "notes": "End with a moment of stillness before people sit down."
+   }
+  ],
+  "teach": [
+   "Dance first yourself, so others feel free to",
+   "Run the Fear Dance after the Fear Inventory",
+   "Use the Fear Dance when a room feels heavy"
+  ],
+  "learn": [
+   "Shake off for a minute before a scary call",
+   "Try the Fear Dance after a hard email",
+   "Pair the Fear Dance with a song you love"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "A quick physical reset after naming fears. Getting up and shaking off moves the feeling through the body instead of leaving the fear on the page."
+ },
+ {
+  "out": "work-for-yourself-22-find-your-dap.pptx",
+  "name": "Find Your DAP",
+  "series": "Work for Yourself",
+  "seq": "workshop 22 of 22",
+  "kicker": "WORK FOR YOURSELF  ·  WORKSHOP 22 OF 22",
+  "goal": "Set a do-anything price for a job you don't want, and say the price to a partner playing the client.",
+  "facts": "5 min  ·  Pairs  ·  Solo, then pairs",
+  "time": "5 min",
+  "size": "Pairs",
+  "mode": "Solo + pairs",
+  "materials": "Paper and a pen for everyone.",
+  "tags": "serious  ·  playful + creative",
+  "prep": [
+   "Seat people in pairs; partners take turns playing the client",
+   "Have paper and pens ready",
+   "Put the DAP steps on screen"
+  ],
+  "total": "5:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "DAP",
+    "title": "Your do-anything price",
+    "body": [
+     "Some jobs you just don't want to do",
+     "Ask: what would someone need to pay you to do the job and be stoked?",
+     "That price is your do-anything price, or DAP"
+    ],
+    "time": "1:00",
+    "who": "Whole room",
+    "notes": "The DAP comes from the original slides. A DAP lets you say yes to almost anything, at a price that makes the job worth doing."
+   },
+   {
+    "type": "you",
+    "short": "Set DAP",
+    "title": "Set your price for a job you don't want",
+    "body": [
+     "Choose a service you don't want to do for your client-partner",
+     "Name the price that would make you stoked to do the job",
+     "Write the price down"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "These steps follow the original slide, which asks for a service you don't want to do for your client tonight."
+   },
+   {
+    "type": "share",
+    "short": "Propose",
+    "title": "Can you say your DAP out loud?",
+    "body": [
+     "Tell your client-partner your DAP",
+     "Say: “That's what the job would cost, given my constraints right now.”",
+     "Do you feel comfortable proposing that price?"
+    ],
+    "time": "2:00",
+    "who": "In pairs",
+    "notes": "The script and the last question come from the original slides. Switch roles halfway so both partners say a price."
+   }
+  ],
+  "teach": [
+   "Have partners take turns as the client",
+   "Long on time: let the client haggle",
+   "Watch for people who shrink the price as they say the price"
+  ],
+  "learn": [
+   "Set a DAP for a job you usually turn down",
+   "Say your DAP aloud until the price feels normal",
+   "Offer your DAP when someone asks for that job"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Work for Yourself, a freelance practice workshop at Harvard GSD, 2025.",
+  "cover_notes": "A playful way to turn down work without saying no. A price high enough to make the job worth doing gives people a calm answer for jobs they don't want."
+ }
+]

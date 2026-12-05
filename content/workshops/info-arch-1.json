@@ -1,0 +1,1324 @@
+[
+ {
+  "out": "info-arch-01-journey-map.pptx",
+  "name": "Journey Map",
+  "series": "Information Architecture",
+  "seq": "workshop 1 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 1 OF 34",
+  "goal": "Map how you got here in five circles, add one circle for where you want to go, then share the map.",
+  "facts": "25 min  ·  Any size  ·  Solo, then share",
+  "time": "25 min",
+  "size": "Any size",
+  "mode": "Solo + group",
+  "materials": "Paper and a pen for everyone, and a timer the room can see.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Have paper and pens for everyone",
+   "Draw your own journey map to show as the example: five circles from born to here, plus one for the future",
+   "Put the instructions and a timer on the screen"
+  ],
+  "total": "25:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Example",
+    "title": "Five circles explain how you got here",
+    "body": [
+     "Draw a line from born to here",
+     "Fill five circles on the line with turning points, highs and lows",
+     "Add one more circle for where you want to go"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "Show your own map first. The first run's example map had two rows under the circles: where the facilitator was at each point, and what they made there. The slide gave 25 minutes in all; the split into steps is a suggestion."
+   },
+   {
+    "type": "you",
+    "short": "Draw",
+    "title": "Fill your five circles",
+    "body": [
+     "Pick only five moments that led you here",
+     "Choose moments that no one else in the room knows",
+     "Write a word or two, or draw, in each circle"
+    ],
+    "time": "10:00",
+    "who": "Alone",
+    "notes": "Stress the limit: only five circles. The original slide says to pick turning points, highs, lows and moments that led you here that no one else here knows. Walk the room and nudge anyone stuck on a perfect first circle."
+   },
+   {
+    "type": "you",
+    "short": "Future",
+    "title": "Add one circle for where you want to go",
+    "body": [
+     "Draw a sixth circle after here",
+     "Fill the future circle with a place, a job or a thing you want to make"
+    ],
+    "time": "2:00",
+    "who": "Alone",
+    "notes": "Keep the future circle honest rather than impressive. A vague hope is fine."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "How did you get here, and where are you going?",
+    "body": [
+     "Walk the room through your six circles",
+     "Name the circle no one here knew about"
+    ],
+    "time": "10:00",
+    "who": "Whole room",
+    "notes": "With a big group, share in pairs or in fours instead, then ask two or three people to share with the whole room. Thank each person; this is the first time many of them speak in the class."
+   }
+  ],
+  "teach": [
+   "Run the Journey Map on the first day, before people know each other",
+   "Short on time: share in pairs instead of with the whole room",
+   "Show your own map first: people share more when the facilitator does"
+  ],
+  "learn": [
+   "Draw five circles for your own path, plus one for the future",
+   "Show the map to a friend and ask which circle surprised your friend",
+   "Turn the map into the about page of your portfolio"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Opens the first class of a portfolio and job-search course. Under a tight limit of five circles, people choose what matters in their own story, which is the core skill of architecting information."
+ },
+ {
+  "out": "info-arch-02-our-contract.pptx",
+  "name": "Our Contract",
+  "series": "Information Architecture",
+  "seq": "workshop 2 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 2 OF 34",
+  "goal": "Agree on how the class will work together, then add the class's own principles to the contract.",
+  "facts": "20 min  ·  Whole class  ·  Group",
+  "time": "20 min",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "A shared doc or board where everyone can add principles, and the five principles on screen.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Put the five principles on slides, one per slide",
+   "Open a shared doc or clear a board for the class's additions",
+   "Plan how people will sign: a printed sheet or a signature slide"
+  ],
+  "total": "20:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Designers",
+    "title": "We are designers, and we share one contract",
+    "body": [
+     "The contract holds for everyone in the room, the teacher included",
+     "The contract runs for the whole semester"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "Say plainly that you commit to the same principles as the class, for the whole semester. The slide timings here are a suggestion; the first run gave about 20 minutes to the contract."
+   },
+   {
+    "type": "talk",
+    "short": "Five principles",
+    "title": "Five principles we work by",
+    "body": [
+     "We are responsible, reliable and trustworthy",
+     "We exercise agency",
+     "We communicate early and often",
+     "We repair when we mess up",
+     "We enjoy the work"
+    ],
+    "time": "6:00",
+    "who": "Whole room",
+    "notes": "One slide per principle in the first run. Responsible: we show up early or accept being marked absent, we do the work we commit to or accept the penalties, and we hold ourselves accountable. Agency: this class is one part of a full life, and only we can rank our commitments by our values. Communicate: we listen to our own values and to each other, say early when we can't keep a commitment, and offer feedback as a gift only when it is eagerly received. Repair: we apologize, own our actions, forgive, and use conflict to deepen the relationship. Enjoy: being creative is fun."
+   },
+   {
+    "type": "you",
+    "short": "Additions",
+    "title": "Propose one principle the class needs",
+    "body": [
+     "In pairs, agree on one principle to add",
+     "Write the principle in the shared doc"
+    ],
+    "time": "4:00",
+    "who": "In pairs",
+    "notes": "The first run's slide offered one addition from the teacher as a starter: we give each other grace, because the teacher is also learning the school's systems and the course is still new. The pair step is one way to gather additions."
+   },
+   {
+    "type": "share",
+    "short": "Agree",
+    "title": "Which additions does the whole class agree to?",
+    "body": [
+     "Read each proposed principle aloud",
+     "Keep the additions the whole room can live with"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "Aim for agreement, not a vote that leaves people out. Merge similar additions into one."
+   },
+   {
+    "type": "you",
+    "short": "Sign",
+    "title": "Sign the contract",
+    "body": [
+     "Everyone signs, the teacher included",
+     "Keep the signed contract where the class can see the contract all term"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "In the first run, a 'Sign here' slide came later in the same class, after the semester overview. Signing right after the additions keeps the contract in one block."
+   }
+  ],
+  "teach": [
+   "Run Our Contract in the first class, before any work is due",
+   "Short on time: present the five principles and take additions as homework",
+   "Come back to the repair principle the first time a deadline slips"
+  ],
+  "learn": [
+   "Write your own working agreement for a team or a job",
+   "Ask a teammate to add one principle",
+   "Check yourself against the five principles at the end of each week"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Sets the ground rules on the first day of a studio course. Because the teacher signs the same contract and the class adds to the contract, the rules feel shared rather than handed down."
+ },
+ {
+  "out": "info-arch-03-co-designed-rubric.pptx",
+  "name": "Co-designed Rubric",
+  "series": "Information Architecture",
+  "seq": "workshop 3 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 3 OF 34",
+  "goal": "Decide together how the work will be graded: half of the rubric shared, half designed by each person.",
+  "facts": "15 min  ·  Whole class  ·  Group, then solo",
+  "time": "15 min",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "A shared doc for the class's half of the rubric, and paper or a laptop for each person.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Open a shared doc titled with the class's rubric",
+   "Have the letter grade definitions, A through F, ready on a slide",
+   "Write the two rubric questions on the board"
+  ],
+  "total": "15:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Why",
+    "title": "You design half of your grading rubric",
+    "body": [
+     "Only you know how you want to grow",
+     "The class writes half of the rubric together",
+     "Each person designs the other half alone"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The first run's slide said: I know how to teach, but only you know how you want to grow. Explain how grading works: people give feedback on their own and each other's work against each person's rubric, and the teacher alone assigns the grade, so there is no conflict of interest. Work is graded on the quality of the ideas and the clarity with which they are expressed."
+   },
+   {
+    "type": "you",
+    "short": "Shared half",
+    "title": "Write the class's shared criteria together",
+    "body": [
+     "Call out what good work in this class looks like",
+     "Write each criterion in the shared doc",
+     "Keep the three to five criteria the room agrees on most"
+    ],
+    "time": "7:00",
+    "who": "Whole room",
+    "notes": "The original slide only says the class co-designs a shared half. These steps are one way to run this workshop. Keep the letter grade definitions on screen so criteria line up with A through F."
+   },
+   {
+    "type": "you",
+    "short": "Your half",
+    "title": "Start the three rubric items of your own",
+    "body": [
+     "What do you want to learn?",
+     "How will you, and the class, measure that you've learned the skill?",
+     "Finish all three items as homework"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "In the first run, writing three personal rubric items was the first mini-assignment, due two days later. Starting in class means nobody faces a blank page alone."
+   }
+  ],
+  "teach": [
+   "Run the rubric workshop in the first week, right after Our Contract",
+   "Longer version: have pairs test each other's personal rubric items",
+   "Watch for items no one could measure, and ask how the class would know"
+  ],
+  "learn": [
+   "Write three things you want to learn this term",
+   "Next to each one, write how you would know you've learned the skill",
+   "Show your rubric to a mentor and ask what's missing"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Comes in the first week of a studio course. Asking people what they want to learn, and how to measure the learning, turns grading into something they design."
+ },
+ {
+  "out": "info-arch-04-figma-101.pptx",
+  "name": "Figma 101",
+  "series": "Information Architecture",
+  "seq": "workshop 4 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 4 OF 34",
+  "goal": "Get started in Figma: make a frame, add shapes and text, and wireframe one screen of a site you love.",
+  "facts": "30 min  ·  Any size  ·  Solo",
+  "time": "30 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop with a free Figma account for each person, and a projector for the demo.",
+  "tags": "serious",
+  "prep": [
+   "Ask everyone to make a free Figma account before class",
+   "Open a blank Figma file on the projector for the demo",
+   "Pick a simple website to wireframe as the demo example"
+  ],
+  "total": "30:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Tour",
+    "title": "Figma is fast to learn, hard to master",
+    "body": [
+     "Frames are the screens you design on",
+     "Shapes, text and images go inside frames",
+     "Layers list everything on the canvas"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The original slide only says 'Figma is fast to learn, hard to master.' These steps are one way to run this workshop. Demo live on the projector and keep the tour short: people learn Figma by using Figma."
+   },
+   {
+    "type": "you",
+    "short": "Basics",
+    "title": "Make a frame, then add shapes and text",
+    "body": [
+     "Make a phone or desktop frame",
+     "Add a rectangle, a circle and a line of text",
+     "Rename and group the layers"
+    ],
+    "time": "8:00",
+    "who": "Alone",
+    "notes": "Walk the room. Most early trouble is a shape drawn outside the frame, or a missing account."
+   },
+   {
+    "type": "you",
+    "short": "Wireframe",
+    "title": "Wireframe one screen of a site you love",
+    "body": [
+     "Open a website you know and love next to Figma",
+     "Use grey boxes for images and real words for headings",
+     "Match the layout, not the colors"
+    ],
+    "time": "12:00",
+    "who": "Alone",
+    "notes": "This step previews the first run's assignment: two Figma wireframes of a website you know and love, after a beginner video tutorial."
+   },
+   {
+    "type": "share",
+    "short": "Show",
+    "title": "What surprised you about Figma?",
+    "body": [
+     "Show your wireframe to the person next to you",
+     "Name one tool you want to learn next"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "Collect the tools people want to learn next. They make a good list for the next Figma session."
+   }
+  ],
+  "teach": [
+   "Ask everyone to make a Figma account before class",
+   "Short on time: skip the basics and wireframe one screen together",
+   "Follow with an assignment: two wireframes of a site people love"
+  ],
+  "learn": [
+   "Follow a beginner Figma tutorial, then wireframe a site you use daily",
+   "Put the wireframe next to the real site and compare the two",
+   "Wireframe a second page and link the two pages as a prototype"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "The first hands-on tool session of a portfolio course. A wireframe of a site people already love gives people a layout to learn from before they design their own portfolio."
+ },
+ {
+  "out": "info-arch-05-rubric-and-portfolio-share.pptx",
+  "name": "Rubric and Portfolio Share",
+  "series": "Information Architecture",
+  "seq": "workshop 5 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 5 OF 34",
+  "goal": "Share your rubric and your published portfolio, and leave with ideas to revise both.",
+  "facts": "40 min  ·  Whole class  ·  Group",
+  "time": "40 min",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "Each person's three rubric items and published portfolio, and a projector or shared screen.",
+  "tags": "serious",
+  "prep": [
+   "Ask everyone to publish a portfolio and write three rubric items before class",
+   "Collect portfolio links in one place so the screen can switch fast",
+   "Set a timer for about two minutes per person"
+  ],
+  "total": "40:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "How",
+    "title": "How the share works",
+    "body": [
+     "Each person reads three rubric items and shows a portfolio",
+     "The room listens, workshops and supports",
+     "Everyone gets about two minutes"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "The original slide says: share what you wrote for your rubric; we'll listen, workshop, support. In the first run, people had published their portfolios for the same class. The split into steps is a suggestion."
+   },
+   {
+    "type": "share",
+    "short": "Share",
+    "title": "What do you want to learn this term?",
+    "body": [
+     "Read your three rubric items aloud",
+     "Show your portfolio's home page and one project",
+     "The room names one strength and one idea to try"
+    ],
+    "time": "30:00",
+    "who": "Whole room",
+    "notes": "Keep time kindly but firmly. With more than fifteen people, split into two groups with a screen each. Note any rubric item that can't be measured and ask how the class would know."
+   },
+   {
+    "type": "you",
+    "short": "Revise",
+    "title": "Plan one change to your rubric and your portfolio",
+    "body": [
+     "Write one change to a rubric item",
+     "Write one change to your portfolio"
+    ],
+    "time": "7:00",
+    "who": "Alone",
+    "notes": "In the first run, people had until the next assignment to revise their rubrics."
+   }
+  ],
+  "teach": [
+   "Keep each share to about two minutes so everyone gets a turn",
+   "Large class: split into groups of five with one laptop per group",
+   "Give people a week to revise their rubrics after the share"
+  ],
+  "learn": [
+   "Read your rubric aloud to a friend, then show your portfolio",
+   "Ask whether your portfolio shows the skills your rubric names",
+   "Revise one rubric item and one portfolio page"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Comes at the end of the first week, once everyone has written a rubric and published a portfolio. Hearing each other's goals out loud makes the rubrics sharper and the class closer."
+ },
+ {
+  "out": "info-arch-06-past-portfolios.pptx",
+  "name": "Past Portfolios",
+  "series": "Information Architecture",
+  "seq": "workshop 6 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 6 OF 34",
+  "goal": "Study portfolios by past students to see what good looks like, and pick one idea for your own.",
+  "facts": "10 min  ·  Any size  ·  Solo, then share",
+  "time": "10 min",
+  "size": "Any size",
+  "mode": "Solo + group",
+  "materials": "Three or four past students' portfolio sites, shared with permission, and a laptop or phone for each person.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Ask past students for permission before you show their portfolios",
+   "Collect three or four portfolio links in one place",
+   "Mix polished portfolios with ones that are still growing"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Browse",
+    "title": "Browse three or four past portfolios",
+    "body": [
+     "Open each past portfolio",
+     "Note what you'd borrow: a layout, a project page, an about page",
+     "Note where you stopped reading, and why"
+    ],
+    "time": "6:00",
+    "who": "Alone or in pairs",
+    "notes": "The original slide only lists four past students' portfolio sites and 10 minutes. These two steps are one way to run this workshop. Don't name or rank the past students; the point is the work."
+   },
+   {
+    "type": "share",
+    "short": "Discuss",
+    "title": "What makes a portfolio look good?",
+    "body": [
+     "Name one move worth borrowing",
+     "Name one move to avoid in your own portfolio"
+    ],
+    "time": "4:00",
+    "who": "Whole room",
+    "notes": "Write the moves on the board. They make a quick checklist for the next portfolio deadline."
+   }
+  ],
+  "teach": [
+   "Ask past students before showing their portfolios",
+   "Mix strong portfolios with ones that are still growing",
+   "Pair with the Rubric and Portfolio Share, so people compare their own work"
+  ],
+  "learn": [
+   "Find three portfolios by designers a few years ahead of you",
+   "List what you would borrow and what you would skip",
+   "Make one change to your own portfolio from the list"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "A short warm-up before people revise their own portfolios. Seeing real portfolios from people a year or two ahead makes the target concrete and reachable."
+ },
+ {
+  "out": "info-arch-07-friend-audit.pptx",
+  "name": "Friend Audit (with Design Interviews 101)",
+  "series": "Information Architecture",
+  "seq": "workshop 7 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 7 OF 34",
+  "goal": "Learn three interview moves, then interview a partner about who they'd trust with their pet, and why.",
+  "facts": "25 min  ·  Pairs  ·  Talk, then pairs",
+  "time": "25 min",
+  "size": "Pairs",
+  "mode": "Pairs",
+  "materials": "Paper and a pen for everyone for notes.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Seat people in pairs",
+   "Have the three interview moves on a slide",
+   "Have a timer the room can see for two 5-minute interviews"
+  ],
+  "total": "25:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Interviews 101",
+    "title": "Three moves for design interviews",
+    "body": [
+     "WAIT: Why Am I Talking? Talk less, listen more",
+     "Ask 'when' questions: 'When did you realize...?'",
+     "YYY: ask why three times, without saying 'why'",
+     "Never stop asking questions"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "This five-minute lecture was its own slide in the first run, right before the Friend Audit. Model each move with a quick example, such as turning 'Why do you like the job?' into 'When did you first know you liked the job?'"
+   },
+   {
+    "type": "you",
+    "short": "Interview",
+    "title": "Ask your partner who they'd trust with their pet",
+    "body": [
+     "What makes that person trustworthy?",
+     "How do you know? What has the person done to prove trust?",
+     "Why did the proof work? Keep asking why"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "One person interviews, the other answers. Remind interviewers to use WAIT and take notes."
+   },
+   {
+    "type": "you",
+    "short": "Swap",
+    "title": "Swap roles and interview again",
+    "body": [
+     "The interviewee now asks the questions",
+     "Use the same three moves",
+     "Take notes"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "The slide gives 5 minutes per interview, then swap."
+   },
+   {
+    "type": "share",
+    "short": "Debrief",
+    "title": "What makes someone trustworthy?",
+    "body": [
+     "Share one trust signal your partner named",
+     "Notice which signals came up more than once"
+    ],
+    "time": "10:00",
+    "who": "Whole room",
+    "notes": "The slide gives 20 minutes for the Friend Audit; this debrief fills the time after the two interviews and is one way to use the time. Tie the answers to professional trust: the same signals help people trust a designer. The first run closed on 'Telegraph trustworthiness. Show, don't tell. Be consistent.'"
+   }
+  ],
+  "teach": [
+   "Practice WAIT out loud before the interviews start",
+   "Longer version: give each interview 10 minutes",
+   "Link the trust signals to hiring: the same signals apply to designers"
+  ],
+  "learn": [
+   "Interview a friend about whom the friend trusts with something precious",
+   "Notice how long you talk compared with your friend",
+   "Use the same three moves in your next user interview"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Opens a class on professionalism as a concrete set of practices. Talking about trusting someone with a pet makes trust signals easy to see before applying the same signals to a career."
+ },
+ {
+  "out": "info-arch-08-unprofessional-vs-professional.pptx",
+  "name": "Unprofessional vs Professional",
+  "series": "Information Architecture",
+  "seq": "workshop 8 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 8 OF 34",
+  "goal": "Compare the least and most professional product pages for one item, and name what makes one more trustworthy.",
+  "facts": "10 min  ·  Any size  ·  Solo or pairs, then share",
+  "time": "10 min",
+  "size": "Any size",
+  "mode": "Solo + group",
+  "materials": "A laptop or phone with a web browser for each person or pair.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Check that the room has internet access",
+   "Put the two item choices on a slide: socks or a Bluetooth speaker",
+   "Be ready to show two pages side by side on the projector"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Search",
+    "title": "Find the least and most professional pages",
+    "body": [
+     "Pick an item: socks or a Bluetooth speaker",
+     "Search a big online store for the least professional version",
+     "Search again for the most professional version"
+    ],
+    "time": "5:00",
+    "who": "Alone or in pairs",
+    "notes": "The first run used Amazon. The 5 and 5 minute split here is a suggestion; the slide gave 10 minutes in all."
+   },
+   {
+    "type": "share",
+    "short": "Compare",
+    "title": "How do you know which one is more professional?",
+    "body": [
+     "What's different in how the two products are shown?",
+     "How do you know one is higher quality or more professional?"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "Put one pair of pages on the projector and let the room point out differences. Collect the signals on the board: they become a checklist for portfolios."
+   }
+  ],
+  "teach": [
+   "Let people pick their own item if socks and speakers feel stale",
+   "Show two pages side by side on the projector for the debrief",
+   "Follow with Service as Product to move from products to services"
+  ],
+  "learn": [
+   "Find the least and most professional page for something you're buying",
+   "List three differences between the two pages",
+   "Apply one difference to your own portfolio"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Part of a class on looking professional. Comparing cheap and premium product pages shows that trust comes from concrete choices anyone can learn."
+ },
+ {
+  "out": "info-arch-09-little-to-lot.pptx",
+  "name": "Little to Lot",
+  "series": "Information Architecture",
+  "seq": "workshop 9 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 9 OF 34",
+  "goal": "Turn a small object from your bag into a plan and sketch for a whole website.",
+  "facts": "20 min  ·  Pairs  ·  Pairs",
+  "time": "20 min",
+  "size": "Pairs",
+  "mode": "Pairs",
+  "materials": "One object from someone's bag per pair, paper and pens, and a laptop or phone for reference sites.",
+  "tags": "playful + creative  ·  standalone",
+  "prep": [
+   "Seat people in pairs",
+   "Have paper and pens for every pair",
+   "Have two or three example websites ready for pairs who get stuck"
+  ],
+  "total": "20:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "The idea",
+    "title": "Make a tiny nonsense look like a lot",
+    "body": [
+     "Good structure can make a small thing feel substantial",
+     "Your object gets a whole website"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The original slide says: how to make a tiny nonsense look like a lot. The split into steps is one way to run the slide's 20 minutes."
+   },
+   {
+    "type": "you",
+    "short": "Pick",
+    "title": "Pick one object out of your bag",
+    "body": [
+     "Choose one object for the pair",
+     "Find two or three websites to use as references"
+    ],
+    "time": "3:00",
+    "who": "In pairs",
+    "notes": "The stranger the object, the more fun the plan. Lip balm and a bus pass both work."
+   },
+   {
+    "type": "you",
+    "short": "Plan",
+    "title": "Plan and sketch a website for the object",
+    "body": [
+     "List the pages the site needs",
+     "Sketch the home page and one inner page",
+     "Borrow moves from your reference sites"
+    ],
+    "time": "11:00",
+    "who": "In pairs",
+    "notes": "Push pairs to plan more than one page. The lesson is how much structure a small thing can carry."
+   },
+   {
+    "type": "share",
+    "short": "Show",
+    "title": "What made your object look like a lot?",
+    "body": [
+     "Show your sketch to another pair",
+     "Name the move that made the object feel substantial"
+    ],
+    "time": "4:00",
+    "who": "Pair to pair",
+    "notes": "Ask two or three pairs to share the move with the room."
+   }
+  ],
+  "teach": [
+   "Encourage odd objects: the stranger the object, the more fun the plan",
+   "Short on time: sketch only the home page",
+   "Have a few reference websites ready for pairs who get stuck"
+  ],
+  "learn": [
+   "Pick something small on your desk and plan a website for the object",
+   "Show the sketch to a friend and ask what the site is about",
+   "Use the same moves to make a small project look substantial in your portfolio"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "A playful warm-up in a class on looking professional. Building a whole site plan for a pocket object shows how structure makes small work feel substantial, which helps anyone with a thin portfolio."
+ },
+ {
+  "out": "info-arch-10-service-as-product.pptx",
+  "name": "Service as Product",
+  "series": "Information Architecture",
+  "seq": "workshop 10 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 10 OF 34",
+  "goal": "See how a service you have to trust pitches itself, and decide which of the service's claims you believe.",
+  "facts": "10 min  ·  Pairs  ·  Pairs, then share",
+  "time": "10 min",
+  "size": "Pairs",
+  "mode": "Pairs + group",
+  "materials": "Paper and pens, and a laptop or phone per pair to look up a service.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Seat people in pairs",
+   "Have paper and pens for every pair",
+   "Check that every pair can get online"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "List",
+    "title": "List services you have to trust",
+    "body": [
+     "A plumber or a rideshare, for example",
+     "Write as many services as you can in one minute"
+    ],
+    "time": "1:00",
+    "who": "In pairs",
+    "notes": "The slide gives one minute for the list. Keep the pace fast."
+   },
+   {
+    "type": "you",
+    "short": "Investigate",
+    "title": "Investigate how one service shows trust",
+    "body": [
+     "Choose one service from your list",
+     "How does the service pitch itself?",
+     "What do you believe, and what don't you?"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "Pairs look at the service's own website or app listing. The slide gives 10 minutes in all; the 5 and 4 minute split after the list is a suggestion."
+   },
+   {
+    "type": "share",
+    "short": "Present",
+    "title": "How does your service earn trust?",
+    "body": [
+     "Present your findings to the class",
+     "Name one claim you believed and one you didn't"
+    ],
+    "time": "4:00",
+    "who": "Whole room",
+    "notes": "Link the findings back to design work: a designer is a service too, and a portfolio is the pitch."
+   }
+  ],
+  "teach": [
+   "Pick services people use every week so everyone has an opinion",
+   "Short on time: skip the list and give each pair one service",
+   "Pair with Unprofessional vs Professional, which looks at products"
+  ],
+  "learn": [
+   "Pick a service you used this month and study the service's pitch",
+   "Mark each claim as believed or not believed",
+   "Write how you would pitch your own design work as a service"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Closes a class on professionalism. Looking at how services you have to trust earn that trust shows that designers sell a service too, with the portfolio as the pitch."
+ },
+ {
+  "out": "info-arch-11-wireframes-review.pptx",
+  "name": "Wireframes Review",
+  "series": "Information Architecture",
+  "seq": "workshop 11 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 11 OF 34",
+  "goal": "See everyone's wireframes in one quick review, and pick one element to use in your own portfolio.",
+  "facts": "20 min  ·  Whole class  ·  Group",
+  "time": "20 min",
+  "size": "Whole class",
+  "mode": "Group",
+  "materials": "Each person's two wireframes open in Figma, and a projector or shared screen.",
+  "tags": "serious",
+  "prep": [
+   "Ask everyone to bring two Figma wireframes of a website they love",
+   "Collect the Figma links in one place so the screen can switch fast",
+   "Set a timer for under a minute per person"
+  ],
+  "total": "20:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "The task",
+    "title": "What the wireframes assignment asked for",
+    "body": [
+     "Two wireframes of a website you know and love",
+     "One wireframe for each of two pages",
+     "One element circled on each wireframe for your portfolio"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "Remind the room of the assignment before the first screen goes up. The split into steps is a suggestion; the slide gave 20 minutes in all."
+   },
+   {
+    "type": "share",
+    "short": "Review",
+    "title": "What did you make?",
+    "body": [
+     "Show your two wireframes on the shared screen",
+     "Name the site and the element you circled",
+     "Hear one quick note from the teacher"
+    ],
+    "time": "15:00",
+    "who": "Whole room",
+    "notes": "The original slide says: quick professor review so we can all see what you made. Keep each note short and specific, and name one strong move before any fix."
+   },
+   {
+    "type": "you",
+    "short": "Pick",
+    "title": "Choose one element for your portfolio",
+    "body": [
+     "Pick the strongest element you saw today",
+     "Note where the element goes in your own portfolio"
+    ],
+    "time": "3:00",
+    "who": "Alone",
+    "notes": "This step is an addition to the slide. It turns the review into a next step for each person's portfolio."
+   }
+  ],
+  "teach": [
+   "Keep each review under a minute so the room sees everyone's work",
+   "Name one strong move in each wireframe before any fix",
+   "Follow with portfolio work: each person uses the element they picked"
+  ],
+  "learn": [
+   "Put your wireframes next to screenshots of the real site",
+   "Ask a friend to guess which site you wireframed",
+   "Add your favorite element to your own portfolio"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Follows a wireframing assignment in a portfolio course. A fast group review shows the range of what people made and feeds straight into each person's portfolio."
+ },
+ {
+  "out": "info-arch-12-jobsheet-engine.pptx",
+  "name": "Start Your Jobsheet Engine",
+  "series": "Information Architecture",
+  "seq": "workshop 12 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 12 OF 34",
+  "goal": "Set up a jobsheet and fill the jobsheet with five companies you want to work for.",
+  "facts": "20 min  ·  Any size  ·  Solo",
+  "time": "20 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop for each person and a jobsheet template: a spreadsheet of companies, roles and next steps.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Make a jobsheet template people can copy: a spreadsheet of companies, roles and next steps",
+   "Find where your school lists co-ops and internships",
+   "Have the instructions on screen"
+  ],
+  "total": "20:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Finding work",
+    "title": "Finding work takes work",
+    "body": [
+     "A jobsheet is a spreadsheet of companies, roles and next steps",
+     "Keep every lead in one place and add to the jobsheet each week",
+     "Look on company sites and your school's co-op and career listings"
+    ],
+    "time": "3:00",
+    "who": "Whole room",
+    "notes": "In the first run, people copied the teacher's jobsheet template and used the school's co-op and careers job board. The split into steps is a suggestion; the slide gave 20 minutes in all."
+   },
+   {
+    "type": "you",
+    "short": "Set up",
+    "title": "Set up your jobsheet",
+    "body": [
+     "Copy the template, or start a new spreadsheet",
+     "Add columns for the company, the role and the next step"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "The columns named here are a suggestion if someone starts from a blank sheet."
+   },
+   {
+    "type": "you",
+    "short": "Five companies",
+    "title": "List five companies you want to work for",
+    "body": [
+     "Add five dream companies to the jobsheet",
+     "Find a specific job at each company if you can",
+     "Unlikely companies count too"
+    ],
+    "time": "12:00",
+    "who": "Alone",
+    "notes": "In the first run, the follow-up assignment asked for ten co-op-able jobs, ranked by excitement, with two cover letters and a resume ready to send."
+   }
+  ],
+  "teach": [
+   "Have a template ready so setup takes minutes, not the whole workshop",
+   "Longer version: ask for ten jobs and rank the jobs by excitement",
+   "Show where to find co-op and internship listings at your school"
+  ],
+  "learn": [
+   "Start a jobsheet and add five companies tonight",
+   "Add one company each day for a week",
+   "Rank the companies by how excited you are"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Starts the job-search unit of a portfolio course. A jobsheet turns a vague hunt into a list you can work through, one row at a time."
+ },
+ {
+  "out": "info-arch-13-partner-cover-letter.pptx",
+  "name": "Partner Interview and Cover Letter",
+  "series": "Information Architecture",
+  "seq": "workshop 13 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 13 OF 34",
+  "goal": "Interview a partner like a designer, then write a cover letter that frames your partner as a Serious Person.",
+  "facts": "40 min  ·  Pairs  ·  Pairs",
+  "time": "40 min",
+  "size": "Pairs",
+  "mode": "Pairs",
+  "materials": "A laptop for each person, plus each person's resume and a job description they want.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Seat people in pairs",
+   "Ask everyone to bring a resume and one job description they want",
+   "Have a timer the room can see"
+  ],
+  "total": "40:00",
+  "steps": [
+   {
+    "type": "you",
+    "short": "Interview",
+    "title": "Interview your partner like a designer",
+    "body": [
+     "Ask about skills, past work, past projects and job desires",
+     "Ask 'When did you realize...?' as well as 'Why?'",
+     "Take notes the whole time"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "Before the timer starts, come up with a few questions together as a class, as the first run did. Tell the room: this interview could take an hour, so if you're done early, you're not being curious enough."
+   },
+   {
+    "type": "you",
+    "short": "Swap",
+    "title": "Swap roles and interview again",
+    "body": [
+     "The interviewee now runs the interview",
+     "Ask about the same four things",
+     "Take notes"
+    ],
+    "time": "5:00",
+    "who": "In pairs",
+    "notes": "The slide gives 5 minutes for each interview."
+   },
+   {
+    "type": "you",
+    "short": "Write",
+    "title": "Write your partner's cover letter",
+    "body": [
+     "Use your notes to write a cover letter for your partner",
+     "Aim the letter at a job your partner wants",
+     "Frame your partner as a Serious Person"
+    ],
+    "time": "10:00",
+    "who": "Alone",
+    "notes": "Writing for someone else is easier than writing for yourself: people see a partner's strengths more clearly than their own."
+   },
+   {
+    "type": "you",
+    "short": "Critique",
+    "title": "Ask an AI to critique the cover letter",
+    "body": [
+     "Give the AI the letter, your partner's resume, the job description and the company's website",
+     "Ask for a critique, not a rewrite",
+     "Edit the letter using the feedback"
+    ],
+    "time": "10:00",
+    "who": "Alone",
+    "notes": "Optional. The first run used Claude and asked for a critique in capital letters, so the writer stays the author. The slide gave 30 minutes for writing, critique and sharing; the 10, 10 and 10 split is a suggestion."
+   },
+   {
+    "type": "share",
+    "short": "Swap letters",
+    "title": "Does the cover letter sound like your partner?",
+    "body": [
+     "Give your partner the letter you wrote",
+     "Read the letter written about you",
+     "Note one line to keep in your own letters"
+    ],
+    "time": "10:00",
+    "who": "In pairs",
+    "notes": "In the first run, the follow-up assignment asked each person for two cover letters of their own."
+   }
+  ],
+  "teach": [
+   "Come up with interview questions together before the first interview",
+   "Longer version: give each interview 15 minutes",
+   "Watch for interviews that end early, and push for more curiosity"
+  ],
+  "learn": [
+   "Interview a friend for five minutes and write the friend's cover letter",
+   "Ask an AI to critique your own cover letter against the job description",
+   "Trade letters with a friend each time either of you applies"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Part of the job-search unit of a portfolio course. Writing a partner's cover letter puts design research to work and shows people strengths they undersell in their own letters."
+ },
+ {
+  "out": "info-arch-14-resume-surgery.pptx",
+  "name": "Resume Surgery",
+  "series": "Information Architecture",
+  "seq": "workshop 14 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 14 OF 34",
+  "goal": "See what a resume should and shouldn't show, then edit your own resume until the resume has no typos.",
+  "facts": "15 min  ·  Any size  ·  Solo, then pairs",
+  "time": "15 min",
+  "size": "Any size",
+  "mode": "Solo + pairs",
+  "materials": "Each person's resume, or a blank document to start one, on a laptop.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Pick a real resume to show, such as your own",
+   "Ask everyone to bring a resume, or a blank document to start one",
+   "Have the 'no typos' rule on screen"
+  ],
+  "total": "15:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Show and hide",
+    "title": "What a resume should and shouldn't show",
+    "body": [
+     "Walk through a real resume, such as the teacher's",
+     "How to make a resume look better",
+     "How to fill a thin resume with real work"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The first run used the teacher's own resume as the example. Explain why typos matter: employers are busy, bored and buried in hundreds of applicants, and look for any excuse to delete an application. A typo is a death sentence."
+   },
+   {
+    "type": "you",
+    "short": "Edit",
+    "title": "Open or start your resume, then edit",
+    "body": [
+     "Open your resume, or start a new one",
+     "Fix one thing from the talk",
+     "Read every line for typos"
+    ],
+    "time": "8:00",
+    "who": "Alone",
+    "notes": "The slide's task: open, or start, your own resume and edit the resume. No typos."
+   },
+   {
+    "type": "share",
+    "short": "Typo hunt",
+    "title": "Can your neighbor find a typo?",
+    "body": [
+     "Swap resumes with the person next to you",
+     "Hunt for typos and unclear lines"
+    ],
+    "time": "2:00",
+    "who": "In pairs",
+    "notes": "This typo hunt is an addition to the slide and is one way to end the workshop."
+   }
+  ],
+  "teach": [
+   "Use your own resume as the example, flaws and all",
+   "Longer version: run a second round of edits after the typo hunt",
+   "Remind people that busy employers look for any reason to say no"
+  ],
+  "learn": [
+   "Print your resume and read every line aloud",
+   "Ask a friend to hunt for typos",
+   "Fill gaps with class projects and side projects"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Part of the job-search unit of a portfolio course. A short, strict pass on real resumes, with a hard rule of no typos, gets every resume closer to ready to send."
+ },
+ {
+  "out": "info-arch-15-youspam.pptx",
+  "name": "[youspam]",
+  "series": "Information Architecture",
+  "seq": "workshop 15 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 15 OF 34",
+  "goal": "Build a list of everyone you know, then write a three-sentence update to send to the whole list.",
+  "facts": "20 min  ·  Any size  ·  Solo",
+  "time": "20 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop for each person, with access to email contacts and a jobsheet.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Ask everyone to bring a laptop with access to email contacts",
+   "Have an example update email of your own to show",
+   "Have the three sentences of an update on screen"
+  ],
+  "total": "20:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Recap",
+    "title": "Jobs come from people who know your work",
+    "body": [
+     "Good people want to work with good people",
+     "People find good people through trust and relationships",
+     "First make your portfolio, then share your portfolio"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "In the first run, this workshop followed 30 minutes of lecture: Beyond Job Applications (10 minutes) and [wyattspam] (20 minutes), on how nearly all the teacher's jobs came from sharing work, making friends and giving gifts. The teacher showed past update emails, and said a recent job offer came from one update plus a portfolio site. This two-minute recap stands in for that lecture."
+   },
+   {
+    "type": "you",
+    "short": "List",
+    "title": "List everyone you know",
+    "body": [
+     "Start a new tab in your jobsheet called [youspam]",
+     "Open your email contacts",
+     "Add every person whose name you recognize to one column"
+    ],
+    "time": "8:00",
+    "who": "Alone",
+    "notes": "The slide gave 20 minutes for the list and the update together; the 8 and 10 minute split is a suggestion. Keep people moving: recognizing a name is enough."
+   },
+   {
+    "type": "you",
+    "short": "Write",
+    "title": "Write a three-sentence [youspam] update",
+    "body": [
+     "Sentence one: a short story about your life",
+     "Sentence two: links to two recent projects",
+     "Sentence three: a request for introductions to people who could help you find a co-op"
+    ],
+    "time": "10:00",
+    "who": "Alone",
+    "notes": "The request is the sentence people most often leave out. Encourage everyone to send the update to their list once the update is ready."
+   }
+  ],
+  "teach": [
+   "Show your own update email as an example first",
+   "Short on time: build the list in class and write the update as homework",
+   "Remind people that the request is the most important sentence"
+  ],
+  "learn": [
+   "List everyone in your contacts whose name you recognize",
+   "Write three sentences: a story, two projects, a request",
+   "Send the update and track replies in your jobsheet"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Part of the job-search unit of a portfolio course, after a lecture on how jobs come from relationships. Writing to everyone you know at once makes sharing your work a habit rather than a favor."
+ },
+ {
+  "out": "info-arch-16-cold-emails.pptx",
+  "name": "Cold Emails",
+  "series": "Information Architecture",
+  "seq": "workshop 16 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 16 OF 34",
+  "goal": "Write one short cold email that asks a designer you admire for 15 minutes of advice.",
+  "facts": "10 min  ·  Any size  ·  Solo",
+  "time": "10 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop for each person, and the cold email template on screen.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Put the cold email template on screen",
+   "Ask everyone to have a portfolio site to point to",
+   "Have a timer the room can see"
+  ],
+  "total": "10:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Template",
+    "title": "A cold email has five short parts",
+    "body": [
+     "Name the recipient's project that reminded you of one of yours",
+     "Say who you are in one line",
+     "Ask for advice on breaking into the industry",
+     "Ask for 15 minutes: a call or a coffee",
+     "Sign off with thanks and your portfolio"
+    ],
+    "time": "2:00",
+    "who": "Whole room",
+    "notes": "The first run's template introduced the writer as a third-year industrial design student at Wentworth. Change that line for your group. The slide gave 10 minutes in all; the 2 and 8 minute split is a suggestion."
+   },
+   {
+    "type": "you",
+    "short": "Write",
+    "title": "Write one cold email",
+    "body": [
+     "Pick one designer or studio whose work you admire",
+     "Find one of the designer's projects that connects to one of yours",
+     "Fill in the template in your own words"
+    ],
+    "time": "8:00",
+    "who": "Alone",
+    "notes": "The slide ends: now go write one. Check that every email names a real project of the recipient's."
+   }
+  ],
+  "teach": [
+   "Show the template on screen while people write",
+   "Longer version: write three emails to three people",
+   "Check that every email names a real project of the recipient's"
+  ],
+  "learn": [
+   "Pick one designer whose project you admire",
+   "Write the email from the template in your own words",
+   "Send the email and note the date in your jobsheet"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Part of the job-search unit of a portfolio course. A fill-in template takes the fear out of writing to a stranger, and the ask is small enough that people say yes."
+ },
+ {
+  "out": "info-arch-17-human-centered-job-search.pptx",
+  "name": "Human-centered Job Search",
+  "series": "Information Architecture",
+  "seq": "workshop 17 of 34",
+  "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 17 OF 34",
+  "goal": "Write and send one coffee-chat email to a person, instead of answering a job posting.",
+  "facts": "25 min  ·  Any size  ·  Talk, then solo",
+  "time": "25 min",
+  "size": "Any size",
+  "mode": "Solo",
+  "materials": "A laptop for each person, with email and a jobsheet open.",
+  "tags": "serious  ·  standalone",
+  "prep": [
+   "Ask everyone to bring a laptop with email and a jobsheet",
+   "Have the coffee-chat email on screen",
+   "Have a timer the room can see"
+  ],
+  "total": "25:00",
+  "steps": [
+   {
+    "type": "talk",
+    "short": "Coffee",
+    "title": "Invite people to coffee instead of applying",
+    "body": [
+     "Ask what the person is working on, thinking about and enjoying",
+     "Share what you are working on, thinking about and enjoying",
+     "Ask for one or two more people to talk to"
+    ],
+    "time": "5:00",
+    "who": "Whole room",
+    "notes": "The first run's five-minute lecture framed the coffee chat as an alternative to submitting applications. The last question, asking for one or two introductions, is how one coffee leads to the next."
+   },
+   {
+    "type": "you",
+    "short": "List",
+    "title": "List people you'd enjoy asking for advice",
+    "body": [
+     "Start a third tab in your jobsheet",
+     "Add people you know who work in industries you want to join",
+     "See what each person is up to now"
+    ],
+    "time": "7:00",
+    "who": "Alone",
+    "notes": "The slide gave 20 minutes for the list, the email and the send; the 7, 8 and 5 minute split is a suggestion."
+   },
+   {
+    "type": "you",
+    "short": "Write",
+    "title": "Write a coffee-chat email",
+    "body": [
+     "Say you saw the person's latest project",
+     "Say the project reminded you of one of yours",
+     "Ask for advice over coffee this week"
+    ],
+    "time": "8:00",
+    "who": "Alone",
+    "notes": "The first run's email asked for advice while looking for spring internships. Adjust the ask to your group."
+   },
+   {
+    "type": "you",
+    "short": "Send",
+    "title": "Send one coffee-chat email",
+    "body": [
+     "Pick one person from your list",
+     "Read the email once more",
+     "Send the email now, in class"
+    ],
+    "time": "5:00",
+    "who": "Alone",
+    "notes": "Sending in class matters: a saved draft rarely gets sent later."
+   }
+  ],
+  "teach": [
+   "Run right after Cold Emails, which uses a similar template",
+   "Have people send the email in class, before the moment passes",
+   "Follow up a week later: who got a coffee?"
+  ],
+  "learn": [
+   "List five people you'd enjoy asking for advice",
+   "Write and send one coffee-chat email this week",
+   "At the coffee, ask for one or two more people to meet"
+  ],
+  "made_by": "Wyatt Roy",
+  "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
+  "cover_notes": "Closes the job-search unit of a portfolio course. Asking a person for coffee is warmer and often more effective than another application, and sending one email in class makes the habit real."
+ }
+]
