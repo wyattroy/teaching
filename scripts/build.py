@@ -628,7 +628,15 @@ def build_decks(ws):
 def main():
     series, ws, sylls = load()
     if "--decks" in sys.argv:
-        build_decks(ws)
+        only = next((a.split("=", 1)[1].split(",") for a in sys.argv if a.startswith("--only=")), None)
+        build_decks([w for w in ws if not only or w["slug"] in only])
+    keep_files = {w["slug"] for w in ws}
+    for f in glob.glob(os.path.join(ROOT, "decks", "*")):
+        if os.path.splitext(os.path.basename(f))[0] not in keep_files:
+            os.remove(f)
+    for d in glob.glob(os.path.join(ROOT, "img", "*")):
+        if os.path.basename(d) not in keep_files:
+            shutil.rmtree(d)
     keep = {w["slug"] for w in ws}
     for d in glob.glob(os.path.join(ROOT, "w", "*")):
         if os.path.basename(d) not in keep:

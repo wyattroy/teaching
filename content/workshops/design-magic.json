@@ -1,1395 +1,1395 @@
 [
- {
-  "out": "design-magic-02-fail-wall.pptx",
-  "name": "Fail Wall",
-  "series": "Design Magic",
-  "seq": "workshop 2 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 2 OF 22",
-  "goal": "Make failure normal: share a design that failed, what you learned and how failing felt.",
-  "facts": "About 10 min  ·  Pairs, then whole class  ·  Pairs + group",
-  "time": "10 min",
-  "size": "Pairs, then whole class",
-  "mode": "Pairs + group",
-  "materials": "A phone or laptop for everyone, and a shared online board such as Padlet that the whole class can post to.",
-  "tags": "serious  ·  standalone",
-  "prep": [
-   "Set up a shared online board such as Padlet, with posts and comments turned on",
-   "Put the board on screen with a printed code or short address people can open",
-   "Pick a recent design failure of your own to share first"
-  ],
-  "total": "10:00",
-  "steps": [
-   {
-    "type": "talk",
-    "short": "Your fail",
-    "title": "Failure is an important part of design",
-    "body": [
-     "Share a recent design failure of your own",
-     "Say what you were designing, how the design failed and what you learned",
-     "Say how the failure felt, too"
+  {
+    "out": "design-magic-02-fail-wall.pptx",
+    "name": "Fail Wall",
+    "series": "Design Magic",
+    "seq": "workshop 2 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 2 OF 22",
+    "goal": "Make failure normal: share a design that failed, what you learned and how failing felt.",
+    "facts": "About 10 min  ·  Pairs, then whole class  ·  Pairs + group",
+    "time": "10 min",
+    "size": "Pairs, then whole class",
+    "mode": "Pairs + group",
+    "materials": "A phone or laptop for everyone, and a shared online board such as Padlet that the whole class can post to.",
+    "tags": "serious  ·  standalone",
+    "prep": [
+      "Set up a shared online board such as Padlet, with posts and comments turned on",
+      "Put the board on screen with a printed code or short address people can open",
+      "Pick a recent design failure of your own to share first"
     ],
-    "time": "2:00",
-    "who": "Whole room",
-    "notes": "The first slide said: failure is an important part of design, so let's celebrate failure. In the first run, Wyatt opened by sharing some of his own recent design failures, so the room saw the teacher fail first. Keep the tone light and honest."
-   },
-   {
-    "type": "share",
-    "short": "Tell",
-    "title": "What was your most recent fail?",
-    "body": [
-     "Remember a recent fail",
-     "Tell the person next to you what you were doing",
-     "Say how the plan failed and what you learned"
+    "total": "10:00",
+    "steps": [
+      {
+        "type": "talk",
+        "short": "Your fail",
+        "title": "Failure is an important part of design",
+        "body": [
+          "Share a recent design failure of your own",
+          "Say what you were designing, how the design failed and what you learned",
+          "Say how the failure felt, too"
+        ],
+        "time": "2:00",
+        "who": "Whole room",
+        "notes": "The first slide said: failure is an important part of design, so let's celebrate failure. In the first run, Wyatt opened by sharing some of his own recent design failures, so the room saw the teacher fail first. Keep the tone light and honest."
+      },
+      {
+        "type": "share",
+        "short": "Tell",
+        "title": "What was your most recent fail?",
+        "body": [
+          "Remember a recent fail",
+          "Tell the person next to you what you were doing",
+          "Say how the plan failed and what you learned"
+        ],
+        "time": "3:00",
+        "who": "In pairs",
+        "notes": "Straight from the first week's slide: remember a recent fail and tell the person next to you. Any fail counts, but steer people toward things they made or planned."
+      },
+      {
+        "type": "you",
+        "short": "Post",
+        "title": "Add your fail to the Fail Wall",
+        "body": [
+          "What were you designing?",
+          "How did your design fail?",
+          "What did you learn, and how did failing feel?",
+          "Add one picture of the fail"
+        ],
+        "time": "3:00",
+        "who": "Alone",
+        "notes": "These are the prompts from the weekly slide. In week one people wrote up the fail they had just told their partner. After that, the Fail Wall came back at the end of every class as a weekly ritual: add one fail from the past week."
+      },
+      {
+        "type": "you",
+        "short": "Comment",
+        "title": "Comment on three fails that hit you hard",
+        "body": [
+          "Read the Fail Wall and find three fails that hit you hard",
+          "Maybe you've been there too, or maybe you have a solution",
+          "Write something helpful to each person",
+          "Then check whether anyone commented on your fail"
+        ],
+        "time": "2:00",
+        "who": "Alone",
+        "notes": "The first run added this 'failure is communal' step in the fifth and sixth classes, once the board had plenty of posts to read. Leave the step out in week one, while the board is nearly empty."
+      }
     ],
-    "time": "3:00",
-    "who": "In pairs",
-    "notes": "Straight from the first week's slide: remember a recent fail and tell the person next to you. Any fail counts, but steer people toward things they made or planned."
-   },
-   {
-    "type": "you",
-    "short": "Post",
-    "title": "Add your fail to the Fail Wall",
-    "body": [
-     "What were you designing?",
-     "How did your design fail?",
-     "What did you learn, and how did failing feel?",
-     "Add one picture of the fail"
+    "teach": [
+      "Run the Fail Wall every week, and add the comment step once the board fills up",
+      "Short on time: skip the partner talk and go straight to posting",
+      "The first run dropped the wall in the eighth class after student feedback: the Fail Wall had failed"
     ],
-    "time": "3:00",
-    "who": "Alone",
-    "notes": "These are the prompts from the weekly slide. In week one people wrote up the fail they had just told their partner. After that, the Fail Wall came back at the end of every class as a weekly ritual: add one fail from the past week."
-   },
-   {
-    "type": "you",
-    "short": "Comment",
-    "title": "Comment on three fails that hit you hard",
-    "body": [
-     "Read the Fail Wall and find three fails that hit you hard",
-     "Maybe you've been there too, or maybe you have a solution",
-     "Write something helpful to each person",
-     "Then check whether anyone commented on your fail"
+    "learn": [
+      "Keep a private fail log: each week, what you designed, how the design failed, what you learned and how failing felt",
+      "Reread the log after a month and look for fails that repeat",
+      "Share one fail with a friend and ask what the friend would have tried"
     ],
-    "time": "2:00",
-    "who": "Alone",
-    "notes": "The first run added this 'failure is communal' step in the fifth and sixth classes, once the board had plenty of posts to read. Leave the step out in week one, while the board is nearly empty."
-   }
-  ],
-  "teach": [
-   "Run the Fail Wall every week, and add the comment step once the board fills up",
-   "Short on time: skip the partner talk and go straight to posting",
-   "The first run dropped the wall in the eighth class after student feedback: the Fail Wall had failed"
-  ],
-  "learn": [
-   "Keep a private fail log: each week, what you designed, how the design failed, what you learned and how failing felt",
-   "Reread the log after a month and look for fails that repeat",
-   "Share one fail with a friend and ask what the friend would have tried"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Opens the semester and comes back every week. Designers fail often, and saying so out loud, with the teacher going first, turns failure into something the room learns from instead of hides."
- },
- {
-  "out": "design-magic-03-critical-response-process.pptx",
-  "name": "Critical Response Process",
-  "series": "Design Magic",
-  "seq": "workshop 3 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 3 OF 22",
-  "goal": "Give and get feedback with Liz Lerman's Critical Response Process, so the maker stays in charge.",
-  "facts": "About 20 min  ·  Pairs  ·  Pairs, taking turns",
-  "time": "20 min",
-  "size": "Pairs",
-  "mode": "Pairs",
-  "materials": "One thing each person has made, such as a sketch, a model or a photo of a project.",
-  "tags": "serious  ·  standalone",
-  "prep": [
-   "Ask everyone ahead of time to bring one thing they have made",
-   "Seat people in pairs",
-   "Put the four SLANG steps on the board, with an example sentence for each step"
-  ],
-  "total": "20:00",
-  "steps": [
-   {
-    "type": "talk",
-    "short": "SLANG",
-    "title": "Give feedback with SLANG",
-    "body": [
-     "Say what was meaningful: 'I appreciated X.'",
-     "Listen to their questions: 'What would you like my thoughts on first?'",
-     "Ask neutral questions: 'What were you hoping for with Y?'",
-     "Gift your opinions: 'Would you like my opinion on Z?'"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Opens the semester and comes back every week. Designers fail often, and saying so out loud, with the teacher going first, turns failure into something the room learns from instead of hides."
+  },
+  {
+    "out": "design-magic-03-critical-response-process.pptx",
+    "name": "Critical Response Process",
+    "series": "Design Magic",
+    "seq": "workshop 3 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 3 OF 22",
+    "goal": "Give and get feedback with Liz Lerman's Critical Response Process, so the maker stays in charge.",
+    "facts": "About 20 min  ·  Pairs  ·  Pairs, taking turns",
+    "time": "20 min",
+    "size": "Pairs",
+    "mode": "Pairs",
+    "materials": "One thing each person has made, such as a sketch, a model or a photo of a project.",
+    "tags": "serious  ·  standalone",
+    "prep": [
+      "Ask everyone ahead of time to bring one thing they have made",
+      "Seat people in pairs",
+      "Put the four SLANG steps on the board, with an example sentence for each step"
     ],
-    "time": "3:00",
-    "who": "Whole room",
-    "notes": "SLANG is Wyatt's handle for Liz Lerman's Critical Response Process. In Lerman's own terms the four steps are statements of meaning, the artist as questioner, neutral questions and permissioned opinions. Say what each step protects: the maker hears what works first, steers the conversation, and chooses whether to hear opinions at all. The first run's example sentences were: 'I appreciated X about the project.', 'What would you like my thoughts on first?', 'What were you hoping for by doing Y?' and 'I have an opinion about Z, would you like to hear it?'. The slide closed with thanks to Liz Lerman for creating the process."
-   },
-   {
-    "type": "you",
-    "short": "Round one",
-    "title": "Run SLANG on your partner's work",
-    "body": [
-     "The maker shows one thing they made",
-     "Say what was meaningful to you",
-     "Let the maker ask their questions, then ask your neutral questions",
-     "Offer an opinion only if the maker wants to hear one"
+    "total": "20:00",
+    "steps": [
+      {
+        "type": "talk",
+        "short": "SLANG",
+        "title": "Give feedback with SLANG",
+        "body": [
+          "Say what was meaningful: 'I appreciated X.'",
+          "Listen to their questions: 'What would you like my thoughts on first?'",
+          "Ask neutral questions: 'What were you hoping for with Y?'",
+          "Gift your opinions: 'Would you like my opinion on Z?'"
+        ],
+        "time": "3:00",
+        "who": "Whole room",
+        "notes": "SLANG is Wyatt's handle for Liz Lerman's Critical Response Process. In Lerman's own terms the four steps are statements of meaning, the artist as questioner, neutral questions and permissioned opinions. Say what each step protects: the maker hears what works first, steers the conversation, and chooses whether to hear opinions at all. The first run's example sentences were: 'I appreciated X about the project.', 'What would you like my thoughts on first?', 'What were you hoping for by doing Y?' and 'I have an opinion about Z, would you like to hear it?'. The slide closed with thanks to Liz Lerman for creating the process."
+      },
+      {
+        "type": "you",
+        "short": "Round one",
+        "title": "Run SLANG on your partner's work",
+        "body": [
+          "The maker shows one thing they made",
+          "Say what was meaningful to you",
+          "Let the maker ask their questions, then ask your neutral questions",
+          "Offer an opinion only if the maker wants to hear one"
+        ],
+        "time": "7:00",
+        "who": "In pairs",
+        "notes": "The slide's task: show the person next to you one thing you've made, then follow the four steps. The 7-minute rounds are a suggestion; the slides give no times. Listen for questions that hide an opinion, like 'Why didn't you make the handle bigger?', and help people make them neutral."
+      },
+      {
+        "type": "you",
+        "short": "Swap",
+        "title": "Swap roles and run SLANG again",
+        "body": [
+          "The other partner shows one thing they made",
+          "Go through the same four steps in the same order"
+        ],
+        "time": "7:00",
+        "who": "In pairs",
+        "notes": "The slide simply says: then swap."
+      },
+      {
+        "type": "share",
+        "short": "Debrief",
+        "title": "How did feedback feel with the maker in charge?",
+        "body": [
+          "Which step was hardest to hold back on?",
+          "Did a neutral question change how you saw your own work?"
+        ],
+        "time": "3:00",
+        "who": "Whole room",
+        "notes": "The original slides end at the swap. This short debrief is one way to close the workshop: ask two or three pairs."
+      }
     ],
-    "time": "7:00",
-    "who": "In pairs",
-    "notes": "The slide's task: show the person next to you one thing you've made, then follow the four steps. The 7-minute rounds are a suggestion; the slides give no times. Listen for questions that hide an opinion, like 'Why didn't you make the handle bigger?', and help people make them neutral."
-   },
-   {
-    "type": "you",
-    "short": "Swap",
-    "title": "Swap roles and run SLANG again",
-    "body": [
-     "The other partner shows one thing they made",
-     "Go through the same four steps in the same order"
+    "teach": [
+      "Credit Liz Lerman whenever you teach her Critical Response Process",
+      "Short on time: run one round on a single volunteer's work, in front of the whole room",
+      "Use SLANG for every critique that follows, so the four steps become a habit"
     ],
-    "time": "7:00",
-    "who": "In pairs",
-    "notes": "The slide simply says: then swap."
-   },
-   {
-    "type": "share",
-    "short": "Debrief",
-    "title": "How did feedback feel with the maker in charge?",
-    "body": [
-     "Which step was hardest to hold back on?",
-     "Did a neutral question change how you saw your own work?"
+    "learn": [
+      "Ask a friend to look at your work, and walk the friend through SLANG first",
+      "Notice whether the neutral questions show you something you missed",
+      "Read Liz Lerman's own writing on the process for the full version"
     ],
-    "time": "3:00",
-    "who": "Whole room",
-    "notes": "The original slides end at the swap. This short debrief is one way to close the workshop: ask two or three pairs."
-   }
-  ],
-  "teach": [
-   "Credit Liz Lerman whenever you teach her Critical Response Process",
-   "Short on time: run one round on a single volunteer's work, in front of the whole room",
-   "Use SLANG for every critique that follows, so the four steps become a habit"
-  ],
-  "learn": [
-   "Ask a friend to look at your work, and walk the friend through SLANG first",
-   "Notice whether the neutral questions show you something you missed",
-   "Read Liz Lerman's own writing on the process for the full version"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Feedback can be fun and rewarding to receive. Liz Lerman's Critical Response Process keeps the maker in charge, and gives the room a shared tool for every critique that follows."
- },
- {
-  "out": "design-magic-04-define-design-art-craft.pptx",
-  "name": "Define Design / Art / Craft",
-  "series": "Design Magic",
-  "seq": "workshop 4 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 4 OF 22",
-  "goal": "Define design, art and craft in under six words each, then write a better definition with a partner.",
-  "facts": "About 10 min  ·  Whole class  ·  Solo, pairs, then group",
-  "time": "10 min",
-  "size": "Whole class",
-  "mode": "Pairs + group",
-  "materials": "Paper and a pen for everyone, and a live poll such as Slido where pairs post their definitions.",
-  "tags": "theoretical  ·  standalone",
-  "prep": [
-   "Set up a live poll such as Slido with three open questions: design, art and craft",
-   "Put the poll on screen so people can join from their phones",
-   "Seat people in pairs, with paper and pens"
-  ],
-  "total": "10:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Design",
-    "title": "Define design in under six words",
-    "body": [
-     "Write your own definition of design",
-     "Tell the person next to you, and listen to their definition",
-     "Write a better definition together and post the new definition to the poll"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Feedback can be fun and rewarding to receive. Liz Lerman's Critical Response Process keeps the maker in charge, and gives the room a shared tool for every critique that follows."
+  },
+  {
+    "out": "design-magic-04-define-design-art-craft.pptx",
+    "name": "Define Design / Art / Craft",
+    "series": "Design Magic",
+    "seq": "workshop 4 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 4 OF 22",
+    "goal": "Define design, art and craft in under six words each, then write a better definition with a partner.",
+    "facts": "About 10 min  ·  Whole class  ·  Solo, pairs, then group",
+    "time": "10 min",
+    "size": "Whole class",
+    "mode": "Pairs + group",
+    "materials": "Paper and a pen for everyone, and a live poll such as Slido where pairs post their definitions.",
+    "tags": "theoretical  ·  standalone",
+    "prep": [
+      "Set up a live poll such as Slido with three open questions: design, art and craft",
+      "Put the poll on screen so people can join from their phones",
+      "Seat people in pairs, with paper and pens"
     ],
-    "time": "3:00",
-    "who": "Alone, then pairs",
-    "notes": "Hold people to under six words: the limit forces a choice. The syllabus draft allowed ten words and gave an example, 'design: thinking about how, and why, we make stuff'. The slides tightened the limit to six. Times for all three rounds are a suggestion; the slides give none."
-   },
-   {
-    "type": "you",
-    "short": "Art",
-    "title": "Define art in under six words",
-    "body": [
-     "Write your own definition of art",
-     "Tell your partner, and listen to your partner's definition",
-     "Write a better definition together and post the new definition to the poll"
+    "total": "10:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Design",
+        "title": "Define design in under six words",
+        "body": [
+          "Write your own definition of design",
+          "Tell the person next to you, and listen to their definition",
+          "Write a better definition together and post the new definition to the poll"
+        ],
+        "time": "3:00",
+        "who": "Alone, then pairs",
+        "notes": "Hold people to under six words: the limit forces a choice. The syllabus draft allowed ten words and gave an example, 'design: thinking about how, and why, we make stuff'. The slides tightened the limit to six. Times for all three rounds are a suggestion; the slides give none."
+      },
+      {
+        "type": "you",
+        "short": "Art",
+        "title": "Define art in under six words",
+        "body": [
+          "Write your own definition of art",
+          "Tell your partner, and listen to your partner's definition",
+          "Write a better definition together and post the new definition to the poll"
+        ],
+        "time": "2:30",
+        "who": "Alone, then pairs",
+        "notes": "Same three moves as the design round. People often reach for feelings here; ask what makes art different from design."
+      },
+      {
+        "type": "you",
+        "short": "Craft",
+        "title": "Define craft in under six words",
+        "body": [
+          "Write your own definition of craft",
+          "Tell your partner, and listen to your partner's definition",
+          "Write a better definition together and post the new definition to the poll"
+        ],
+        "time": "2:30",
+        "who": "Alone, then pairs",
+        "notes": "Same three moves again. Craft definitions tend to mention skill, hands or practice; see whether any pair leaves those words out."
+      },
+      {
+        "type": "share",
+        "short": "Compare",
+        "title": "Where do design, art and craft overlap?",
+        "body": [
+          "Read a few pair definitions from the poll aloud",
+          "Which words show up in more than one definition?",
+          "Which definition would you argue with?"
+        ],
+        "time": "2:00",
+        "who": "Whole room",
+        "notes": "The syllabus ends each round with a whole-class share. Put the poll results on screen and read out the best and the strangest definitions."
+      }
     ],
-    "time": "2:30",
-    "who": "Alone, then pairs",
-    "notes": "Same three moves as the design round. People often reach for feelings here; ask what makes art different from design."
-   },
-   {
-    "type": "you",
-    "short": "Craft",
-    "title": "Define craft in under six words",
-    "body": [
-     "Write your own definition of craft",
-     "Tell your partner, and listen to your partner's definition",
-     "Write a better definition together and post the new definition to the poll"
+    "teach": [
+      "Run the workshop early in a course and revisit the definitions at the end",
+      "Short on time: define design only. Longer: add a fourth word, such as engineering",
+      "Pairs well with Exact Replica, which asks the same question"
     ],
-    "time": "2:30",
-    "who": "Alone, then pairs",
-    "notes": "Same three moves again. Craft definitions tend to mention skill, hands or practice; see whether any pair leaves those words out."
-   },
-   {
-    "type": "share",
-    "short": "Compare",
-    "title": "Where do design, art and craft overlap?",
-    "body": [
-     "Read a few pair definitions from the poll aloud",
-     "Which words show up in more than one definition?",
-     "Which definition would you argue with?"
+    "learn": [
+      "Write your own six-word definitions of design, art and craft",
+      "Ask two friends for their definitions and look for the words you share",
+      "Rewrite your definitions in six months and compare the two versions"
     ],
-    "time": "2:00",
-    "who": "Whole room",
-    "notes": "The syllabus ends each round with a whole-class share. Put the poll results on screen and read out the best and the strangest definitions."
-   }
-  ],
-  "teach": [
-   "Run the workshop early in a course and revisit the definitions at the end",
-   "Short on time: define design only. Longer: add a fourth word, such as engineering",
-   "Pairs well with Exact Replica, which asks the same question"
-  ],
-  "learn": [
-   "Write your own six-word definitions of design, art and craft",
-   "Ask two friends for their definitions and look for the words you share",
-   "Rewrite your definitions in six months and compare the two versions"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Asks what design even is, in the third week of class. A six-word limit makes everyone commit to a definition, and a partner makes the definition better."
- },
- {
-  "out": "design-magic-05-exact-replica.pptx",
-  "name": "Exact Replica",
-  "series": "Design Magic",
-  "seq": "workshop 5 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 5 OF 22",
-  "goal": "Forge a paper object from your bag so exactly that no one can tell which is the original.",
-  "facts": "20 min  ·  Any size  ·  Solo",
-  "time": "20 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "A piece of paper from each person's bag, plus scissors and pens, and a shared online board for photos.",
-  "tags": "fun  ·  playful + creative  ·  standalone",
-  "prep": [
-   "Set up a shared online board such as Padlet, where people post photos of the original and the replica",
-   "Put scissors, pens and spare paper on each table",
-   "Ask a helper to pick a runner-up and a winner from the photos",
-   "Have a timer the room can see"
-  ],
-  "total": "20:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Forge",
-    "title": "Make an exact replica of a paper from your bag",
-    "body": [
-     "Find a piece of paper in your bag: a receipt, a note, a printout, a book page",
-     "Copy the paper so exactly that no one can tell which is the original",
-     "Post a photo of the original and the replica to the class board"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Asks what design even is, in the third week of class. A six-word limit makes everyone commit to a definition, and a partner makes the definition better."
+  },
+  {
+    "out": "design-magic-05-exact-replica.pptx",
+    "name": "Exact Replica",
+    "series": "Design Magic",
+    "seq": "workshop 5 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 5 OF 22",
+    "goal": "Forge a paper object from your bag so exactly that no one can tell which is the original.",
+    "facts": "20 min  ·  Any size  ·  Solo",
+    "time": "20 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "A piece of paper from each person's bag, plus scissors and pens, and a shared online board for photos.",
+    "tags": "fun  ·  playful + creative  ·  standalone",
+    "prep": [
+      "Set up a shared online board such as Padlet, where people post photos of the original and the replica",
+      "Put scissors, pens and spare paper on each table",
+      "Ask a helper to pick a runner-up and a winner from the photos",
+      "Have a timer the room can see"
     ],
-    "time": "15:00",
-    "who": "Alone",
-    "notes": "Say there will be a winner before you start. The slide gave 15 minutes for the replica. Matching a printed receipt with a pen is the whole challenge, so offer only scissors and pens."
-   },
-   {
-    "type": "share",
-    "short": "Notice",
-    "title": "What did you notice from looking deeply?",
-    "body": [
-     "Which do you like better, the original or your copy? Why?",
-     "Were you doing design, art or craft?"
+    "total": "20:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Forge",
+        "title": "Make an exact replica of a paper from your bag",
+        "body": [
+          "Find a piece of paper in your bag: a receipt, a note, a printout, a book page",
+          "Copy the paper so exactly that no one can tell which is the original",
+          "Post a photo of the original and the replica to the class board"
+        ],
+        "time": "15:00",
+        "who": "Alone",
+        "notes": "Say there will be a winner before you start. The slide gave 15 minutes for the replica. Matching a printed receipt with a pen is the whole challenge, so offer only scissors and pens."
+      },
+      {
+        "type": "share",
+        "short": "Notice",
+        "title": "What did you notice from looking deeply?",
+        "body": [
+          "Which do you like better, the original or your copy? Why?",
+          "Were you doing design, art or craft?"
+        ],
+        "time": "3:00",
+        "who": "Whole room",
+        "notes": "These are the first run's debrief questions. The syllabus also planned a twist: one by one, people come to the front and throw away either the original or the copy, then say which one they chose and why."
+      },
+      {
+        "type": "share",
+        "short": "Reveal",
+        "title": "Which replica fooled the room?",
+        "body": [
+          "Show the runner-up replicas",
+          "Drumroll",
+          "Reveal the winner"
+        ],
+        "time": "2:00",
+        "who": "Whole room",
+        "notes": "The first run showed two runners-up, then a drumroll slide, then the winner, later in the class. The syllabus planned a class vote on the best forgery instead; either way works."
+      }
     ],
-    "time": "3:00",
-    "who": "Whole room",
-    "notes": "These are the first run's debrief questions. The syllabus also planned a twist: one by one, people come to the front and throw away either the original or the copy, then say which one they chose and why."
-   },
-   {
-    "type": "share",
-    "short": "Reveal",
-    "title": "Which replica fooled the room?",
-    "body": [
-     "Show the runner-up replicas",
-     "Drumroll",
-     "Reveal the winner"
+    "teach": [
+      "Reveal the winner at the end of the session, so the judge has time to compare",
+      "Short on time: forge for 10 minutes and judge a few volunteers",
+      "Pairs well with Define Design / Art / Craft, which asks the same question"
     ],
-    "time": "2:00",
-    "who": "Whole room",
-    "notes": "The first run showed two runners-up, then a drumroll slide, then the winner, later in the class. The syllabus planned a class vote on the best forgery instead; either way works."
-   }
-  ],
-  "teach": [
-   "Reveal the winner at the end of the session, so the judge has time to compare",
-   "Short on time: forge for 10 minutes and judge a few volunteers",
-   "Pairs well with Define Design / Art / Craft, which asks the same question"
-  ],
-  "learn": [
-   "Pick a receipt or a ticket and forge the paper as exactly as you can",
-   "Mix up the original and the replica, and ask a friend to pick the original",
-   "Try a harder paper next time, such as a page with a printed photo"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Copying something exactly means looking at the thing more closely than ever before. The contest keeps the energy up, and the debrief asks whether copying counts as design, art or craft."
- },
- {
-  "out": "design-magic-06-crazy-chair.pptx",
-  "name": "Crazy Chair",
-  "series": "Design Magic",
-  "seq": "workshop 6 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 6 OF 22",
-  "goal": "Build on other people's marks: a shape, then a line, then turn the drawing you're handed into a chair.",
-  "facts": "15 min  ·  Table groups  ·  Group",
-  "time": "15 min",
-  "size": "Table groups",
-  "mode": "Group",
-  "materials": "A sheet of paper and a pen for everyone.",
-  "tags": "fun  ·  playful + creative  ·  standalone",
-  "prep": [
-   "Seat people in table groups, so every sheet can pass to the left",
-   "Hand everyone a blank sheet and a pen",
-   "Keep the word chair hidden on the slide until the last step",
-   "Have a phone ready to photograph the best chairs"
-  ],
-  "total": "15:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Shape",
-    "title": "Draw a shape on your paper",
-    "body": [
-     "Any shape, any size",
-     "Pass the paper to your left"
+    "learn": [
+      "Pick a receipt or a ticket and forge the paper as exactly as you can",
+      "Mix up the original and the replica, and ask a friend to pick the original",
+      "Try a harder paper next time, such as a page with a printed photo"
     ],
-    "time": "1:00",
-    "who": "Table groups",
-    "notes": "The first slide's title read 'Crazy *****', hiding the word chair until the last step. Don't say what the drawings will become."
-   },
-   {
-    "type": "you",
-    "short": "Line",
-    "title": "Add one line to the new paper",
-    "body": [
-     "Look at the shape you were handed",
-     "Add a single line anywhere",
-     "Pass the paper to your left again"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Copying something exactly means looking at the thing more closely than ever before. The contest keeps the energy up, and the debrief asks whether copying counts as design, art or craft."
+  },
+  {
+    "out": "design-magic-06-crazy-chair.pptx",
+    "name": "Crazy Chair",
+    "series": "Design Magic",
+    "seq": "workshop 6 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 6 OF 22",
+    "goal": "Build on other people's marks: a shape, then a line, then turn the drawing you're handed into a chair.",
+    "facts": "15 min  ·  Table groups  ·  Group",
+    "time": "15 min",
+    "size": "Table groups",
+    "mode": "Group",
+    "materials": "A sheet of paper and a pen for everyone.",
+    "tags": "fun  ·  playful + creative  ·  standalone",
+    "prep": [
+      "Seat people in table groups, so every sheet can pass to the left",
+      "Hand everyone a blank sheet and a pen",
+      "Keep the word chair hidden on the slide until the last step",
+      "Have a phone ready to photograph the best chairs"
     ],
-    "time": "1:00",
-    "who": "Table groups",
-    "notes": "Keep the pace quick. One line only: the less people add, the stranger the chairs get."
-   },
-   {
-    "type": "you",
-    "short": "Chair",
-    "title": "Turn the drawing into a chair",
-    "body": [
-     "Now the goal: a drawing of a chair",
-     "Use the shape and the line on the paper you were handed",
-     "Make the craziest chair you can"
+    "total": "15:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Shape",
+        "title": "Draw a shape on your paper",
+        "body": [
+          "Any shape, any size",
+          "Pass the paper to your left"
+        ],
+        "time": "1:00",
+        "who": "Table groups",
+        "notes": "The first slide's title read 'Crazy *****', hiding the word chair until the last step. Don't say what the drawings will become."
+      },
+      {
+        "type": "you",
+        "short": "Line",
+        "title": "Add one line to the new paper",
+        "body": [
+          "Look at the shape you were handed",
+          "Add a single line anywhere",
+          "Pass the paper to your left again"
+        ],
+        "time": "1:00",
+        "who": "Table groups",
+        "notes": "Keep the pace quick. One line only: the less people add, the stranger the chairs get."
+      },
+      {
+        "type": "you",
+        "short": "Chair",
+        "title": "Turn the drawing into a chair",
+        "body": [
+          "Now the goal: a drawing of a chair",
+          "Use the shape and the line on the paper you were handed",
+          "Make the craziest chair you can"
+        ],
+        "time": "10:00",
+        "who": "Alone",
+        "notes": "Reveal the word chair now. The slide gave 15 minutes for the whole task and promised a winner; the split here is a suggestion."
+      },
+      {
+        "type": "share",
+        "short": "Winner",
+        "title": "Which chair wins?",
+        "body": [
+          "Show the best chairs on screen",
+          "Drumroll, then name a winner"
+        ],
+        "time": "3:00",
+        "who": "Whole room",
+        "notes": "In the first run, photos of the best chairs went up later in the class, after the lecture, with a drumroll before the winner."
+      }
     ],
-    "time": "10:00",
-    "who": "Alone",
-    "notes": "Reveal the word chair now. The slide gave 15 minutes for the whole task and promised a winner; the split here is a suggestion."
-   },
-   {
-    "type": "share",
-    "short": "Winner",
-    "title": "Which chair wins?",
-    "body": [
-     "Show the best chairs on screen",
-     "Drumroll, then name a winner"
+    "teach": [
+      "Run Crazy Chair before a talk on furniture, and reveal the winner after the talk",
+      "Short on time: give 6 minutes for the chair. Longer: pass the paper once more for a second line",
+      "Pairs well with Food Chair, which the first run ran straight after"
     ],
-    "time": "3:00",
-    "who": "Whole room",
-    "notes": "In the first run, photos of the best chairs went up later in the class, after the lecture, with a drumroll before the winner."
-   }
-  ],
-  "teach": [
-   "Run Crazy Chair before a talk on furniture, and reveal the winner after the talk",
-   "Short on time: give 6 minutes for the chair. Longer: pass the paper once more for a second line",
-   "Pairs well with Food Chair, which the first run ran straight after"
-  ],
-  "learn": [
-   "Ask a friend to draw a shape and a line, then turn the friend's marks into a chair",
-   "Sketch the chair from a second angle to see whether the chair could stand",
-   "Play the same game with another object, such as a lamp"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Starting from someone else's marks takes away the blank page. Hiding the word chair until the end keeps people from planning, so the chairs come out stranger."
- },
- {
-  "out": "design-magic-07-food-chair.pptx",
-  "name": "Food Chair",
-  "series": "Design Magic",
-  "seq": "workshop 7 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 7 OF 22",
-  "goal": "Draw a new chair inspired by a food, so anyone sitting in the chair would know what the food was.",
-  "facts": "15 min  ·  Any size  ·  Solo",
-  "time": "15 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "A food for each person to look at, such as a snack from their bag, plus paper and a pen.",
-  "tags": "fun  ·  playful + creative  ·  standalone",
-  "prep": [
-   "Ask people to bring a snack, or have a few foods on hand: fruit, crackers, candy",
-   "Hand everyone a new sheet of paper",
-   "Have a phone ready to photograph the best chairs"
-  ],
-  "total": "15:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Food",
-    "title": "Put a food in front of you",
-    "body": [
-     "Any food works: a snack, a piece of fruit, your lunch",
-     "Look closely at the food's shape, color and texture"
+    "learn": [
+      "Ask a friend to draw a shape and a line, then turn the friend's marks into a chair",
+      "Sketch the chair from a second angle to see whether the chair could stand",
+      "Play the same game with another object, such as a lamp"
     ],
-    "time": "2:00",
-    "who": "Alone",
-    "notes": "The slide says only: put some food in front of you. Spare snacks help people who brought none."
-   },
-   {
-    "type": "you",
-    "short": "Draw",
-    "title": "Draw a new chair inspired by the food",
-    "body": [
-     "Start on a new piece of paper",
-     "Borrow the food's shape, color, texture or the way people eat the food",
-     "Someone sitting in the chair should know what the food was"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Starting from someone else's marks takes away the blank page. Hiding the word chair until the end keeps people from planning, so the chairs come out stranger."
+  },
+  {
+    "out": "design-magic-07-food-chair.pptx",
+    "name": "Food Chair",
+    "series": "Design Magic",
+    "seq": "workshop 7 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 7 OF 22",
+    "goal": "Draw a new chair inspired by a food, so anyone sitting in the chair would know what the food was.",
+    "facts": "15 min  ·  Any size  ·  Solo",
+    "time": "15 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "A food for each person to look at, such as a snack from their bag, plus paper and a pen.",
+    "tags": "fun  ·  playful + creative  ·  standalone",
+    "prep": [
+      "Ask people to bring a snack, or have a few foods on hand: fruit, crackers, candy",
+      "Hand everyone a new sheet of paper",
+      "Have a phone ready to photograph the best chairs"
     ],
-    "time": "10:00",
-    "who": "Alone",
-    "notes": "Remind the room there will be a winner. The slide gave 15 minutes for the whole task; the split here is a suggestion."
-   },
-   {
-    "type": "share",
-    "short": "Guess",
-    "title": "Can the room guess the food behind each chair?",
-    "body": [
-     "Show a few chairs on screen",
-     "Let the room guess each food",
-     "Drumroll, then name a winner"
+    "total": "15:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Food",
+        "title": "Put a food in front of you",
+        "body": [
+          "Any food works: a snack, a piece of fruit, your lunch",
+          "Look closely at the food's shape, color and texture"
+        ],
+        "time": "2:00",
+        "who": "Alone",
+        "notes": "The slide says only: put some food in front of you. Spare snacks help people who brought none."
+      },
+      {
+        "type": "you",
+        "short": "Draw",
+        "title": "Draw a new chair inspired by the food",
+        "body": [
+          "Start on a new piece of paper",
+          "Borrow the food's shape, color, texture or the way people eat the food",
+          "Someone sitting in the chair should know what the food was"
+        ],
+        "time": "10:00",
+        "who": "Alone",
+        "notes": "Remind the room there will be a winner. The slide gave 15 minutes for the whole task; the split here is a suggestion."
+      },
+      {
+        "type": "share",
+        "short": "Guess",
+        "title": "Can the room guess the food behind each chair?",
+        "body": [
+          "Show a few chairs on screen",
+          "Let the room guess each food",
+          "Drumroll, then name a winner"
+        ],
+        "time": "3:00",
+        "who": "Whole room",
+        "notes": "In the first run, photos of the best food chairs went up later in the class, with a drumroll before the winner. The guessing game is one way to judge."
+      }
     ],
-    "time": "3:00",
-    "who": "Whole room",
-    "notes": "In the first run, photos of the best food chairs went up later in the class, with a drumroll before the winner. The guessing game is one way to judge."
-   }
-  ],
-  "teach": [
-   "Run Food Chair right after Crazy Chair, as the first run did",
-   "Short on time: give 6 minutes to draw, and judge three volunteers",
-   "Watch for chairs that only copy the food's look, and ask how each chair would feel to sit in"
-  ],
-  "learn": [
-   "Pick a food in your kitchen and draw a chair inspired by the food",
-   "Show the drawing to a friend and see if the friend can name the food",
-   "Swap the chair for another object, like a lamp or a door handle"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "A food gives everyone a ready-made source of shape, color and texture. The test is simple: could someone sitting in the chair tell what the food was?"
- },
- {
-  "out": "design-magic-08-favorite-app.pptx",
-  "name": "Favorite App",
-  "series": "Design Magic",
-  "seq": "workshop 8 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 8 OF 22",
-  "goal": "Draw your favorite app's screen exactly, to notice how the app is designed.",
-  "facts": "About 5 min  ·  Any size  ·  Solo",
-  "time": "5 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "A phone, paper and a pen for everyone.",
-  "tags": "five-minute  ·  playful + creative  ·  standalone",
-  "prep": [
-   "Ask everyone to have their phone out",
-   "Hand out paper and pens",
-   "Have a timer the room can see"
-  ],
-  "total": "5:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Draw",
-    "title": "Draw your favorite app's screen exactly",
-    "body": [
-     "Open your favorite app",
-     "Draw the screen exactly as you see the screen",
-     "Every single line, font and detail"
+    "teach": [
+      "Run Food Chair right after Crazy Chair, as the first run did",
+      "Short on time: give 6 minutes to draw, and judge three volunteers",
+      "Watch for chairs that only copy the food's look, and ask how each chair would feel to sit in"
     ],
-    "time": "4:00",
-    "who": "Alone",
-    "notes": "The slide asks for the screen exactly: every single line, font and detail. Copying by hand makes people notice spacing, icons and type they scroll past every day. Times are a suggestion; the slide gives none."
-   },
-   {
-    "type": "share",
-    "short": "Notice",
-    "title": "What did you notice about the app's design?",
-    "body": [
-     "Name one detail you never noticed before",
-     "Name one detail you would change"
+    "learn": [
+      "Pick a food in your kitchen and draw a chair inspired by the food",
+      "Show the drawing to a friend and see if the friend can name the food",
+      "Swap the chair for another object, like a lamp or a door handle"
     ],
-    "time": "1:00",
-    "who": "In pairs",
-    "notes": "The original slide ends at the drawing. This one-minute share is one way to close the workshop."
-   }
-  ],
-  "teach": [
-   "Run Favorite App before a talk on interface or graphic design",
-   "Longer: give 10 minutes and ask for two screens from the same app",
-   "Pairs well with Homescreen Tour, which ran in the same class"
-  ],
-  "learn": [
-   "Draw one screen of an app you use every day, looking at the phone, not from memory",
-   "Compare the drawing with the screen and circle what you missed",
-   "Redesign the screen and draw your version next to the original"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "People look at their favorite apps for hours without really seeing the screens. Drawing one screen exactly turns a user into a designer for five minutes."
- },
- {
-  "out": "design-magic-09-homescreen-tour.pptx",
-  "name": "Homescreen Tour",
-  "series": "Design Magic",
-  "seq": "workshop 9 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 9 OF 22",
-  "goal": "Give a partner a tour of your phone's homescreen, and notice how differently people design their own space.",
-  "facts": "About 5 min  ·  Pairs  ·  Pairs",
-  "time": "5 min",
-  "size": "Pairs",
-  "mode": "Pairs",
-  "materials": "A phone for everyone.",
-  "tags": "fun  ·  five-minute  ·  standalone",
-  "prep": [
-   "Seat people in pairs",
-   "Tell people they choose what to show: a homescreen is personal"
-  ],
-  "total": "5:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Tour",
-    "title": "Give your partner a tour of your homescreen",
-    "body": [
-     "Which apps, icons and widgets do you keep on the homescreen?",
-     "Why does each one earn a spot?",
-     "Your partner says what looks different, or a little crazy"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "A food gives everyone a ready-made source of shape, color and texture. The test is simple: could someone sitting in the chair tell what the food was?"
+  },
+  {
+    "out": "design-magic-08-favorite-app.pptx",
+    "name": "Favorite App",
+    "series": "Design Magic",
+    "seq": "workshop 8 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 8 OF 22",
+    "goal": "Draw your favorite app's screen exactly, to notice how the app is designed.",
+    "facts": "About 5 min  ·  Any size  ·  Solo",
+    "time": "5 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "A phone, paper and a pen for everyone.",
+    "tags": "five-minute  ·  playful + creative  ·  standalone",
+    "prep": [
+      "Ask everyone to have their phone out",
+      "Hand out paper and pens",
+      "Have a timer the room can see"
     ],
-    "time": "2:00",
-    "who": "In pairs",
-    "notes": "The slide plays on the word: give the person next to you a tour of your home... your homescreen. Let people skip anything private. Times are a suggestion; the slide gives none."
-   },
-   {
-    "type": "you",
-    "short": "Swap",
-    "title": "Swap and tour your partner's homescreen",
-    "body": [
-     "Same questions, the other way round",
-     "Listen for the reason behind each app's spot"
+    "total": "5:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Draw",
+        "title": "Draw your favorite app's screen exactly",
+        "body": [
+          "Open your favorite app",
+          "Draw the screen exactly as you see the screen",
+          "Every single line, font and detail"
+        ],
+        "time": "4:00",
+        "who": "Alone",
+        "notes": "The slide asks for the screen exactly: every single line, font and detail. Copying by hand makes people notice spacing, icons and type they scroll past every day. Times are a suggestion; the slide gives none."
+      },
+      {
+        "type": "share",
+        "short": "Notice",
+        "title": "What did you notice about the app's design?",
+        "body": [
+          "Name one detail you never noticed before",
+          "Name one detail you would change"
+        ],
+        "time": "1:00",
+        "who": "In pairs",
+        "notes": "The original slide ends at the drawing. This one-minute share is one way to close the workshop."
+      }
     ],
-    "time": "2:00",
-    "who": "In pairs",
-    "notes": "The slide simply says: swap."
-   },
-   {
-    "type": "share",
-    "short": "Notice",
-    "title": "Which homescreen choice surprised you?",
-    "body": [
-     "Name one choice you would never make",
-     "Name one idea you might steal"
+    "teach": [
+      "Run Favorite App before a talk on interface or graphic design",
+      "Longer: give 10 minutes and ask for two screens from the same app",
+      "Pairs well with Homescreen Tour, which ran in the same class"
     ],
-    "time": "1:00",
-    "who": "Whole room",
-    "notes": "The original slide ends at the swap. This share is one way to close; ask two or three people."
-   }
-  ],
-  "teach": [
-   "Use Homescreen Tour as an icebreaker: phones tell people a lot about each other fast",
-   "Follow the tour with Design Them a New Case, as the first run did",
-   "Never push anyone to show a phone they would rather keep private"
-  ],
-  "learn": [
-   "Take a screenshot of your homescreen and explain each app's spot to a friend",
-   "Rearrange the homescreen around how you want to spend your time",
-   "Ask a friend for a tour of the friend's homescreen and compare the two"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "A homescreen is a space everyone designs without calling the choices design. Touring a partner's homescreen shows how differently people arrange the same tool."
- },
- {
-  "out": "design-magic-10-design-them-a-new-case.pptx",
-  "name": "Design Them a New Case",
-  "series": "Design Magic",
-  "seq": "workshop 10 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 10 OF 22",
-  "goal": "Design a phone case for your partner from what the homescreen tour told you about your partner.",
-  "facts": "About 10 min  ·  Pairs  ·  Pairs",
-  "time": "10 min",
-  "size": "Pairs",
-  "mode": "Pairs",
-  "materials": "Paper and pens for everyone, and a shared online board where people post their drawings.",
-  "tags": "playful + creative",
-  "prep": [
-   "Run Homescreen Tour first, so partners know something about each other",
-   "Hand out paper and pens",
-   "Set up a shared online board for photos of the finished cases"
-  ],
-  "total": "10:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Design",
-    "title": "Draw your partner a new phone case",
-    "body": [
-     "Start from what your partner's homescreen told you",
-     "Food phone? Animal phone? Fuzzy phone?",
-     "Make the case fit your partner, not you"
+    "learn": [
+      "Draw one screen of an app you use every day, looking at the phone, not from memory",
+      "Compare the drawing with the screen and circle what you missed",
+      "Redesign the screen and draw your version next to the original"
     ],
-    "time": "7:00",
-    "who": "Alone",
-    "notes": "The slide offers three starting ideas: food phone, animal phone, fuzzy phone. Times are a suggestion; the slide gives none."
-   },
-   {
-    "type": "share",
-    "short": "Show",
-    "title": "Would your partner carry the new case?",
-    "body": [
-     "Show your partner the drawing",
-     "Your partner says what fits and what doesn't",
-     "Upload a photo of the case to the class board"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "People look at their favorite apps for hours without really seeing the screens. Drawing one screen exactly turns a user into a designer for five minutes."
+  },
+  {
+    "out": "design-magic-09-homescreen-tour.pptx",
+    "name": "Homescreen Tour",
+    "series": "Design Magic",
+    "seq": "workshop 9 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 9 OF 22",
+    "goal": "Give a partner a tour of your phone's homescreen, and notice how differently people design their own space.",
+    "facts": "About 5 min  ·  Pairs  ·  Pairs",
+    "time": "5 min",
+    "size": "Pairs",
+    "mode": "Pairs",
+    "materials": "A phone for everyone.",
+    "tags": "fun  ·  five-minute  ·  standalone",
+    "prep": [
+      "Seat people in pairs",
+      "Tell people they choose what to show: a homescreen is personal"
     ],
-    "time": "3:00",
-    "who": "In pairs",
-    "notes": "The slide says: show your partner, then upload. Ask a few people to hold up a case the whole room should see."
-   }
-  ],
-  "teach": [
-   "Run the case right after Homescreen Tour, with the same partners",
-   "Short on time: draw for 4 minutes and skip the upload",
-   "Watch for cases designed for the drawer, not the partner, and ask what the homescreen showed"
-  ],
-  "learn": [
-   "Design a phone case for a friend from what you know about the friend",
-   "Show the friend the drawing and ask what the friend would change",
-   "Make the case for real, with paper, fabric or tape"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Follows Homescreen Tour. Designing for one real person, from clues just gathered, is a first taste of designing for a client."
- },
- {
-  "out": "design-magic-11-start-an-airline.pptx",
-  "name": "Start an Airline",
-  "series": "Design Magic",
-  "seq": "workshop 11 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 11 OF 22",
-  "goal": "Fold a paper plane, brand the plane as an airline, then fly the plane at the screen.",
-  "facts": "12–15 min  ·  Any size  ·  Solo",
-  "time": "15 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "A sheet of paper and a pen for everyone.",
-  "tags": "fun  ·  playful + creative  ·  standalone",
-  "prep": [
-   "Hand everyone a sheet of paper and a pen",
-   "Clear a path to the screen and decide where people throw from",
-   "Have a timer the room can see: each step gets 3 minutes"
-  ],
-  "total": "15:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Fold",
-    "title": "Fold a paper plane",
-    "body": [
-     "Any plane design you like",
-     "Keep the plane light enough to fly"
+    "total": "5:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Tour",
+        "title": "Give your partner a tour of your homescreen",
+        "body": [
+          "Which apps, icons and widgets do you keep on the homescreen?",
+          "Why does each one earn a spot?",
+          "Your partner says what looks different, or a little crazy"
+        ],
+        "time": "2:00",
+        "who": "In pairs",
+        "notes": "The slide plays on the word: give the person next to you a tour of your home... your homescreen. Let people skip anything private. Times are a suggestion; the slide gives none."
+      },
+      {
+        "type": "you",
+        "short": "Swap",
+        "title": "Swap and tour your partner's homescreen",
+        "body": [
+          "Same questions, the other way round",
+          "Listen for the reason behind each app's spot"
+        ],
+        "time": "2:00",
+        "who": "In pairs",
+        "notes": "The slide simply says: swap."
+      },
+      {
+        "type": "share",
+        "short": "Notice",
+        "title": "Which homescreen choice surprised you?",
+        "body": [
+          "Name one choice you would never make",
+          "Name one idea you might steal"
+        ],
+        "time": "1:00",
+        "who": "Whole room",
+        "notes": "The original slide ends at the swap. This share is one way to close; ask two or three people."
+      }
     ],
-    "time": "3:00",
-    "who": "Alone",
-    "notes": "The slide gives the times: 3 minutes each for the plane, the name, the logo and the service."
-   },
-   {
-    "type": "you",
-    "short": "Name",
-    "title": "Invent your airline's name",
-    "body": [
-     "Short, memorable and easy to say",
-     "Write the name on the plane"
+    "teach": [
+      "Use Homescreen Tour as an icebreaker: phones tell people a lot about each other fast",
+      "Follow the tour with Design Your Partner a Phone Case, as the first run did",
+      "Never push anyone to show a phone they would rather keep private"
     ],
-    "time": "3:00",
-    "who": "Alone",
-    "notes": "Push for names that say something about the airline, not just a joke."
-   },
-   {
-    "type": "you",
-    "short": "Logo",
-    "title": "Draw your airline's logo",
-    "body": [
-     "Put the logo where passengers would see the logo: the tail or the wings",
-     "Keep the logo simple enough to read from across the room"
+    "learn": [
+      "Take a screenshot of your homescreen and explain each app's spot to a friend",
+      "Rearrange the homescreen around how you want to spend your time",
+      "Ask a friend for a tour of the friend's homescreen and compare the two"
     ],
-    "time": "3:00",
-    "who": "Alone",
-    "notes": "Every plane in the room looks about the same, so the logo has to do the work."
-   },
-   {
-    "type": "you",
-    "short": "Service",
-    "title": "Choose premium or budget",
-    "body": [
-     "Is your airline premium or budget?",
-     "What do you serve on board?"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "A homescreen is a space everyone designs without calling the choices design. Touring a partner's homescreen shows how differently people arrange the same tool."
+  },
+  {
+    "out": "design-magic-10-design-your-partner-a-phone-case.pptx",
+    "name": "Design Your Partner a Phone Case",
+    "series": "Design Magic",
+    "seq": "workshop 10 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 10 OF 22",
+    "goal": "Design a phone case for your partner from what the homescreen tour told you about your partner.",
+    "facts": "About 10 min  ·  Pairs  ·  Pairs",
+    "time": "10 min",
+    "size": "Pairs",
+    "mode": "Pairs",
+    "materials": "Paper and pens for everyone, and a shared online board where people post their drawings.",
+    "tags": "playful + creative",
+    "prep": [
+      "Run Homescreen Tour first, so partners know something about each other",
+      "Hand out paper and pens",
+      "Set up a shared online board for photos of the finished cases"
     ],
-    "time": "3:00",
-    "who": "Alone",
-    "notes": "Both answers come straight from the slide. Ask people to draw the meal or snack on the plane, too."
-   },
-   {
-    "type": "share",
-    "short": "Take off",
-    "title": "Whose plane hits the screen?",
-    "body": [
-     "Everyone throws from their seat",
-     "If your plane hits the screen, you win"
+    "total": "10:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Design",
+        "title": "Draw your partner a new phone case",
+        "body": [
+          "Start from what your partner's homescreen told you",
+          "Food phone? Animal phone? Fuzzy phone?",
+          "Make the case fit your partner, not you"
+        ],
+        "time": "7:00",
+        "who": "Alone",
+        "notes": "The slide offers three starting ideas: food phone, animal phone, fuzzy phone. Times are a suggestion; the slide gives none."
+      },
+      {
+        "type": "share",
+        "short": "Show",
+        "title": "Would your partner carry the new case?",
+        "body": [
+          "Show your partner the drawing",
+          "Your partner says what fits and what doesn't",
+          "Upload a photo of the case to the class board"
+        ],
+        "time": "3:00",
+        "who": "In pairs",
+        "notes": "The slide says: show your partner, then upload. Ask a few people to hold up a case the whole room should see."
+      }
     ],
-    "time": "3:00",
-    "who": "Whole room",
-    "notes": "The slide says: take off, and if you hit the screen you win. Throw in waves or all at once, and aim at the screen, never at people. The slide gives no time for the flights; 3 minutes is a suggestion."
-   }
-  ],
-  "teach": [
-   "Run Start an Airline before a talk on branding: every plane is the same, so the brand does all the work",
-   "Short on time: give 2 minutes per step",
-   "Ask a few winners and a few budget airlines to explain their brand to the room"
-  ],
-  "learn": [
-   "Fold a plane, name your airline and draw the logo at home",
-   "Show the plane to a friend and ask whether the airline looks premium or budget",
-   "Design one more piece of the airline, such as the boarding pass"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Every paper plane looks about the same, so the name, the logo and the service make the difference. The throw at the end turns a branding exercise into a game."
- },
- {
-  "out": "design-magic-12-start-a-company.pptx",
-  "name": "Start a Company",
-  "series": "Design Magic",
-  "seq": "workshop 12 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 12 OF 22",
-  "goal": "Design a competitor to an item in your bag, from two loves and two hates to the new company's lobby.",
-  "facts": "About 20 min  ·  Any size  ·  Solo",
-  "time": "20 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "An item from each person's bag, plus paper and a pen.",
-  "tags": "playful + creative  ·  standalone",
-  "prep": [
-   "Ask everyone to pick one product from their bag before you start",
-   "Hand out paper and pens",
-   "Have a timer the room can see"
-  ],
-  "total": "20:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Love and hate",
-    "title": "List what you love and hate about one product",
-    "body": [
-     "Choose a product from your bag",
-     "List two things you love about the product",
-     "List two things you hate about the product"
+    "teach": [
+      "Run the case right after Homescreen Tour, with the same partners",
+      "Short on time: draw for 4 minutes and skip the upload",
+      "Watch for cases designed for the drawer, not the partner, and ask what the homescreen showed"
     ],
-    "time": "4:00",
-    "who": "Alone",
-    "notes": "All times here are a suggestion; the slide gives none. Push for specific hates: a vague complaint makes a vague product."
-   },
-   {
-    "type": "you",
-    "short": "Product",
-    "title": "Draw a competitor product",
-    "body": [
-     "Solve the two things you hate",
-     "Make the two things you love even better",
-     "Label each feature of the new product"
+    "learn": [
+      "Design a phone case for a friend from what you know about the friend",
+      "Show the friend the drawing and ask what the friend would change",
+      "Make the case for real, with paper, fabric or tape"
     ],
-    "time": "7:00",
-    "who": "Alone",
-    "notes": "Straight from the slide: the competitor solves the two hates, increases the two loves, and labels its features."
-   },
-   {
-    "type": "you",
-    "short": "Lobby",
-    "title": "Design the lobby of the competitor's office",
-    "body": [
-     "Highlight each of the four things: the two fixes and the two loves",
-     "Show the four things visually, spatially and creatively"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Follows Homescreen Tour. Designing for one real person, from clues just gathered, is a first taste of designing for a client."
+  },
+  {
+    "out": "design-magic-11-start-an-airline.pptx",
+    "name": "Start an Airline",
+    "series": "Design Magic",
+    "seq": "workshop 11 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 11 OF 22",
+    "goal": "Fold a paper plane, brand the plane as an airline, then fly the plane at the screen.",
+    "facts": "12–15 min  ·  Any size  ·  Solo",
+    "time": "15 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "A sheet of paper and a pen for everyone.",
+    "tags": "fun  ·  playful + creative  ·  standalone",
+    "prep": [
+      "Hand everyone a sheet of paper and a pen",
+      "Clear a path to the screen and decide where people throw from",
+      "Have a timer the room can see: each step gets 3 minutes"
     ],
-    "time": "7:00",
-    "who": "Alone",
-    "notes": "Ask people to draw the lobby as a visitor would see the lobby walking in."
-   },
-   {
-    "type": "share",
-    "short": "Pitch",
-    "title": "Would you switch to the new company's product?",
-    "body": [
-     "Show a partner your product and your lobby",
-     "Your partner says whether they would switch, and why"
+    "total": "15:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Fold",
+        "title": "Fold a paper plane",
+        "body": [
+          "Any plane design you like",
+          "Keep the plane light enough to fly"
+        ],
+        "time": "3:00",
+        "who": "Alone",
+        "notes": "The slide gives the times: 3 minutes each for the plane, the name, the logo and the service."
+      },
+      {
+        "type": "you",
+        "short": "Name",
+        "title": "Invent your airline's name",
+        "body": [
+          "Short, memorable and easy to say",
+          "Write the name on the plane"
+        ],
+        "time": "3:00",
+        "who": "Alone",
+        "notes": "Push for names that say something about the airline, not just a joke."
+      },
+      {
+        "type": "you",
+        "short": "Logo",
+        "title": "Draw your airline's logo",
+        "body": [
+          "Put the logo where passengers would see the logo: the tail or the wings",
+          "Keep the logo simple enough to read from across the room"
+        ],
+        "time": "3:00",
+        "who": "Alone",
+        "notes": "Every plane in the room looks about the same, so the logo has to do the work."
+      },
+      {
+        "type": "you",
+        "short": "Service",
+        "title": "Choose premium or budget",
+        "body": [
+          "Is your airline premium or budget?",
+          "What do you serve on board?"
+        ],
+        "time": "3:00",
+        "who": "Alone",
+        "notes": "Both answers come straight from the slide. Ask people to draw the meal or snack on the plane, too."
+      },
+      {
+        "type": "share",
+        "short": "Take off",
+        "title": "Whose plane hits the screen?",
+        "body": [
+          "Everyone throws from their seat",
+          "If your plane hits the screen, you win"
+        ],
+        "time": "3:00",
+        "who": "Whole room",
+        "notes": "The slide says: take off, and if you hit the screen you win. Throw in waves or all at once, and aim at the screen, never at people. The slide gives no time for the flights; 3 minutes is a suggestion."
+      }
     ],
-    "time": "2:00",
-    "who": "In pairs",
-    "notes": "The original slide ends at the lobby. This share is one way to close the workshop."
-   }
-  ],
-  "teach": [
-   "Run Start a Company before a talk on entrepreneurship, as the first run did",
-   "Short on time: skip the lobby. Longer: add a name and a logo for the new company",
-   "Watch for products that fix the hates but lose the loves"
-  ],
-  "learn": [
-   "Pick something you use every day and list two loves and two hates",
-   "Draw the competitor and ask a friend whether the friend would switch",
-   "Design the competitor's packaging or website next"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Every product is someone's answer to another product. A list of loves and hates turns an everyday object into a design brief, and the lobby asks people to build a space around a product's story."
- },
- {
-  "out": "design-magic-13-design-a-board-game.pptx",
-  "name": "Design a Board Game",
-  "series": "Design Magic",
-  "seq": "workshop 13 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 13 OF 22",
-  "goal": "Design a board game in one sitting: an origami character, a board that isn't square, a currency and a randomizer.",
-  "facts": "About 30 min  ·  Any size  ·  Solo or group",
-  "time": "30 min",
-  "size": "Any size",
-  "mode": "Solo or group",
-  "materials": "Paper for origami and boards, pens, and a randomizer such as dice, cards or a coin.",
-  "tags": "fun  ·  playful + creative  ·  standalone",
-  "prep": [
-   "Have plenty of paper for origami and boards, plus pens",
-   "Bring a few randomizers: dice, a deck of cards, coins",
-   "Decide whether people work alone or in small groups",
-   "Show a board game you like as an example. The first run showed Wyatt's own game, Pastry Pirates."
-  ],
-  "total": "30:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "World",
-    "title": "Choose a place, players and goals",
-    "body": [
-     "Choose a location: somewhere you want to go one day",
-     "Choose the characters: who is playing?",
-     "Choose each character's goal: what do they want?",
-     "Choose the task a character does each turn to get closer to the goal"
+    "teach": [
+      "Run Start an Airline before a talk on branding: every plane is the same, so the brand does all the work",
+      "Short on time: give 2 minutes per step",
+      "Ask a few winners and a few budget airlines to explain their brand to the room"
     ],
-    "time": "6:00",
-    "who": "Alone or in groups",
-    "notes": "The slide lists these choices in order. All times here are a suggestion; the slides give none."
-   },
-   {
-    "type": "you",
-    "short": "Origami",
-    "title": "Fold an origami character",
-    "body": [
-     "What does your character look like?",
-     "The origami character is your game piece"
+    "learn": [
+      "Fold a plane, name your airline and draw the logo at home",
+      "Show the plane to a friend and ask whether the airline looks premium or budget",
+      "Design one more piece of the airline, such as the boarding pass"
     ],
-    "time": "5:00",
-    "who": "Alone or in groups",
-    "notes": "Simple folds are fine. Have a quick model on hand for people who have never folded anything."
-   },
-   {
-    "type": "you",
-    "short": "Board",
-    "title": "Make a board that isn't a square",
-    "body": [
-     "Cut, rip, fold or draw the board",
-     "Any shape but a square"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Every paper plane looks about the same, so the name, the logo and the service make the difference. The throw at the end turns a branding exercise into a game."
+  },
+  {
+    "out": "design-magic-12-start-a-company.pptx",
+    "name": "Start a Company",
+    "series": "Design Magic",
+    "seq": "workshop 12 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 12 OF 22",
+    "goal": "Design a competitor to an item in your bag, from two loves and two hates to the new company's lobby.",
+    "facts": "About 20 min  ·  Any size  ·  Solo",
+    "time": "20 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "An item from each person's bag, plus paper and a pen.",
+    "tags": "playful + creative  ·  standalone",
+    "prep": [
+      "Ask everyone to pick one product from their bag before you start",
+      "Hand out paper and pens",
+      "Have a timer the room can see"
     ],
-    "time": "7:00",
-    "who": "Alone or in groups",
-    "notes": "The rule against a square board pushes people past copying the games they already know."
-   },
-   {
-    "type": "you",
-    "short": "Rules",
-    "title": "Choose a currency and a randomizer",
-    "body": [
-     "Currency: HP, money, battle power or something else",
-     "Randomizer: cards, dice, a coin or scissors-paper-rock",
-     "Name your game"
+    "total": "20:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Love and hate",
+        "title": "List what you love and hate about one product",
+        "body": [
+          "Choose a product from your bag",
+          "List two things you love about the product",
+          "List two things you hate about the product"
+        ],
+        "time": "4:00",
+        "who": "Alone",
+        "notes": "All times here are a suggestion; the slide gives none. Push for specific hates: a vague complaint makes a vague product."
+      },
+      {
+        "type": "you",
+        "short": "Product",
+        "title": "Draw a competitor product",
+        "body": [
+          "Solve the two things you hate",
+          "Make the two things you love even better",
+          "Label each feature of the new product"
+        ],
+        "time": "7:00",
+        "who": "Alone",
+        "notes": "Straight from the slide: the competitor solves the two hates, increases the two loves, and labels its features."
+      },
+      {
+        "type": "you",
+        "short": "Lobby",
+        "title": "Design the lobby of the competitor's office",
+        "body": [
+          "Highlight each of the four things: the two fixes and the two loves",
+          "Show the four things visually, spatially and creatively"
+        ],
+        "time": "7:00",
+        "who": "Alone",
+        "notes": "Ask people to draw the lobby as a visitor would see the lobby walking in."
+      },
+      {
+        "type": "share",
+        "short": "Pitch",
+        "title": "Would you switch to the new company's product?",
+        "body": [
+          "Show a partner your product and your lobby",
+          "Your partner says whether they would switch, and why"
+        ],
+        "time": "2:00",
+        "who": "In pairs",
+        "notes": "The original slide ends at the lobby. This share is one way to close the workshop."
+      }
     ],
-    "time": "5:00",
-    "who": "Alone or in groups",
-    "notes": "The currency is what players gain and lose. The randomizer adds luck. Naming the game is the last line on the slide."
-   },
-   {
-    "type": "share",
-    "short": "Play",
-    "title": "Can someone else play your game?",
-    "body": [
-     "Teach your game to a neighbor",
-     "Play one round together",
-     "Change the rule that confused your neighbor"
+    "teach": [
+      "Run Start a Company before a talk on entrepreneurship, as the first run did",
+      "Short on time: skip the lobby. Longer: add a name and a logo for the new company",
+      "Watch for products that fix the hates but lose the loves"
     ],
-    "time": "7:00",
-    "who": "In pairs",
-    "notes": "The original slide ends at naming the game. A quick play-test is one way to close the workshop."
-   }
-  ],
-  "teach": [
-   "In a big class, work in small groups: one board per group, one character each",
-   "Short on time: skip the origami and use a coin as the game piece",
-   "Watch for games with no real choice, and ask what a player decides each turn"
-  ],
-  "learn": [
-   "Make a board game at home from paper and a die",
-   "Play the game with a friend and change one rule after every round",
-   "Pick a game you love and find the currency and the randomizer in the game"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "A board game is a small designed system: a place, a goal, a currency and some luck. Building one from paper in half an hour shows how a few choices make a world people can play in."
- },
- {
-  "out": "design-magic-14-senses-unsensed.pptx",
-  "name": "Senses Unsensed",
-  "series": "Design Magic",
-  "seq": "workshop 14 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 14 OF 22",
-  "goal": "Draw an object by touch alone with your eyes closed, then again while holding the object under the table.",
-  "facts": "About 10 min  ·  Any size  ·  Solo",
-  "time": "10 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "The most intricate object in each person's bag, plus paper and a pen.",
-  "tags": "playful + creative  ·  standalone",
-  "prep": [
-   "Hand out paper and pens",
-   "Make sure people can reach under their table or desk",
-   "Have a timer the room can see"
-  ],
-  "total": "10:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Eyes closed",
-    "title": "Draw an object with your eyes closed",
-    "body": [
-     "Find the most complicated, intricate object in your bag",
-     "Hold the object in your non-drawing hand",
-     "Close your eyes and draw the object"
+    "learn": [
+      "Pick something you use every day and list two loves and two hates",
+      "Draw the competitor and ask a friend whether the friend would switch",
+      "Design the competitor's packaging or website next"
     ],
-    "time": "4:00",
-    "who": "Eyes closed",
-    "notes": "Watch for peeking. All times here are a suggestion; the slide gives none."
-   },
-   {
-    "type": "you",
-    "short": "Under the table",
-    "title": "Draw the object again, hidden under the table",
-    "body": [
-     "Open your eyes",
-     "Hold the object under the table, out of sight",
-     "Draw the object a second time"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Every product is someone's answer to another product. A list of loves and hates turns an everyday object into a design brief, and the lobby asks people to build a space around a product's story."
+  },
+  {
+    "out": "design-magic-13-design-a-board-game.pptx",
+    "name": "Design a Board Game",
+    "series": "Design Magic",
+    "seq": "workshop 13 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 13 OF 22",
+    "goal": "Design a board game in one sitting: an origami character, a board that isn't square, a currency and a randomizer.",
+    "facts": "About 30 min  ·  Any size  ·  Solo or group",
+    "time": "30 min",
+    "size": "Any size",
+    "mode": "Solo or group",
+    "materials": "Paper for origami and boards, pens, and a randomizer such as dice, cards or a coin.",
+    "tags": "fun  ·  playful + creative  ·  standalone",
+    "prep": [
+      "Have plenty of paper for origami and boards, plus pens",
+      "Bring a few randomizers: dice, a deck of cards, coins",
+      "Decide whether people work alone or in small groups",
+      "Show a board game you like as an example. The first run showed Wyatt's own game, Pastry Pirates."
     ],
-    "time": "4:00",
-    "who": "Alone",
-    "notes": "Now people can see the paper but not the object, so they draw by touch with their eyes open."
-   },
-   {
-    "type": "share",
-    "short": "Compare",
-    "title": "Which drawing looks more like the object?",
-    "body": [
-     "Put the object next to both drawings",
-     "What did your hand notice that your eyes usually miss?"
+    "total": "30:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "World",
+        "title": "Choose a place, players and goals",
+        "body": [
+          "Choose a location: somewhere you want to go one day",
+          "Choose the characters: who is playing?",
+          "Choose each character's goal: what do they want?",
+          "Choose the task a character does each turn to get closer to the goal"
+        ],
+        "time": "6:00",
+        "who": "Alone or in groups",
+        "notes": "The slide lists these choices in order. All times here are a suggestion; the slides give none."
+      },
+      {
+        "type": "you",
+        "short": "Origami",
+        "title": "Fold an origami character",
+        "body": [
+          "What does your character look like?",
+          "The origami character is your game piece"
+        ],
+        "time": "5:00",
+        "who": "Alone or in groups",
+        "notes": "Simple folds are fine. Have a quick model on hand for people who have never folded anything."
+      },
+      {
+        "type": "you",
+        "short": "Board",
+        "title": "Make a board that isn't a square",
+        "body": [
+          "Cut, rip, fold or draw the board",
+          "Any shape but a square"
+        ],
+        "time": "7:00",
+        "who": "Alone or in groups",
+        "notes": "The rule against a square board pushes people past copying the games they already know."
+      },
+      {
+        "type": "you",
+        "short": "Rules",
+        "title": "Choose a currency and a randomizer",
+        "body": [
+          "Currency: HP, money, battle power or something else",
+          "Randomizer: cards, dice, a coin or scissors-paper-rock",
+          "Name your game"
+        ],
+        "time": "5:00",
+        "who": "Alone or in groups",
+        "notes": "The currency is what players gain and lose. The randomizer adds luck. Naming the game is the last line on the slide."
+      },
+      {
+        "type": "share",
+        "short": "Play",
+        "title": "Can someone else play your game?",
+        "body": [
+          "Teach your game to a neighbor",
+          "Play one round together",
+          "Change the rule that confused your neighbor"
+        ],
+        "time": "7:00",
+        "who": "In pairs",
+        "notes": "The original slide ends at naming the game. A quick play-test is one way to close the workshop."
+      }
     ],
-    "time": "2:00",
-    "who": "In pairs",
-    "notes": "The original slide ends at the second drawing. Comparing with a partner is one way to close."
-   }
-  ],
-  "teach": [
-   "Run Senses Unsensed before a talk on the senses in design, as the first run did",
-   "Follow with Scentmap, Doors and 360 View for a whole session of drawing without looking",
-   "Laugh about the results together: nobody draws well blind"
-  ],
-  "learn": [
-   "Draw your keys or a bottle cap with your eyes closed",
-   "Compare the drawing with the object and circle what your hand got right",
-   "Try a new object every day for a week"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Designers lean on their eyes. Drawing by touch makes people notice the weight, edges and texture of an object they usually skip."
- },
- {
-  "out": "design-magic-15-scentmap.pptx",
-  "name": "Scentmap",
-  "series": "Design Magic",
-  "seq": "workshop 15 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 15 OF 22",
-  "goal": "List every smell here, in the hallways and on your way home, then ask whether you could find your way by smell.",
-  "facts": "About 5 min  ·  Any size  ·  Solo",
-  "time": "5 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "Paper and a pen for everyone.",
-  "tags": "five-minute  ·  playful + creative  ·  standalone",
-  "prep": [
-   "Hand out paper and pens",
-   "Name your own building's hallways, stairs and elevators on the slide, so the prompts fit your space"
-  ],
-  "total": "5:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Smell",
-    "title": "List every smell you can",
-    "body": [
-     "List or draw every smell you smell right now",
-     "List every smell in the hallways, stairs and elevator of this building",
-     "List every smell on your way home"
+    "teach": [
+      "In a big class, work in small groups: one board per group, one character each",
+      "Short on time: skip the origami and use a coin as the game piece",
+      "Watch for games with no real choice, and ask what a player decides each turn"
     ],
-    "time": "3:00",
-    "who": "Alone",
-    "notes": "The original slide named the building the class met in; use your own building's name. Times are a suggestion; the slide gives none."
-   },
-   {
-    "type": "share",
-    "short": "Navigate",
-    "title": "Could you find your way here by smell alone?",
-    "body": [
-     "Which smells mark a turn or a doorway on your route?",
-     "Which smells would you design into a building on purpose?"
+    "learn": [
+      "Make a board game at home from paper and a die",
+      "Play the game with a friend and change one rule after every round",
+      "Pick a game you love and find the currency and the randomizer in the game"
     ],
-    "time": "2:00",
-    "who": "Whole room",
-    "notes": "The slide's last line asks whether you could make your way here just based on smell. Ask a few people to walk the room through their route, smell by smell."
-   }
-  ],
-  "teach": [
-   "Run Scentmap with Senses Unsensed, Doors and 360 View, as the first run did",
-   "Longer: walk the hallway together and add smells to each list",
-   "Ask which smells people like and dislike: smell is personal"
-  ],
-  "learn": [
-   "List every smell on your walk to work or school",
-   "Draw the route as a map of smells and see if a friend could follow the map",
-   "Notice how shops and hotels use smell on purpose"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Buildings are designed mostly for the eyes, but people remember places by smell too. A smell map shows how much the nose already knows about a familiar route."
- },
- {
-  "out": "design-magic-16-doors.pptx",
-  "name": "Doors",
-  "series": "Design Magic",
-  "seq": "workshop 16 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 16 OF 22",
-  "goal": "Eyes closed, count the doors from outside to this room, say which way each swings, and draw the handles.",
-  "facts": "About 5 min  ·  Any size  ·  Solo",
-  "time": "5 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "Paper and a pen for everyone.",
-  "tags": "five-minute  ·  playful + creative  ·  standalone",
-  "prep": [
-   "Hand out paper and pens",
-   "Walk the route from the building's entrance to the room yourself, and count the doors, so you can give the real answer"
-  ],
-  "total": "5:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Count",
-    "title": "Count the doors from outside to this room",
-    "body": [
-     "Close your eyes",
-     "List the number of doors between the building's entrance and here",
-     "List which way each door swings"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "A board game is a small designed system: a place, a goal, a currency and some luck. Building one from paper in half an hour shows how a few choices make a world people can play in."
+  },
+  {
+    "out": "design-magic-14-senses-unsensed.pptx",
+    "name": "Senses Unsensed",
+    "series": "Design Magic",
+    "seq": "workshop 14 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 14 OF 22",
+    "goal": "Draw an object by touch alone with your eyes closed, then again while holding the object under the table.",
+    "facts": "About 10 min  ·  Any size  ·  Solo",
+    "time": "10 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "The most intricate object in each person's bag, plus paper and a pen.",
+    "tags": "playful + creative  ·  standalone",
+    "prep": [
+      "Hand out paper and pens",
+      "Make sure people can reach under their table or desk",
+      "Have a timer the room can see"
     ],
-    "time": "2:00",
-    "who": "Eyes closed",
-    "notes": "The original slide named the class's building; use your own. Times are a suggestion; the slide gives none."
-   },
-   {
-    "type": "you",
-    "short": "Handles",
-    "title": "Draw the handle on each door",
-    "body": [
-     "Draw every handle you can remember",
-     "Push bar, knob, lever or pull?"
+    "total": "10:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Eyes closed",
+        "title": "Draw an object with your eyes closed",
+        "body": [
+          "Find the most complicated, intricate object in your bag",
+          "Hold the object in your non-drawing hand",
+          "Close your eyes and draw the object"
+        ],
+        "time": "4:00",
+        "who": "Eyes closed",
+        "notes": "Watch for peeking. All times here are a suggestion; the slide gives none."
+      },
+      {
+        "type": "you",
+        "short": "Under the table",
+        "title": "Draw the object again, hidden under the table",
+        "body": [
+          "Open your eyes",
+          "Hold the object under the table, out of sight",
+          "Draw the object a second time"
+        ],
+        "time": "4:00",
+        "who": "Alone",
+        "notes": "Now people can see the paper but not the object, so they draw by touch with their eyes open."
+      },
+      {
+        "type": "share",
+        "short": "Compare",
+        "title": "Which drawing looks more like the object?",
+        "body": [
+          "Put the object next to both drawings",
+          "What did your hand notice that your eyes usually miss?"
+        ],
+        "time": "2:00",
+        "who": "In pairs",
+        "notes": "The original slide ends at the second drawing. Comparing with a partner is one way to close."
+      }
     ],
-    "time": "2:00",
-    "who": "Alone",
-    "notes": "The slide puts 'close your eyes' first and 'draw their handles' last. Whether people draw with eyes open or closed is up to you; either way, no looking at the room's own door."
-   },
-   {
-    "type": "share",
-    "short": "Check",
-    "title": "How many doors did everyone count?",
-    "body": [
-     "Compare counts around the room",
-     "Give the real count, and check each handle on the way out"
+    "teach": [
+      "Run Senses Unsensed before a talk on the senses in design, as the first run did",
+      "Follow with Scentmap, Doors and 360 View for a whole session of drawing without looking",
+      "Laugh about the results together: nobody draws well blind"
     ],
-    "time": "1:00",
-    "who": "Whole room",
-    "notes": "The original slide ends at the handles. Giving the real count is one way to close."
-   }
-  ],
-  "teach": [
-   "Run Doors with Senses Unsensed, Scentmap and 360 View, as the first run did",
-   "Longer: walk the route together afterwards and check each door",
-   "Talk about who doors are hard for: heavy doors and round knobs shut some people out"
-  ],
-  "learn": [
-   "Close your eyes and count the doors between your front door and your bed",
-   "Walk the route and check your count and each handle",
-   "Redesign the door handle you like least"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "People walk through doors all day without seeing them. Counting from memory shows how little of a familiar route people actually notice."
- },
- {
-  "out": "design-magic-17-360-view.pptx",
-  "name": "360 View",
-  "series": "Design Magic",
-  "seq": "workshop 17 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 17 OF 22",
-  "goal": "Draw the view behind you without turning around, then turn and see who was right.",
-  "facts": "About 5 min  ·  Any size  ·  Solo",
-  "time": "5 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "Paper and a pen for everyone.",
-  "tags": "five-minute  ·  playful + creative  ·  standalone",
-  "prep": [
-   "Hand out paper and pens",
-   "Check that everyone has a wall or a view worth drawing behind their seat"
-  ],
-  "total": "5:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Draw",
-    "title": "Draw the view behind you without looking",
-    "body": [
-     "Picture what you would see if you turned 180 degrees",
-     "Draw that view from memory",
-     "No looking!"
+    "learn": [
+      "Draw your keys or a bottle cap with your eyes closed",
+      "Compare the drawing with the object and circle what your hand got right",
+      "Try a new object every day for a week"
     ],
-    "time": "3:00",
-    "who": "Alone",
-    "notes": "The slide's title is '360', and the task is the view 180 degrees behind you. Watch for people sneaking a look. Times are a suggestion; the slide gives none."
-   },
-   {
-    "type": "share",
-    "short": "Check",
-    "title": "Who was right about the view behind you?",
-    "body": [
-     "Turn around and compare your drawing with the real view",
-     "What did you remember, and what did you invent?"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Designers lean on their eyes. Drawing by touch makes people notice the weight, edges and texture of an object they usually skip."
+  },
+  {
+    "out": "design-magic-15-scentmap.pptx",
+    "name": "Scentmap",
+    "series": "Design Magic",
+    "seq": "workshop 15 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 15 OF 22",
+    "goal": "List every smell here, in the hallways and on your way home, then ask whether you could find your way by smell.",
+    "facts": "About 5 min  ·  Any size  ·  Solo",
+    "time": "5 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "Paper and a pen for everyone.",
+    "tags": "five-minute  ·  playful + creative  ·  standalone",
+    "prep": [
+      "Hand out paper and pens",
+      "Name your own building's hallways, stairs and elevators on the slide, so the prompts fit your space"
     ],
-    "time": "2:00",
-    "who": "Whole room",
-    "notes": "The slide ends on the question: who was right? Ask a few people to hold up their drawings next to the real view."
-   }
-  ],
-  "teach": [
-   "Run 360 View with Senses Unsensed, Scentmap and Doors, as the first run did",
-   "Longer: draw the view again at the end of the session and compare the two drawings",
-   "Ask what people remember first: big shapes, colors, people or signs"
-  ],
-  "learn": [
-   "Draw the room behind your desk without turning around",
-   "Turn around and circle what you got wrong",
-   "Draw a place you visit every day from memory, and again a week later"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "People sit in a room for weeks and still can't draw the wall behind them. The quick reveal shows how much of a space people really notice."
- },
- {
-  "out": "design-magic-18-look-back-look-now-look-forward.pptx",
-  "name": "Look Back / Look Now / Look Forward",
-  "series": "Design Magic",
-  "seq": "workshop 18 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 18 OF 22",
-  "goal": "Close the semester by looking back at where you started, at where you are now and at where you're going.",
-  "facts": "About 15 min  ·  Any size  ·  Solo, then pairs",
-  "time": "15 min",
-  "size": "Any size",
-  "mode": "Solo + pairs",
-  "materials": "Paper and a pen for everyone, and a slide listing the semester's speakers and workshops.",
-  "tags": "serious",
-  "prep": [
-   "Make one slide that lists every speaker and workshop from the semester, as a memory aid",
-   "Hand out paper and pens",
-   "Plan the reflection as the last workshop of the course"
-  ],
-  "total": "15:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Look back",
-    "title": "Look back at the semester",
-    "body": [
-     "Draw one thing for each speaker: an object, a space, a squiggle",
-     "Try to remember every speaker",
-     "Write down your favorite workshop",
-     "Write down the top 3 ideas you will remember from the class"
+    "total": "5:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Smell",
+        "title": "List every smell you can",
+        "body": [
+          "List or draw every smell you smell right now",
+          "List every smell in the hallways, stairs and elevator of this building",
+          "List every smell on your way home"
+        ],
+        "time": "3:00",
+        "who": "Alone",
+        "notes": "The original slide named the building the class met in; use your own building's name. Times are a suggestion; the slide gives none."
+      },
+      {
+        "type": "share",
+        "short": "Navigate",
+        "title": "Could you find your way here by smell alone?",
+        "body": [
+          "Which smells mark a turn or a doorway on your route?",
+          "Which smells would you design into a building on purpose?"
+        ],
+        "time": "2:00",
+        "who": "Whole room",
+        "notes": "The slide's last line asks whether you could make your way here just based on smell. Ask a few people to walk the room through their route, smell by smell."
+      }
     ],
-    "time": "5:00",
-    "who": "Alone",
-    "notes": "In the first run, the list of the semester's speakers and workshops went up only after people had tried to remember on their own. All times here are a suggestion; the slides give none."
-   },
-   {
-    "type": "you",
-    "short": "Look now",
-    "title": "Look at where you are now",
-    "body": [
-     "How have your interests changed as a designer?",
-     "What new skills do you have now?",
-     "What kind of design are you pretty sure you don't want to pursue?",
-     "What do you want to do more of?"
+    "teach": [
+      "Run Scentmap with Senses Unsensed, Doors and 360 View, as the first run did",
+      "Longer: walk the hallway together and add smells to each list",
+      "Ask which smells people like and dislike: smell is personal"
     ],
-    "time": "4:00",
-    "who": "Alone",
-    "notes": "Give people permission to rule things out: knowing what you don't want is progress."
-   },
-   {
-    "type": "you",
-    "short": "Look forward",
-    "title": "Look forward to your future",
-    "body": [
-     "Draw yourself at your first job after graduating",
-     "Draw the house you hope to live in at age 30",
-     "Draw the most prized possession you hope to own at 40",
-     "Write what you hope people say at your 50th birthday party"
+    "learn": [
+      "List every smell on your walk to work or school",
+      "Draw the route as a map of smells and see if a friend could follow the map",
+      "Notice how shops and hotels use smell on purpose"
     ],
-    "time": "4:00",
-    "who": "Alone",
-    "notes": "The first slide adds that the first-job drawing can be anything. Keep the mood light; these are hopes, not plans."
-   },
-   {
-    "type": "share",
-    "short": "Share",
-    "title": "What will you carry forward from the class?",
-    "body": [
-     "Show a partner one drawing from each part",
-     "Read your top 3 ideas aloud"
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Buildings are designed mostly for the eyes, but people remember places by smell too. A smell map shows how much the nose already knows about a familiar route."
+  },
+  {
+    "out": "design-magic-16-doors.pptx",
+    "name": "Doors",
+    "series": "Design Magic",
+    "seq": "workshop 16 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 16 OF 22",
+    "goal": "Eyes closed, count the doors from outside to this room, say which way each swings, and draw the handles.",
+    "facts": "About 5 min  ·  Any size  ·  Solo",
+    "time": "5 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "Paper and a pen for everyone.",
+    "tags": "five-minute  ·  playful + creative  ·  standalone",
+    "prep": [
+      "Hand out paper and pens",
+      "Walk the route from the building's entrance to the room yourself, and count the doors, so you can give the real answer"
     ],
-    "time": "2:00",
-    "who": "In pairs",
-    "notes": "The original slides end at Look Forward. A short share is one way to close the semester."
-   }
-  ],
-  "teach": [
-   "Run Look Back / Look Now / Look Forward in the last session of any course",
-   "Short on time: do only Look Back. Longer: give each part 10 minutes",
-   "Collect the favorite-workshop answers: they show what to keep next time"
-  ],
-  "learn": [
-   "At the end of a project, a term or a year, answer all three sets of prompts in a notebook",
-   "Reread the answers a year later and see what came true",
-   "Use the Look Now answers to choose your next class, job or project"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "The last workshop of the semester. Remembering the term, taking stock and imagining the future in one sitting helps students see how far they've come."
- },
- {
-  "out": "design-magic-19-weekly-doodle-reflection.pptx",
-  "name": "Weekly Doodle Reflection",
-  "series": "Design Magic",
-  "seq": "workshop 19 of 22",
-  "kicker": "DESIGN MAGIC  ·  WORKSHOP 19 OF 22",
-  "goal": "Capture each week of class in one doodle and a short microblog post.",
-  "facts": "About 5 min  ·  Any size  ·  Solo",
-  "time": "5 min",
-  "size": "Any size",
-  "mode": "Solo",
-  "materials": "A doodle sheet or sketchbook and a phone for everyone, and a class site where people post.",
-  "tags": "five-minute",
-  "prep": [
-   "Print a doodle sheet for each class: space to draw, plus two questions",
-   "Add a printed code on the sheet that opens the class's posting page",
-   "Hand out the sheets at the start of class, so people can doodle during the class",
-   "Set up a place to post on your class's learning platform"
-  ],
-  "total": "5:00",
-  "steps": [
-   {
-    "type": "you",
-    "short": "Draw",
-    "title": "Finish your doodle from today's class",
-    "body": [
-     "Draw your thoughts from today on the doodle sheet",
-     "Feel free to draw outside the lines",
-     "Add this week's drawing prompt, if there is one"
+    "total": "5:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Count",
+        "title": "Count the doors from outside to this room",
+        "body": [
+          "Close your eyes",
+          "List the number of doors between the building's entrance and here",
+          "List which way each door swings"
+        ],
+        "time": "2:00",
+        "who": "Eyes closed",
+        "notes": "The original slide named the class's building; use your own. Times are a suggestion; the slide gives none."
+      },
+      {
+        "type": "you",
+        "short": "Handles",
+        "title": "Draw the handle on each door",
+        "body": [
+          "Draw every handle you can remember",
+          "Push bar, knob, lever or pull?"
+        ],
+        "time": "2:00",
+        "who": "Alone",
+        "notes": "The slide puts 'close your eyes' first and 'draw their handles' last. Whether people draw with eyes open or closed is up to you; either way, no looking at the room's own door."
+      },
+      {
+        "type": "share",
+        "short": "Check",
+        "title": "How many doors did everyone count?",
+        "body": [
+          "Compare counts around the room",
+          "Give the real count, and check each handle on the way out"
+        ],
+        "time": "1:00",
+        "who": "Whole room",
+        "notes": "The original slide ends at the handles. Giving the real count is one way to close."
+      }
     ],
-    "time": "2:00",
-    "who": "Alone",
-    "notes": "People doodle all through the class; these five minutes are for finishing and posting. Later weeks in the first run added a drawing prompt, such as draw something shaded, or draw something in perspective."
-   },
-   {
-    "type": "you",
-    "short": "Write",
-    "title": "Answer the two reflection questions",
-    "body": [
-     "What did you learn about yourself today?",
-     "What did you learn about design today?"
+    "teach": [
+      "Run Doors with Senses Unsensed, Scentmap and 360 View, as the first run did",
+      "Longer: walk the route together afterwards and check each door",
+      "Talk about who doors are hard for: heavy doors and round knobs shut some people out"
     ],
-    "time": "2:00",
-    "who": "Alone",
-    "notes": "These are the questions on the first run's doodle sheet. Some weeks swapped in a themed question, like which optical illusion you would turn into a room."
-   },
-   {
-    "type": "you",
-    "short": "Post",
-    "title": "Post your doodle and a short microblog",
-    "body": [
-     "Photograph or scan the doodle sheet",
-     "Upload the doodle to your class's learning platform",
-     "Type a short microblog post about the week"
+    "learn": [
+      "Close your eyes and count the doors between your front door and your bed",
+      "Walk the route and check your count and each handle",
+      "Redesign the door handle you like least"
     ],
-    "time": "1:00",
-    "who": "Alone",
-    "notes": "The last slide of every class read: upload your doodles now. Write them, finish them, post them. Ask for the upload before anyone leaves."
-   }
-  ],
-  "teach": [
-   "End every class with the doodle, so the doodle becomes a weekly ritual",
-   "Ask for the upload before people leave. In the first run, missing doodles led to a new rule in the fifth class: upload before you go.",
-   "Read the uploads each week to see what stuck"
-  ],
-  "learn": [
-   "Keep a sketchbook page for each week of a class, a job or a project",
-   "Answer the two questions every week: what did you learn about yourself, and about design?",
-   "Reread the pages at the end of the term and pick the doodle that says the most"
-  ],
-  "made_by": "Wyatt Roy",
-  "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Closes every class. One doodle and a few lines a week build a record of the semester, and a habit of reflecting, in very little time."
- }
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "People walk through doors all day without seeing them. Counting from memory shows how little of a familiar route people actually notice."
+  },
+  {
+    "out": "design-magic-17-360-view.pptx",
+    "name": "360 View",
+    "series": "Design Magic",
+    "seq": "workshop 17 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 17 OF 22",
+    "goal": "Draw the view behind you without turning around, then turn and see who was right.",
+    "facts": "About 5 min  ·  Any size  ·  Solo",
+    "time": "5 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "Paper and a pen for everyone.",
+    "tags": "five-minute  ·  playful + creative  ·  standalone",
+    "prep": [
+      "Hand out paper and pens",
+      "Check that everyone has a wall or a view worth drawing behind their seat"
+    ],
+    "total": "5:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Draw",
+        "title": "Draw the view behind you without looking",
+        "body": [
+          "Picture what you would see if you turned 180 degrees",
+          "Draw that view from memory",
+          "No looking!"
+        ],
+        "time": "3:00",
+        "who": "Alone",
+        "notes": "The slide's title is '360', and the task is the view 180 degrees behind you. Watch for people sneaking a look. Times are a suggestion; the slide gives none."
+      },
+      {
+        "type": "share",
+        "short": "Check",
+        "title": "Who was right about the view behind you?",
+        "body": [
+          "Turn around and compare your drawing with the real view",
+          "What did you remember, and what did you invent?"
+        ],
+        "time": "2:00",
+        "who": "Whole room",
+        "notes": "The slide ends on the question: who was right? Ask a few people to hold up their drawings next to the real view."
+      }
+    ],
+    "teach": [
+      "Run 360 View with Senses Unsensed, Scentmap and Doors, as the first run did",
+      "Longer: draw the view again at the end of the session and compare the two drawings",
+      "Ask what people remember first: big shapes, colors, people or signs"
+    ],
+    "learn": [
+      "Draw the room behind your desk without turning around",
+      "Turn around and circle what you got wrong",
+      "Draw a place you visit every day from memory, and again a week later"
+    ],
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "People sit in a room for weeks and still can't draw the wall behind them. The quick reveal shows how much of a space people really notice."
+  },
+  {
+    "out": "design-magic-18-look-back-look-now-look-forward.pptx",
+    "name": "Look Back / Look Now / Look Forward",
+    "series": "Design Magic",
+    "seq": "workshop 18 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 18 OF 22",
+    "goal": "Close the semester by looking back at where you started, at where you are now and at where you're going.",
+    "facts": "About 15 min  ·  Any size  ·  Solo, then pairs",
+    "time": "15 min",
+    "size": "Any size",
+    "mode": "Solo + pairs",
+    "materials": "Paper and a pen for everyone, and a slide listing the semester's speakers and workshops.",
+    "tags": "serious",
+    "prep": [
+      "Make one slide that lists every speaker and workshop from the semester, as a memory aid",
+      "Hand out paper and pens",
+      "Plan the reflection as the last workshop of the course"
+    ],
+    "total": "15:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Look back",
+        "title": "Look back at the semester",
+        "body": [
+          "Draw one thing for each speaker: an object, a space, a squiggle",
+          "Try to remember every speaker",
+          "Write down your favorite workshop",
+          "Write down the top 3 ideas you will remember from the class"
+        ],
+        "time": "5:00",
+        "who": "Alone",
+        "notes": "In the first run, the list of the semester's speakers and workshops went up only after people had tried to remember on their own. All times here are a suggestion; the slides give none."
+      },
+      {
+        "type": "you",
+        "short": "Look now",
+        "title": "Look at where you are now",
+        "body": [
+          "How have your interests changed as a designer?",
+          "What new skills do you have now?",
+          "What kind of design are you pretty sure you don't want to pursue?",
+          "What do you want to do more of?"
+        ],
+        "time": "4:00",
+        "who": "Alone",
+        "notes": "Give people permission to rule things out: knowing what you don't want is progress."
+      },
+      {
+        "type": "you",
+        "short": "Look forward",
+        "title": "Look forward to your future",
+        "body": [
+          "Draw yourself at your first job after graduating",
+          "Draw the house you hope to live in at age 30",
+          "Draw the most prized possession you hope to own at 40",
+          "Write what you hope people say at your 50th birthday party"
+        ],
+        "time": "4:00",
+        "who": "Alone",
+        "notes": "The first slide adds that the first-job drawing can be anything. Keep the mood light; these are hopes, not plans."
+      },
+      {
+        "type": "share",
+        "short": "Share",
+        "title": "What will you carry forward from the class?",
+        "body": [
+          "Show a partner one drawing from each part",
+          "Read your top 3 ideas aloud"
+        ],
+        "time": "2:00",
+        "who": "In pairs",
+        "notes": "The original slides end at Look Forward. A short share is one way to close the semester."
+      }
+    ],
+    "teach": [
+      "Run Look Back / Look Now / Look Forward in the last session of any course",
+      "Short on time: do only Look Back. Longer: give each part 10 minutes",
+      "Collect the favorite-workshop answers: they show what to keep next time"
+    ],
+    "learn": [
+      "At the end of a project, a term or a year, answer all three sets of prompts in a notebook",
+      "Reread the answers a year later and see what came true",
+      "Use the Look Now answers to choose your next class, job or project"
+    ],
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "The last workshop of the semester. Remembering the term, taking stock and imagining the future in one sitting helps students see how far they've come."
+  },
+  {
+    "out": "design-magic-19-weekly-doodle-reflection.pptx",
+    "name": "Weekly Doodle Reflection",
+    "series": "Design Magic",
+    "seq": "workshop 19 of 22",
+    "kicker": "DESIGN MAGIC  ·  WORKSHOP 19 OF 22",
+    "goal": "Capture each week of class in one doodle and a short microblog post.",
+    "facts": "About 5 min  ·  Any size  ·  Solo",
+    "time": "5 min",
+    "size": "Any size",
+    "mode": "Solo",
+    "materials": "A doodle sheet or sketchbook and a phone for everyone, and a class site where people post.",
+    "tags": "five-minute",
+    "prep": [
+      "Print a doodle sheet for each class: space to draw, plus two questions",
+      "Add a printed code on the sheet that opens the class's posting page",
+      "Hand out the sheets at the start of class, so people can doodle during the class",
+      "Set up a place to post on your class's learning platform"
+    ],
+    "total": "5:00",
+    "steps": [
+      {
+        "type": "you",
+        "short": "Draw",
+        "title": "Finish your doodle from today's class",
+        "body": [
+          "Draw your thoughts from today on the doodle sheet",
+          "Feel free to draw outside the lines",
+          "Add this week's drawing prompt, if there is one"
+        ],
+        "time": "2:00",
+        "who": "Alone",
+        "notes": "People doodle all through the class; these five minutes are for finishing and posting. Later weeks in the first run added a drawing prompt, such as draw something shaded, or draw something in perspective."
+      },
+      {
+        "type": "you",
+        "short": "Write",
+        "title": "Answer the two reflection questions",
+        "body": [
+          "What did you learn about yourself today?",
+          "What did you learn about design today?"
+        ],
+        "time": "2:00",
+        "who": "Alone",
+        "notes": "These are the questions on the first run's doodle sheet. Some weeks swapped in a themed question, like which optical illusion you would turn into a room."
+      },
+      {
+        "type": "you",
+        "short": "Post",
+        "title": "Post your doodle and a short microblog",
+        "body": [
+          "Photograph or scan the doodle sheet",
+          "Upload the doodle to your class's learning platform",
+          "Type a short microblog post about the week"
+        ],
+        "time": "1:00",
+        "who": "Alone",
+        "notes": "The last slide of every class read: upload your doodles now. Write them, finish them, post them. Ask for the upload before anyone leaves."
+      }
+    ],
+    "teach": [
+      "End every class with the doodle, so the doodle becomes a weekly ritual",
+      "Ask for the upload before people leave. In the first run, missing doodles led to a new rule in the fifth class: upload before you go.",
+      "Read the uploads each week to see what stuck"
+    ],
+    "learn": [
+      "Keep a sketchbook page for each week of a class, a job or a project",
+      "Answer the two questions every week: what did you learn about yourself, and about design?",
+      "Reread the pages at the end of the term and pick the doodle that says the most"
+    ],
+    "made_by": "Wyatt Roy",
+    "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
+    "cover_notes": "Closes every class. One doodle and a few lines a week build a record of the semester, and a habit of reflecting, in very little time."
+  }
 ]

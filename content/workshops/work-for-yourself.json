@@ -364,7 +364,7 @@
    {
     "type": "share",
     "short": "Feasible?",
-    "title": "Does that hourly wage seem feasible?",
+    "title": "Does your hourly wage seem feasible?",
     "body": [
      "Would you need to find a project every month?",
      "Or could one project a year be enough?",

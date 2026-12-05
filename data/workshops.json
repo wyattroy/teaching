@@ -387,8 +387,8 @@
   "pdf": "decks/design-magic-09-homescreen-tour.pdf"
  },
  {
-  "slug": "design-magic-10-design-them-a-new-case",
-  "name": "Design Them a New Case",
+  "slug": "design-magic-10-design-your-partner-a-phone-case",
+  "name": "Design Your Partner a Phone Case",
   "series": "Design Magic",
   "seriesSlug": "design-magic",
   "n": 10,
@@ -417,8 +417,8 @@
     "who": "In pairs"
    }
   ],
-  "pptx": "decks/design-magic-10-design-them-a-new-case.pptx",
-  "pdf": "decks/design-magic-10-design-them-a-new-case.pdf"
+  "pptx": "decks/design-magic-10-design-your-partner-a-phone-case.pptx",
+  "pdf": "decks/design-magic-10-design-your-partner-a-phone-case.pdf"
  },
  {
   "slug": "design-magic-11-start-an-airline",
@@ -3072,7 +3072,7 @@
    },
    {
     "type": "share",
-    "title": "Does that hourly wage seem feasible?",
+    "title": "Does your hourly wage seem feasible?",
     "time": "2:00",
     "who": "Whole room"
    }

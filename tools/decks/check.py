@@ -8,6 +8,7 @@ REQ = ["out", "name", "series", "kicker", "goal", "facts", "time", "size", "mode
        "tags", "prep", "total", "steps", "teach", "learn", "made_by", "first_run", "cover_notes"]
 STEP_REQ = ["type", "short", "title", "body", "time", "who", "notes"]
 VAGUE = re.compile(r"\b(it|its|it's)\b", re.I)          # never in a title, label, short or value
+NAME_VAGUE = re.compile(r"\b(it|its|it's|them|they|this|that|these|those)\b", re.I)  # never in a workshop name
 VAGUE_END = re.compile(r"\b(this|that|these|those|them)[.?!]*$", re.I)
 TIME = re.compile(r"^\d{1,3}:\d\d$")            # m:ss
 TIME_ANY = re.compile(r"^(\d{1,3}:\d\d|\d{1,2}:\d\d:\d\d|Day \d)$")  # also h:mm:ss or Day N
@@ -34,6 +35,7 @@ def check(d):
     for where, t in labels:
         if VAGUE.search(t): E(f"{where} uses 'it' without naming the thing: {t!r}")
         if VAGUE_END.search(t): E(f"{where} ends on a vague word: {t!r}")
+    if NAME_VAGUE.search(d["name"]): E(f"name leans on a pronoun; name the thing: {d['name']!r}")
     # body text: flag a bullet that starts or ends on 'it'
     bodies = [("prep", d["prep"]), ("teach", d["teach"]), ("learn", d["learn"])] + \
              [(f"step{i}.body", s.get("body", [])) for i, s in enumerate(d["steps"], 1)]
