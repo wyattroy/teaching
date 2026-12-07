@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="teach">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup A: Corner Shop | Workshop Library redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+:root { --ink: #17171C; --muted: #5B5B66; --line: #ECE6E0; --page: #FFF8F3; --accent: #E0245E; --accent-soft: #FFE3EC; }
+html[data-mode="learn"] { --page: #F0FBF8; --accent: #007F73; --accent-soft: #CFF5EC; }
+body { font-family: Poppins, system-ui, sans-serif; color: var(--ink); background: var(--page); transition: background .3s; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+
+/* header */
+header { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; height: 76px; }
+.logo { font-weight: 800; font-size: 20px; letter-spacing: -.02em; text-decoration: none; color: var(--ink); display: flex; gap: 10px; align-items: center; }
+.logo i { width: 30px; height: 30px; border-radius: 9px; background: conic-gradient(#FF5FA2 0 25%, #FFD23F 0 50%, #3EC6A8 0 75%, #5B8CFF 0); }
+nav { display: flex; gap: 22px; justify-content: flex-end; align-items: center; font-weight: 500; }
+nav a { color: var(--ink); text-decoration: none; }
+.bag { position: relative; display: inline-flex; gap: 8px; align-items: center; padding: 9px 16px; border-radius: 999px; background: var(--ink); color: #fff !important; }
+.bag b { position: absolute; top: -6px; right: -6px; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; background: var(--accent); color: #fff; font-size: 12px; display: grid; place-items: center; }
+
+/* the big switch */
+.switch { display: flex; align-items: center; gap: 12px; }
+.switch > span { font-weight: 600; color: var(--muted); }
+.seg { position: relative; display: grid; grid-template-columns: 1fr 1fr; padding: 5px; border-radius: 999px; background: #F1ECE7; border: 2px solid var(--ink); }
+.seg::before { content: ""; position: absolute; top: 5px; bottom: 5px; left: 5px; width: calc(50% - 5px); border-radius: 999px; background: var(--accent); transition: transform .3s cubic-bezier(.3,1.4,.5,1), background .3s; }
+html[data-mode="learn"] .seg::before { transform: translateX(100%); }
+.seg button { position: relative; border: 0; background: none; padding: 10px 26px; font-weight: 800; font-size: 17px; letter-spacing: .02em; text-transform: uppercase; border-radius: 999px; transition: color .2s; }
+.seg button[aria-pressed="true"] { color: #fff; }
+
+/* hero carousel */
+.hero { margin: 28px auto 8px; }
+.car { position: relative; border-radius: 28px; overflow: hidden; background: var(--slide-bg, #FFD23F); transition: background .5s; }
+.tagline { flex-wrap: wrap; position: absolute; z-index: 2; top: 22px; left: 32px; display: inline-flex; gap: 8px; align-items: center; background: #fff; border-radius: 999px; padding: 7px 16px; font-weight: 600; font-size: 14px; box-shadow: 0 2px 0 var(--ink); border: 2px solid var(--ink); }
+.tagline b { color: var(--accent); }
+.slide { grid-template-columns: 1.1fr .9fr; align-items: center; min-height: 380px; padding: 70px 48px 48px; gap: 24px; }
+.slide.on { animation: rise .5s both; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+.slide small { font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 13px; }
+.slide h2 { font-size: clamp(32px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.03em; margin: 10px 0 14px; font-weight: 800; }
+.slide p { font-size: 19px; margin: 0 0 26px; max-width: 30ch; }
+.slide .art { justify-self: center; width: min(320px, 100%); filter: drop-shadow(8px 10px 0 rgba(23,23,28,.15)); }
+.slide .art svg { animation: float 5s ease-in-out infinite; }
+@keyframes float { 50% { transform: translateY(-10px) rotate(-2deg); } }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; text-decoration: none; border: 0; }
+.btn.ghost { background: #fff; color: var(--ink); border: 2px solid var(--ink); }
+.car-ctl { position: absolute; bottom: 20px; right: 28px; display: flex; gap: 10px; align-items: center; }
+.car-ctl [data-dots] { display: flex; gap: 6px; margin-right: 6px; }
+.car-ctl [data-dot] { width: 10px; height: 10px; border-radius: 5px; border: 2px solid var(--ink); background: transparent; padding: 0; transition: width .3s; }
+.car-ctl [data-dot][aria-current="true"] { width: 28px; background: var(--ink); }
+.arrow { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--ink); background: #fff; font-size: 20px; font-weight: 700; }
+
+/* filter bar */
+.filters { position: sticky; top: 76px; z-index: 30; background: var(--page); padding: 16px 0 10px; transition: background .3s; }
+.frow { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.pill { display: inline-flex; gap: 8px; align-items: center; padding: 11px 18px; border-radius: 999px; border: 1.5px solid #D8D0C8; background: #fff; font-weight: 600; font-size: 15px; }
+.pill:hover, [data-dd].open .pill { border-color: var(--ink); }
+.pill .n { background: var(--accent); color: #fff; border-radius: 999px; font-size: 12px; min-width: 20px; height: 20px; display: inline-grid; place-items: center; }
+.pill .chev { transition: transform .2s; }
+[data-dd].open .chev { transform: rotate(180deg); }
+.dd-menu { background: #fff; border-radius: 18px; padding: 10px; box-shadow: 0 16px 40px rgba(23,23,28,.16); border: 1px solid var(--line); }
+.opt { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; cursor: pointer; font-weight: 500; }
+.opt:hover { background: var(--accent-soft); }
+.opt input { width: 18px; height: 18px; accent-color: var(--accent); }
+.opt small { color: var(--muted); }
+.spacer { flex: 1; }
+.count { color: var(--muted); font-weight: 500; }
+select.pill { appearance: none; padding-right: 18px; }
+[data-active] { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.active-chip { border: 0; background: var(--accent-soft); color: var(--ink); border-radius: 999px; padding: 6px 12px; font-weight: 600; font-size: 14px; }
+.clear-all { border: 0; background: none; text-decoration: underline; font-weight: 600; }
+
+/* grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px 22px; padding: 14px 0 80px; }
+.tile { position: relative; }
+.tile a.cover { display: block; position: relative; aspect-ratio: 1; border-radius: 22px; background: var(--bg); overflow: hidden; color: var(--ink); text-decoration: none; }
+.tile .art { position: absolute; inset: 14% 14% 10%; transition: transform .35s cubic-bezier(.3,1.4,.5,1); }
+.tile:hover .art, .tile:focus-within .art { transform: scale(1.06) rotate(-3deg) translateY(-18%); }
+.badges { position: absolute; top: 12px; left: 12px; display: flex; gap: 6px; z-index: 2; }
+.badge { background: #fff; border-radius: 999px; padding: 4px 10px; font-size: 12px; font-weight: 700; }
+.badge.alone { background: var(--ink); color: #fff; }
+.peek { position: absolute; left: 10px; right: 10px; bottom: 10px; background: #fff; border-radius: 16px; padding: 14px 16px; transform: translateY(calc(100% + 12px)); transition: transform .3s cubic-bezier(.2,.8,.2,1); font-size: 14px; line-height: 1.4; }
+.tile:hover .peek, .tile:focus-within .peek { transform: none; }
+.peek p { margin: 0 0 8px; }
+.peek .make { display: flex; gap: 8px; margin: 0; font-weight: 600; }
+.peek .make b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--deep); }
+.peek .make::before { content: ""; flex: none; width: 18px; height: 18px; margin-top: 1px; border-radius: 5px; background: var(--pop); border: 2px solid var(--ink); }
+.quick { position: absolute; top: 10px; right: 10px; z-index: 3; width: 42px; height: 42px; border-radius: 50%; border: 2px solid var(--ink); background: #fff; font-size: 22px; font-weight: 700; display: grid; place-items: center; line-height: 1; transition: transform .2s; }
+.quick:hover { transform: scale(1.1); }
+.quick[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.quick[aria-pressed="true"] .plus { transform: rotate(45deg); }
+.plus { display: inline-block; transition: transform .2s; }
+.info { padding: 12px 4px 0; }
+.info .series { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.info h3 { margin: 2px 0 4px; font-size: 19px; letter-spacing: -.01em; }
+.info h3 a { color: inherit; text-decoration: none; }
+.meta { display: flex; gap: 10px; align-items: center; color: var(--muted); font-size: 14px; font-weight: 500; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--deep); }
+.empty { text-align: center; padding: 60px; font-size: 18px; }
+
+/* drawer */
+.drawer { background: #fff; padding: 28px; border-radius: 28px 0 0 28px; }
+.drawer h2 { margin: 0 0 6px; font-size: 26px; }
+.drawer fieldset { border: 0; padding: 0; margin: 22px 0; }
+.drawer legend { font-weight: 800; margin-bottom: 8px; }
+.drawer .close { position: absolute; top: 22px; right: 22px; width: 42px; height: 42px; border-radius: 50%; border: 2px solid var(--ink); background: #fff; font-size: 20px; }
+.drawer .foot { position: sticky; bottom: -28px; background: #fff; padding: 16px 0 28px; display: flex; gap: 10px; }
+.legend-feel { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); font-weight: 600; margin-top: 4px; }
+.legend-feel span { display: inline-flex; gap: 6px; align-items: center; }
+.legend-feel i { width: 14px; height: 14px; border-radius: 4px; }
+
+@media (max-width: 820px) {
+  .bar { grid-template-columns: 1fr auto; height: auto; padding: 12px 0; }
+  .switch { grid-column: 1 / -1; grid-row: 2; justify-content: center; }
+  nav a:not(.bag) { display: none; }
+  .filters { top: 124px; }
+  .tagline { position: static; margin: 18px 18px 0; }
+  .slide { grid-template-columns: 1fr; padding: 20px 24px 80px; }
+  .slide .art { width: 180px; grid-row: 1; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#"><i aria-hidden="true"></i>Workshop Library</a>
+    <div class="switch" role="group" aria-label="I want to">
+      <span>I want to</span>
+      <div class="seg"><button type="button" data-mode-btn="teach">Teach</button><button type="button" data-mode-btn="learn">Learn</button></div>
+    </div>
+    <nav><a href="#">Series</a><a href="#">Syllabuses</a><a class="bag" href="#" data-bag>My class <b data-bag-count hidden>0</b></a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" aria-label="Featured workshops">
+    <div class="car" data-carousel>
+      <p class="tagline"><b>97 free workshops.</b><span class="teach-only">Pick one, run it Monday.</span><span class="learn-only">Pick one, try it tonight.</span></p>
+      <div data-slides></div>
+      <div class="car-ctl"><div data-dots></div><button type="button" class="arrow" data-prev aria-label="Previous featured workshop">‹</button><button type="button" class="arrow" data-next aria-label="Next featured workshop">›</button></div>
+    </div>
+  </section>
+
+  <section class="filters" aria-label="Filter workshops">
+    <div class="frow">
+      <div data-dd="time"><button type="button" class="pill" data-dd-btn aria-expanded="false">Time <span class="n" data-dd-n hidden></span><span class="chev">▾</span></button><div class="dd-menu" data-options="time"></div></div>
+      <div data-dd="size"><button type="button" class="pill" data-dd-btn aria-expanded="false">Group size <span class="n" data-dd-n hidden></span><span class="chev">▾</span></button><div class="dd-menu" data-options="size"></div></div>
+      <div data-dd="topic"><button type="button" class="pill" data-dd-btn aria-expanded="false">Topic <span class="n" data-dd-n hidden></span><span class="chev">▾</span></button><div class="dd-menu" data-options="topic"></div></div>
+      <button type="button" class="pill" data-open-drawer>More filters <span class="n" data-more-n hidden></span></button>
+      <span class="spacer"></span>
+      <span class="count"><span data-count>16</span> workshops</span>
+      <label><span class="sr">Sort workshops</span><select class="pill" data-sort><option value="featured">Sort: Featured</option><option value="short">Sort: Shortest first</option></select></label>
+    </div>
+    <div data-active></div>
+  </section>
+
+  <div class="grid" data-grid></div>
+  <p class="empty" data-empty hidden>No workshops match these filters. <button type="button" class="btn ghost" data-clear>Clear filters</button></p>
+</main>
+
+<div class="scrim" data-close-drawer></div>
+<aside class="drawer" aria-label="More filters">
+  <button type="button" class="close" data-close-drawer aria-label="Close filters">✕</button>
+  <h2>More filters</h2>
+  <fieldset><legend>Feel</legend><div data-options="feel"></div>
+    <div class="legend-feel"><span><i style="background:hsl(350 92% 77%)"></i>Fun</span><span><i style="background:hsl(96 92% 77%)"></i>Playful</span><span><i style="background:hsl(266 92% 77%)"></i>Theoretical</span><span><i style="background:hsl(206 92% 77%)"></i>Serious</span></div></fieldset>
+  <fieldset><legend>Solo or group</legend><div data-options="solo"></div></fieldset>
+  <fieldset><legend>Materials</legend><div data-options="mat"></div></fieldset>
+  <div class="foot"><button type="button" class="btn" data-close-drawer>Show <span data-count>16</span> workshops</button><button type="button" class="btn ghost" data-clear>Clear</button></div>
+</aside>
+
+<script src="data.js"></script><script src="art.js"></script><script src="shared.js"></script>
+<script>
+var e = Mock.esc;
+Mock.init({
+  tile: function (w) {
+    return '<article class="tile" data-tile="' + w.slug + '" style="' + w.style + '">' +
+      '<button type="button" class="quick" data-add="' + w.slug + '" aria-pressed="false"><span class="plus" aria-hidden="true">+</span><span class="sr" data-add-label>Add to my class</span></button>' +
+      '<a class="cover" href="#" aria-label="' + e(w.name) + '">' +
+        '<span class="badges">' + w.badges.map(function (b) { return '<span class="badge">' + b + '</span>'; }).join("") +
+          (w.alone ? '<span class="badge alone learn-only">Works alone</span>' : '') + '</span>' +
+        '<span class="art">' + w.art + '</span>' +
+        '<span class="peek"><p>' + e(w.goal) + '</p><p class="make"><span><b>You\'ll make</b>' + e(w.makes) + '</span></p></span>' +
+      '</a>' +
+      '<div class="info"><div class="series">' + e(w.series) + '</div><h3><a href="#">' + e(w.name) + '</a></h3>' +
+      '<div class="meta"><span class="dot" title="' + w.feelLabel + '"></span>' + e(w.time) + ' · ' + e(w.size) + '</div></div></article>';
+  },
+  slide: function (w) {
+    return '<div class="slide" data-slide style="' + w.style + '"><div><small>' + e(w.series) + ' · ' + e(w.time) + '</small>' +
+      '<h2>' + e(w.name) + '</h2><p>' + e(w.hook) + '</p>' +
+      '<a class="btn" href="#"><span class="teach-only">See the run sheet</span><span class="learn-only">Try this workshop alone</span> →</a></div>' +
+      '<div class="art">' + w.art + '</div></div>';
+  }
+});
+</script>
+</body>
+</html>
