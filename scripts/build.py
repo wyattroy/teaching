@@ -354,7 +354,7 @@ def index_page(series, ws):
     body = f"""<h1 class="sr">Workshop Library</h1>
 <section class="wrap hero" aria-label="Featured workshops">
   <div class="car" data-carousel style="--slide-bg:{featured[0]['bg']}">
-    <p class="tagline"><b>{n} free workshops.</b> <span class="teach-only">Pick one, run it Monday.</span><span class="learn-only">Pick one, try it tonight.</span></p>
+    <p class="tagline"><b>{n} free workshops.</b> I created these to teach creativity and design! Tweak them, copy them, do them!</p>
     {slides}
     <div class="car-ctl" data-car-ctl hidden><div class="dots" data-dots></div>
       <button type="button" class="arrow" data-prev aria-label="Previous featured workshop">‹</button>
@@ -455,7 +455,7 @@ def workshop_page(w, prev, nxt, ws_by_name):
   <h3>{esc(st['title'])}</h3>
   {step_body(st)}
 </li>"""
-    notes = "".join(f"<li><b>{esc(st['title'])}.</b> {esc(st['notes'])}</li>" for st in w["steps"])
+    notes = "".join(f"<li><b>{esc(st['title'])}{'' if st['title'][-1:] in '.?!' else '.'}</b> {esc(st['notes'])}</li>" for st in w["steps"])
     slides = sorted(glob.glob(os.path.join(ROOT, "img", w["slug"], "*.jpg")),
                     key=lambda p: int(re.sub(r"\D", "", os.path.basename(p)) or 0))
     strip = ""
@@ -588,7 +588,7 @@ def syllabus_pages(sylls, ws_by_name):
   <h2><a href="{esc(y['slug'])}/">{esc(y['name'])}</a></h2>
   <p class="where">{esc(y['subtitle'])}</p><p>{esc(y['meta'])}</p></li>""" for y in sylls)
     body = f"""<div class="wrap page"><section class="page-head"><h1>Syllabuses</h1>
-<p class="lede">Full courses built from workshops like the ones in this library. These are proposals: they haven't been taught yet.</p></section>
+<p class="lede">Full courses I've built from workshops like these. These are proposals I haven't taught yet.</p></section>
 <ul class="series-list">{items}</ul></div>"""
     write("syllabuses/index.html", page("Syllabuses | Workshop Library", body, "../", "Course proposals.", "syllabuses"))
     root = "../../"

@@ -254,7 +254,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run with Harvard GSD students, October 2026.",
-  "cover_notes": "Ten prompts Wyatt uses with Claude: five for starting a project and five for working together. They give a beginner a strong first message and a way out when the work gets stuck."
+  "cover_notes": "Ten prompts I use with Claude: five for starting a project and five for working together. They give a beginner a strong first message and a way out when the work gets stuck."
  },
  {
   "out": "ai-agents-04-build-with-ai-cowork-artifacts.pptx",
@@ -338,7 +338,7 @@
   "series": "AI Agents Workshop",
   "seq": "workshop 5 of 6",
   "kicker": "AI AGENTS WORKSHOP  ·  WORKSHOP 5 OF 6",
-  "goal": "Improve what you built by testing the build and asking for changes.",
+  "goal": "Improve what you built by testing it and asking for changes.",
   "makes": "A better version of your build, tested and changed with Claude",
   "facts": "15 min  ·  Any size  ·  Solo",
   "time": "15 min",
@@ -417,7 +417,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run with Harvard GSD students, October 2026.",
-  "cover_notes": "Most of the work with AI happens after the first build. This workshop gives people one clear format for asking for changes, so every round makes the build better."
+  "cover_notes": "Most of the work with AI happens after the first build. This workshop gives people one format for asking for changes."
  },
  {
   "out": "ai-agents-06-share-and-final-tips.pptx",

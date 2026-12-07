@@ -73,7 +73,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Part of a job-search block in a portfolio class. Instead of sending another application, people plan small made things that prove they understand a company's work."
+  "cover_notes": "Part of a job-search block in a portfolio class. People plan insight gifts: small made things that show a company they understand its work."
  },
  {
   "out": "info-arch-19-cover-letter-melee.pptx",
@@ -391,7 +391,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "A five-minute opener after a critique. The teacher shows real changes made from the class's feedback, which closes the loop and shows what good revision looks like."
+  "cover_notes": "A five-minute opener after a critique. The teacher shows real changes made from the class's feedback, so the class sees its feedback put to use."
  },
  {
   "out": "info-arch-23-steal-like-a-designer.pptx",
@@ -466,7 +466,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "A short reference hunt before a portfolio rebuild. People look at portfolios that break the mold, then start a habit of saving and naming what they would borrow."
+  "cover_notes": "A short reference hunt before a portfolio rebuild. People look at unusual portfolios, then start a habit of saving and naming what they would borrow."
  },
  {
   "out": "info-arch-24-make-a-cup-of-tea.pptx",
@@ -554,7 +554,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Opens a class on designing with AI. A familiar task shows how much people leave unsaid, which is exactly what trips up an AI collaborator."
+  "cover_notes": "Opens a class on designing with AI. A familiar task shows how much people leave unsaid, and AI trips on the same gaps."
  },
  {
   "out": "info-arch-25-ux-experience-audit-field-trip.pptx",
@@ -562,7 +562,7 @@
   "series": "Information Architecture",
   "seq": "workshop 25 of 34",
   "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 25 OF 34",
-  "goal": "Audit the experience at a place nearby, then score the place on desirability, feasibility and viability.",
+  "goal": "Audit the experience at a place nearby, then score it on desirability, feasibility and viability.",
   "makes": "An experience audit of a nearby place, scored on three measures",
   "facts": "60 min  ·  Pairs  ·  Pairs + group",
   "time": "60 min",
@@ -722,7 +722,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Data visualization from data the room makes itself. Everyone answers a sleep survey, then turns the results into a plain graph and a poetic graphic, and learns how each one persuades."
+  "cover_notes": "Data visualization from data the room makes itself. Everyone answers a sleep survey, then makes a plain graph and a poetic graphic from the results, and learns how each one persuades."
  },
  {
   "out": "info-arch-27-dunkin-ux-audit.pptx",
@@ -730,7 +730,7 @@
   "series": "Information Architecture",
   "seq": "workshop 27 of 34",
   "kicker": "INFORMATION ARCHITECTURE  ·  WORKSHOP 27 OF 34",
-  "goal": "Audit a nearby Dunkin', or any nearby coffee shop, in 15 minutes and score the shop's experience.",
+  "goal": "Audit a nearby Dunkin', or any nearby coffee shop, in 15 minutes and score the experience.",
   "makes": "A 15-minute audit of a coffee shop, and the first thing you'd fix",
   "facts": "30 min  ·  Any size  ·  Solo or group",
   "time": "30 min",
@@ -949,7 +949,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Short, focused one-on-one feedback in a working class. Numbered notes and a quick second meeting turn critique into visible progress."
+  "cover_notes": "Short, focused one-on-one feedback in a working class. Numbered notes and a quick second meeting let the teacher see what changed."
  },
  {
   "out": "info-arch-30-toothbrush-interview-deep-dive.pptx",
@@ -1024,7 +1024,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "Starts a three-part design research session. A playful client brief turns a daily routine into real interview practice, with every person interviewing, taking notes and answering."
+  "cover_notes": "Starts a three-part design research session. A playful client brief about brushing teeth gives everyone real interview practice: interviewing, taking notes and answering."
  },
  {
   "out": "info-arch-31-interview-synthesis.pptx",
@@ -1110,7 +1110,7 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "The middle of a three-part research session. Groups turn raw interview notes into a few sharp insights a client could act on."
+  "cover_notes": "The middle of a three-part research session. Groups boil their interview notes down to a few insights a client could act on."
  },
  {
   "out": "info-arch-32-30-bad-ideas.pptx",
@@ -1121,7 +1121,7 @@
   "goal": "Sketch 30 bad ideas, star the best on desirability, feasibility and viability, and keep the top 2.",
   "makes": "30 quick sketches and your top 2 ideas, ready to prototype",
   "featured": true,
-  "hook": "The fastest way to a good idea is 30 bad ones.",
+  "hook": "Sketch 30 bad ideas, then keep the best two.",
   "facts": "45 min  ·  Groups of 3  ·  Solo or group",
   "time": "45 min",
   "size": "Groups of 3",
@@ -1380,6 +1380,6 @@
   ],
   "made_by": "Wyatt Roy",
   "first_run": "First run in Information Architecture, Wentworth Institute of Technology, fall 2026.",
-  "cover_notes": "The last class. Everyone presents finished work to guest critics in a tight 3-and-3 format, and an audience vote ends the semester on a celebration."
+  "cover_notes": "The last class. Everyone presents finished work to guest critics in a tight 3-and-3 format, and the semester ends with an audience vote."
  }
 ]

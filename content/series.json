@@ -15,7 +15,7 @@
   "slug": "mediums",
   "name": "Mediums Proseminar",
   "where": "Harvard Graduate School of Design, fall 2025",
-  "desc": "Workshops from the Mediums Proseminar, a seminar on the materials and media of design. Short exercises help a class read theory together; longer sessions turn ideas into things, like a one-day film festival."
+  "desc": "Workshops from the Mediums Proseminar, a seminar on the materials and media of design. Short exercises help a class read theory together; longer sessions make things, like a one-day film festival."
  },
  {
   "slug": "work-for-yourself",
@@ -33,6 +33,6 @@
   "slug": "standalone",
   "name": "Standalone workshops",
   "where": "Classes, camps and community sessions",
-  "desc": "One-off workshops from other settings: a guest session on failure, an end-of-semester reflection, a dance workshop at a camp, an online art and music session, and a three-day music video class. Each one stands alone."
+  "desc": "One-off workshops from other settings: a guest session on failure, an end-of-semester reflection, a dance workshop at a camp, an online art and music session, and a three-day music video class."
  }
 ]

@@ -87,7 +87,7 @@
     ],
     "made_by": "Wyatt Roy",
     "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-    "cover_notes": "Opens the semester and comes back every week. Designers fail often, and saying so out loud, with the teacher going first, turns failure into something the room learns from instead of hides."
+    "cover_notes": "Opens the semester and comes back every week. Designers fail a lot, so the teacher shares a recent fail first, and then everyone posts one."
   },
   {
     "out": "design-magic-03-critical-response-process.pptx",
@@ -175,7 +175,7 @@
     ],
     "made_by": "Wyatt Roy",
     "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-    "cover_notes": "Feedback can be fun and rewarding to receive. Liz Lerman's Critical Response Process keeps the maker in charge, and gives the room a shared tool for every critique that follows."
+    "cover_notes": "Liz Lerman's Critical Response Process keeps the maker in charge of the feedback. Once a class learns it, they can use it for every critique after."
   },
   {
     "out": "design-magic-04-define-design-art-craft.pptx",
@@ -338,7 +338,7 @@
     ],
     "made_by": "Wyatt Roy",
     "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-    "cover_notes": "Copying something exactly means looking at the thing more closely than ever before. The contest keeps the energy up, and the debrief asks whether copying counts as design, art or craft."
+    "cover_notes": "To copy something exactly, you have to look at it harder than you ever have. The contest keeps the energy up, and the debrief asks whether copying counts as design, art or craft."
   },
   {
     "out": "design-magic-06-crazy-chair.pptx",
@@ -433,8 +433,8 @@
     "series": "Design Magic",
     "seq": "workshop 7 of 22",
     "kicker": "DESIGN MAGIC  ·  WORKSHOP 7 OF 22",
-    "goal": "Draw a new chair inspired by a food, so anyone sitting in the chair would know what the food was.",
-    "makes": "A chair drawing that the room can trace back to the food behind the chair",
+    "goal": "Draw a new chair inspired by a food, so anyone sitting in it would know which food it came from.",
+    "makes": "A chair drawing that the room can trace back to its food",
     "facts": "15 min  ·  Any size  ·  Solo",
     "time": "15 min",
     "size": "Any size",
@@ -507,7 +507,7 @@
     "series": "Design Magic",
     "seq": "workshop 8 of 22",
     "kicker": "DESIGN MAGIC  ·  WORKSHOP 8 OF 22",
-    "goal": "Draw your favorite app's screen exactly, to notice how the app is designed.",
+    "goal": "Draw your favorite app's screen exactly, to notice how it's designed.",
     "makes": "An exact drawing of your favorite app's screen",
     "facts": "About 5 min  ·  Any size  ·  Solo",
     "time": "5 min",
@@ -560,7 +560,7 @@
     ],
     "made_by": "Wyatt Roy",
     "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-    "cover_notes": "People look at their favorite apps for hours without really seeing the screens. Drawing one screen exactly turns a user into a designer for five minutes."
+    "cover_notes": "People look at their favorite apps for hours without really seeing the screens. Drawing one screen exactly makes people see the choices its designers made."
   },
   {
     "out": "design-magic-09-homescreen-tour.pptx",
@@ -640,7 +640,7 @@
     "series": "Design Magic",
     "seq": "workshop 10 of 22",
     "kicker": "DESIGN MAGIC  ·  WORKSHOP 10 OF 22",
-    "goal": "Design a phone case for your partner from what the homescreen tour told you about your partner.",
+    "goal": "Design a phone case for your partner from what their homescreen tour told you.",
     "makes": "A phone case design made for your partner",
     "facts": "About 10 min  ·  Pairs  ·  Pairs",
     "time": "10 min",
@@ -702,10 +702,10 @@
     "series": "Design Magic",
     "seq": "workshop 11 of 22",
     "kicker": "DESIGN MAGIC  ·  WORKSHOP 11 OF 22",
-    "goal": "Fold a paper plane, brand the plane as an airline, then fly the plane at the screen.",
+    "goal": "Fold a paper plane, brand it as an airline, then fly it at the screen.",
     "makes": "A paper plane branded with an airline name, logo and price point",
     "featured": true,
-    "hook": "Fold a plane. Name the airline. Fly the plane at the screen.",
+    "hook": "Fold a paper plane, give your airline a name and a logo, and fly it at the screen.",
     "facts": "12–15 min  ·  Any size  ·  Solo",
     "time": "15 min",
     "size": "Any size",
@@ -792,7 +792,7 @@
     ],
     "made_by": "Wyatt Roy",
     "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-    "cover_notes": "Every paper plane looks about the same, so the name, the logo and the service make the difference. The throw at the end turns a branding exercise into a game."
+    "cover_notes": "Every paper plane looks about the same, so the name, the logo and the service have to set each airline apart. At the end, everyone throws their plane at the screen."
   },
   {
     "out": "design-magic-12-start-a-company.pptx",
@@ -878,7 +878,7 @@
     ],
     "made_by": "Wyatt Roy",
     "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-    "cover_notes": "Every product is someone's answer to another product. A list of loves and hates turns an everyday object into a design brief, and the lobby asks people to build a space around a product's story."
+    "cover_notes": "A list of what you love and hate about an everyday object becomes the brief for a rival product. Designing the new company's lobby takes the brand into a space."
   },
   {
     "out": "design-magic-13-design-a-board-game.pptx",
@@ -979,7 +979,7 @@
     ],
     "made_by": "Wyatt Roy",
     "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-    "cover_notes": "A board game is a small designed system: a place, a goal, a currency and some luck. Building one from paper in half an hour shows how a few choices make a world people can play in."
+    "cover_notes": "A board game is a small designed system: a place, a goal, a currency and some luck. People build one from paper in a single sitting."
   },
   {
     "out": "design-magic-14-senses-unsensed.pptx",
@@ -1185,7 +1185,7 @@
     ],
     "made_by": "Wyatt Roy",
     "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-    "cover_notes": "People walk through doors all day without seeing them. Counting from memory shows how little of a familiar route people actually notice."
+    "cover_notes": "People walk through doors all day without seeing them. Counting them from memory shows how little of a familiar route people notice."
   },
   {
     "out": "design-magic-17-360-view.pptx",
@@ -1245,7 +1245,7 @@
     ],
     "made_by": "Wyatt Roy",
     "first_run": "First run in Design Magic, Wentworth Institute of Technology, fall 2026.",
-    "cover_notes": "People sit in a room for weeks and still can't draw the wall behind them. The quick reveal shows how much of a space people really notice."
+    "cover_notes": "People sit in a room for weeks and still can't draw the wall behind them. Turning around to check shows how much of the room people missed."
   },
   {
     "out": "design-magic-18-look-back-look-now-look-forward.pptx",
