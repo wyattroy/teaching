@@ -174,6 +174,10 @@ def art(w):
     return svg.replace(' xmlns="http://www.w3.org/2000/svg"', ' aria-hidden="true" focusable="false"', 1)
 
 
+SHARE_IMG = "https://wyattroy.github.io/teaching/assets/share-card.png"
+SHARE_ALT = "Workshop Library: 97 free design workshops, with colorful icons from the workshops."
+
+
 def page(title, body, root, desc="", here=""):
     def nav(href, label, key, cls=""):
         cur = ' aria-current="page"' if key == here else ""
@@ -188,6 +192,16 @@ def page(title, body, root, desc="", here=""):
 <meta name="description" content="{esc(desc)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Workshop Library">
+<meta property="og:image" content="{SHARE_IMG}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{SHARE_ALT}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{SHARE_IMG}">
 <link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
