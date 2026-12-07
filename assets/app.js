@@ -16,6 +16,15 @@
   function $(sel, el) { return (el || document).querySelector(sel); }
   function $$(sel, el) { return Array.prototype.slice.call((el || document).querySelectorAll(sel)); }
 
+  /* ---------- header: phone menu, and its height for the sticky filter bar ---------- */
+  var head = $("header.site"), menu = $(".menu");
+  function headH() { if (head) document.documentElement.style.setProperty("--head-h", head.offsetHeight + "px"); }
+  headH(); window.addEventListener("resize", headH);
+  if (menu) {
+    document.addEventListener("click", function (ev) { if (menu.open && !menu.contains(ev.target)) menu.open = false; });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && menu.open) { menu.open = false; $("summary", menu).focus(); } });
+  }
+
   /* ---------- teach / learn ---------- */
   var mode = document.documentElement.getAttribute("data-mode") === "learn" ? "learn" : "teach";
   var modeListeners = [];
@@ -38,6 +47,7 @@
   function syncClass() {
     var list = getClass();
     $$("[data-class-count]").forEach(function (el) {
+      if (el.textContent !== String(list.length) && list.length) { el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump"); }
       el.textContent = list.length; el.hidden = list.length === 0;
     });
     $$("[data-add]").forEach(function (b) {
@@ -61,17 +71,52 @@
     }
   });
 
-  /* ---------- library: filters and search ---------- */
+  /* ---------- featured carousel: the shortlist, starting on a random workshop each visit ---------- */
+  var car = $("[data-carousel]");
+  if (car) {
+    var slides = $$("[data-slide]", car);
+    if (slides.length > 1) {
+      var ctl = $("[data-car-ctl]", car), dots = $("[data-dots]", car), cur = 0, timer = null;
+      dots.innerHTML = slides.map(function (s, k) {
+        var name = $("h2", s).textContent;
+        return '<button type="button" data-dot="' + k + '"><span class="sr">Show ' + name.replace(/[<&"]/g, "") + "</span></button>";
+      }).join("");
+      ctl.hidden = false;
+      var go = function (n) {
+        cur = (n + slides.length) % slides.length;
+        slides.forEach(function (s, k) { s.classList.toggle("on", k === cur); });
+        $$("[data-dot]", car).forEach(function (d, k) { d.setAttribute("aria-current", k === cur ? "true" : "false"); });
+        car.style.setProperty("--slide-bg", getComputedStyle(slides[cur]).getPropertyValue("--bg"));
+      };
+      var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var play = function () { clearInterval(timer); if (!still) timer = setInterval(function () { go(cur + 1); }, 6000); };
+      var stop = function () { clearInterval(timer); };
+      car.addEventListener("mouseenter", stop);
+      car.addEventListener("mouseleave", play);
+      car.addEventListener("focusin", stop);
+      car.addEventListener("click", function (ev) {
+        var d = ev.target.closest("[data-dot]");
+        if (d) go(+d.getAttribute("data-dot"));
+        if (ev.target.closest("[data-prev]")) go(cur - 1);
+        if (ev.target.closest("[data-next]")) go(cur + 1);
+      });
+      go(Math.floor(Math.random() * slides.length));
+      play();
+    }
+  }
+
+  /* ---------- library: filters, search and sort ---------- */
   var lib = $("#library");
   if (lib) {
     var form = $(".filter-form", lib);
     var grid = $("[data-grid]", lib);
-    var cards = $$(".card", grid);
-    var shown = $("[data-shown]", lib);
+    var cards = $$(".tile", grid);
     var empty = $("[data-empty]", lib);
-    var clearBtn = $("[data-clear]", lib);
+    var activeEl = $("[data-active]", lib);
     var q = $("input[name=q]", form);
-    var groups = ["time", "size", "alone", "mat", "series", "tag"];
+    var sortSel = $("select[name=sort]", form);
+    var groups = ["time", "size", "series", "tag", "alone", "mat"];
+    var more = ["tag", "alone", "mat"];
     var search = null, searchLoading = false;
 
     function loadSearch() {
@@ -96,20 +141,24 @@
       return vals.some(function (v) { return have.indexOf(v) >= 0; });
     }
     function order() {
+      var by = sortSel.value;
       var sorted = cards.slice().sort(function (a, b) {
         if (mode === "learn") {
           var d = (b.getAttribute("data-alone") === "1") - (a.getAttribute("data-alone") === "1");
           if (d) return d;
         }
+        if (by === "short") { var m = a.getAttribute("data-min") - b.getAttribute("data-min"); if (m) return m; }
+        if (by === "az") return a.getAttribute("data-name") < b.getAttribute("data-name") ? -1 : 1;
         return a.getAttribute("data-i") - b.getAttribute("data-i");
       });
       sorted.forEach(function (c) { grid.appendChild(c); });
     }
+    function labelOf(input) { return $("span", input.parentNode).textContent; }
     function apply() {
       var terms = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
       if (terms.length) loadSearch();
-      var sel = {}, any = terms.length > 0;
-      groups.forEach(function (g) { sel[g] = selected(g); if (sel[g].length) any = true; });
+      var sel = {};
+      groups.forEach(function (g) { sel[g] = selected(g); });
       var n = 0;
       cards.forEach(function (c) {
         var ok = groups.every(function (g) { return matches(c, g, sel[g]); });
@@ -120,14 +169,32 @@
         c.hidden = !ok;
         if (ok) n++;
       });
-      shown.textContent = n;
+      $$("[data-shown]", lib).forEach(function (el) { el.textContent = n; });
       empty.hidden = n > 0;
-      clearBtn.hidden = !any;
+      // counts on the dropdowns and the More filters button, and chips for every active filter
+      $$("[data-dd]", form).forEach(function (d) {
+        var k = sel[d.getAttribute("data-dd")].length, b = $("[data-n]", d);
+        b.textContent = k; b.hidden = !k;
+      });
+      var m = more.reduce(function (t, g) { return t + sel[g].length; }, 0), mb = $("[data-more-n]", form);
+      mb.textContent = m; mb.hidden = !m;
+      var chips = $$("input[type=checkbox]:checked", form).map(function (i) {
+        return '<button type="button" class="chip-x" data-unset="' + i.name + ":" + i.value + '">' + labelOf(i).replace(/[<&]/g, "") +
+          '<span aria-hidden="true">×</span><span class="sr"> (remove filter)</span></button>';
+      });
+      if (terms.length) chips.unshift('<button type="button" class="chip-x" data-unset="q:">“' + q.value.trim().replace(/[<&"]/g, "") + '”<span aria-hidden="true">×</span><span class="sr"> (clear search)</span></button>');
+      activeEl.innerHTML = chips.length ? chips.join("") + '<button type="button" class="link-btn" data-clear>Clear all</button>' : "";
       var p = new URLSearchParams();
       if (q.value.trim()) p.set("q", q.value.trim());
       groups.forEach(function (g) { if (sel[g].length) p.set(g, sel[g].join(",")); });
+      if (sortSel.value) p.set("sort", sortSel.value);
       var qs = p.toString();
       history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
+    }
+    function clearAll() {
+      $$("input[type=checkbox]", form).forEach(function (i) { i.checked = false; });
+      q.value = "";
+      apply();
     }
     // read filters from the address, e.g. ?tag=fun from a workshop page
     var params = new URLSearchParams(location.search);
@@ -138,15 +205,59 @@
       });
     });
     if (params.get("q")) q.value = params.get("q");
+    if (/^(short|az)$/.test(params.get("sort") || "")) sortSel.value = params.get("sort");
     form.addEventListener("input", apply);
-    form.addEventListener("change", apply);
-    clearBtn.addEventListener("click", function () {
-      $$("input[type=checkbox]", form).forEach(function (i) { i.checked = false; });
-      q.value = "";
-      apply();
+    form.addEventListener("change", function (ev) { if (ev.target === sortSel) order(); apply(); });
+    lib.addEventListener("click", function (ev) {
+      var u = ev.target.closest("[data-unset]");
+      if (u) {
+        var parts = u.getAttribute("data-unset").split(":");
+        if (parts[0] === "q") q.value = "";
+        else { var box = $("input[name=" + parts[0] + "][value='" + parts[1] + "']", form); if (box) box.checked = false; }
+        apply();
+      }
+      if (ev.target.closest("[data-clear]")) clearAll();
     });
-    var filtersBox = $(".filters", lib);
-    if (window.matchMedia("(max-width: 860px)").matches && !location.search) filtersBox.open = false;
+
+    // dropdowns: one open at a time, closed by a click outside or Escape
+    var dds = $$("[data-dd]", form);
+    dds.forEach(function (d) {
+      d.addEventListener("toggle", function () {
+        if (d.open) dds.forEach(function (o) { if (o !== d) o.open = false; });
+        // keep the menu on screen: open it leftward when it would run past the right edge
+        var m = $(".dd-menu", d);
+        if (d.open && m) { m.classList.remove("flip"); if (m.getBoundingClientRect().right > innerWidth - 12) m.classList.add("flip"); }
+      });
+    });
+    document.addEventListener("click", function (ev) {
+      dds.forEach(function (d) { if (d.open && !d.contains(ev.target)) d.open = false; });
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape") dds.forEach(function (d) { if (d.open) { d.open = false; $("summary", d).focus(); } });
+    });
+
+    // More filters drawer
+    var drawer = $("[data-drawer]", form), opener = $("[data-open-drawer]", form);
+    function openDrawer() {
+      document.documentElement.classList.add("drawer-open");
+      opener.setAttribute("aria-expanded", "true");
+      setTimeout(function () { $("input", drawer).focus(); }, 50);
+    }
+    function closeDrawer() {
+      if (!document.documentElement.classList.contains("drawer-open")) return;
+      document.documentElement.classList.remove("drawer-open");
+      opener.setAttribute("aria-expanded", "false");
+      opener.focus();
+    }
+    opener.setAttribute("aria-expanded", "false");
+    opener.addEventListener("click", openDrawer);
+    $$("[data-close-drawer]", lib).forEach(function (b) { b.addEventListener("click", closeDrawer); });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key !== "Escape") return;
+      dds.forEach(function (d) { if (d.open) { d.open = false; $("summary", d).focus(); } });
+      closeDrawer();
+    });
+
     modeListeners.push(function () { order(); });
     order();
     apply();
@@ -195,6 +306,7 @@
           return "<li>" + esc(s.title) + " <span>(" + esc(s.time) + ")</span></li>";
         }).join("");
         li.innerHTML =
+          '<span class="swatch" style="background:' + esc(w.color) + '" aria-hidden="true"></span>' +
           '<div><a href="' + root + "w/" + esc(slug) + '/"><b>' + esc(w.name) + "</b></a>" +
           '<p class="meta">' + esc(w.series) + " · " + esc(w.time) + " · " + esc(w.size) + " · " + esc(w.mode) + "</p>" +
           '<ol class="steps-mini">' + steps + "</ol></div>" +

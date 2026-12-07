@@ -4,7 +4,7 @@ import json, re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fit import lines, para_height_pt
 
-REQ = ["out", "name", "series", "kicker", "goal", "facts", "time", "size", "mode", "materials",
+REQ = ["out", "name", "series", "kicker", "goal", "makes", "facts", "time", "size", "mode", "materials",
        "tags", "prep", "total", "steps", "teach", "learn", "made_by", "first_run", "cover_notes"]
 STEP_REQ = ["type", "short", "title", "body", "time", "who", "notes"]
 VAGUE = re.compile(r"\b(it|its|it's)\b", re.I)          # never in a title, label, short or value
@@ -36,6 +36,14 @@ def check(d):
         if VAGUE.search(t): E(f"{where} uses 'it' without naming the thing: {t!r}")
         if VAGUE_END.search(t): E(f"{where} ends on a vague word: {t!r}")
     if NAME_VAGUE.search(d["name"]): E(f"name leans on a pronoun; name the thing: {d['name']!r}")
+    # Library tile text: "You'll make" line, and the carousel hook for featured workshops
+    if VAGUE.search(d["makes"]) or VAGUE_END.search(d["makes"]): E(f"makes leans on a pronoun; name the thing: {d['makes']!r}")
+    if len(d["makes"]) > 90: E(f"makes is {len(d['makes'])} characters; keep the line under 90 for the library tile")
+    if d["makes"].endswith("."): W("makes is a phrase, not a sentence: drop the final period")
+    if d.get("featured") and not d.get("hook"): E("featured needs a hook for the carousel")
+    if d.get("hook"):
+        if VAGUE.search(d["hook"]): E(f"hook uses 'it' without naming the thing: {d['hook']!r}")
+        if len(d["hook"]) > 90: E(f"hook is {len(d['hook'])} characters; keep the carousel line under 90")
     # body text: flag a bullet that starts or ends on 'it'
     bodies = [("prep", d["prep"]), ("teach", d["teach"]), ("learn", d["learn"])] + \
              [(f"step{i}.body", s.get("body", [])) for i, s in enumerate(d["steps"], 1)]

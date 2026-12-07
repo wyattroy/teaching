@@ -53,18 +53,6 @@ def fmt_minutes(m):
     return f"{h} hr" + (f" {mm} min" if mm else "")
 
 
-def time_key(m):
-    if m is None or m > 60:
-        return "long"
-    if m < 5:
-        return "t5"
-    if m <= 15:
-        return "t15"
-    if m <= 30:
-        return "t30"
-    return "t60"
-
-
 def size_keys(w):
     size = w["size"].lower()
     if "any" in size:
@@ -151,14 +139,46 @@ def load():
 # ---------- page frame ----------
 
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
-           "%3Ccircle cx='16' cy='16' r='14' fill='%23D2401C'/%3E%3Cpath d='M16 7v9l6 4' stroke='white' "
-           "stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")
+           "%3Cpath d='M16 16V2a14 14 0 0 1 14 14z' fill='%23FFD23F'/%3E%3Cpath d='M16 16h14a14 14 0 0 1-14 14z' fill='%233EC6A8'/%3E"
+           "%3Cpath d='M16 16v14A14 14 0 0 1 2 16z' fill='%235B8CFF'/%3E%3Cpath d='M16 16H2A14 14 0 0 1 16 2z' fill='%23FF5FA2'/%3E%3C/svg%3E")
+
+# Tiles are colored by the workshop's feel: each feel is a hue family and each tile takes the next shade.
+FEELS = {
+    "fun": ("Fun", [350, 22, 44, 330, 8, 52, 30, 340], "#FFE14D"),
+    "playful + creative": ("Playful + creative", [96, 150, 170, 80, 130], "#FFD23F"),
+    "theoretical": ("Theoretical", [266, 290, 250], "#7CF2C9"),
+    "serious": ("Serious", [206, 222, 190, 238, 214, 198], "#FFB547"),
+}
+FALLBACK_FEEL = "playful + creative"  # a workshop tagged only five-minute or standalone
+
+
+def colorize(ws):
+    seen = {}
+    for w in ws:
+        feel = next((t for t in w["tags_list"] if t in FEELS), FALLBACK_FEEL)
+        label, hues, pop = FEELS[feel]
+        i = seen[feel] = seen.get(feel, -1) + 1
+        h = hues[i % len(hues)]
+        yellow = 40 < h < 70
+        w["feel"], w["feel_label"] = feel, label
+        w["bg"] = f"hsl({h} 92% {70 if yellow else 77}%)"
+        w["style"] = (f"--bg:{w['bg']};--soft:hsl({h} 90% 93%);--deep:hsl({h} 78% 38%);"
+                      f"--pop:{'#FF5FA2' if yellow else pop}")
+
+
+def art(w):
+    path = os.path.join(CONTENT, "art", w["slug"] + ".svg")
+    if not os.path.exists(path):
+        sys.exit(f"{w['slug']}: no illustration at content/art/{w['slug']}.svg")
+    svg = open(path).read().strip()
+    return svg.replace(' xmlns="http://www.w3.org/2000/svg"', ' aria-hidden="true" focusable="false"', 1)
 
 
 def page(title, body, root, desc="", here=""):
-    def nav(href, label, key):
+    def nav(href, label, key, cls=""):
         cur = ' aria-current="page"' if key == here else ""
-        return f'<a href="{root}{href}"{cur}>{label}</a>'
+        c = f' class="{cls}"' if cls else ""
+        return f'<a href="{root}{href}"{c}{cur}>{label}</a>'
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -171,7 +191,7 @@ def page(title, body, root, desc="", here=""):
 <link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="{root}assets/style.css">
 <script>try{{document.documentElement.dataset.mode=localStorage.getItem("wr-teaching-mode")==="learn"?"learn":"teach"}}catch(e){{document.documentElement.dataset.mode="teach"}}</script>
 </head>
@@ -179,20 +199,21 @@ def page(title, body, root, desc="", here=""):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap bar">
-    <a class="brand" href="{root}">Workshop Library</a>
-    <nav class="nav" aria-label="Site">
-      {nav("series/", "Series", "series")}
-      {nav("syllabuses/", "Syllabuses", "syllabuses")}
-      {nav("my-class/", 'My class <span class="count" data-class-count hidden></span>', "my-class")}
-    </nav>
-    <div class="mode" role="group" aria-label="Show workshops for">
+    <a class="brand" href="{root}"><span class="mark" aria-hidden="true"></span>Workshop Library</a>
+    <div class="mode" role="group" aria-label="I want to">
       <span class="mode-label">I want to</span>
-      <button type="button" data-mode-btn="teach">teach</button>
-      <button type="button" data-mode-btn="learn">learn</button>
+      <div class="switch"><button type="button" data-mode-btn="teach">Teach</button><button type="button" data-mode-btn="learn">Learn</button></div>
     </div>
+    <nav class="nav" aria-label="Site">
+      {nav("series/", "Series", "series", "nl")}
+      {nav("syllabuses/", "Syllabuses", "syllabuses", "nl")}
+      {nav("my-class/", 'My class <span class="count" data-class-count hidden></span>', "my-class", "bag")}
+    </nav>
+    <details class="menu"><summary aria-label="Menu"><span aria-hidden="true"></span></summary>
+        <div class="menu-list">{nav("", "All workshops", "home")}{nav("series/", "Series", "series")}{nav("syllabuses/", "Syllabuses", "syllabuses")}</div></details>
   </div>
 </header>
-<main id="main" class="wrap">
+<main id="main">
 {body}
 </main>
 <footer class="site">
@@ -228,35 +249,81 @@ def add_button(w):
             f'<span class="add-off">Add to my class</span><span class="add-on">In my class</span></button>')
 
 
-def card(w, root, i):
+def position(w, short=False):
+    if w["s"]["slug"] == "standalone":
+        return "Standalone" if short else "Standalone workshop"
+    of = f" of {w['of']}" if w["of"] and not short else ""
+    return f"Workshop {w['n']}{of}"
+
+
+def time_key(m):
+    """Library time filter: under 15 min, 15–30 min, or longer (including multi-day)."""
+    if m is None or m > 30:
+        return "long"
+    return "short" if m < 15 else "mid"
+
+
+TIME_LABEL = [("short", "Under 15 min"), ("mid", "15–30 min"), ("long", "Over 30 min")]
+
+
+def tile(w, root, i, numbered=False):
+    """A workshop as a product tile: colored art, badges, quick add, and a hover panel with the goal."""
     s = w["s"]
-    of = f" of {w['of']}" if w["of"] else ""
-    pos = f"Workshop {w['n']}{of}" if s["slug"] != "standalone" else "Standalone"
     attrs = {
         "data-slug": w["slug"], "data-i": i, "data-series": s["slug"], "data-time": time_key(w["min"]),
         "data-size": " ".join(w["sizes"]), "data-alone": "1" if w["alone"] else "0",
         "data-mat": " ".join(w["mats"]), "data-tag": " ".join(slugify(t) for t in w["tags_list"]),
+        "data-min": w["min"] if w["min"] is not None else 100000, "data-name": w["name"].lower(),
     }
     a = " ".join(f'{k}="{esc(v)}"' for k, v in attrs.items())
-    return f"""<article class="card s-{esc(s['slug'])}" {a}>
-  <p class="kicker"><a href="{root}series/{esc(s['slug'])}/">{esc(s['name'])}</a> · {pos}</p>
-  <h3><a href="{root}w/{esc(w['slug'])}/">{esc(w['name'])}</a></h3>
-  <p class="goal">{esc(w['goal'])}</p>
-  <p class="facts"><span>{esc(w['time'])}</span><span>{esc(w['size'])}</span><span>{esc(w['mode'])}</span></p>
-  <p class="needs-group">Needs other people</p>
-  <ul class="tags">{chips(w['tags_list'])}</ul>
-  {add_button(w)}
+    href = f"{root}w/{esc(w['slug'])}/"
+    badges = []
+    if numbered and s["slug"] != "standalone":
+        badges.append(f'<span class="badge num">{w["n"]}</span>')
+    if "five-minute" in w["tags_list"]:
+        badges.append('<span class="badge">5-minute</span>')
+    if w.get("featured"):
+        badges.append('<span class="badge">Featured</span>')
+    if w["alone"]:
+        badges.append('<span class="badge dark learn-only">Works alone</span>')
+    return f"""<article class="tile" style="{w['style']}" {a}>
+  <button type="button" class="quick" data-add="{esc(w['slug'])}" aria-pressed="false"><span class="plus" aria-hidden="true">+</span><span class="sr add-off">Add {esc(w['name'])} to my class</span><span class="sr add-on">Remove {esc(w['name'])} from my class</span></button>
+  <a class="cover" href="{href}" tabindex="-1" aria-hidden="true">
+    <span class="badges">{''.join(badges)}</span>
+    <span class="art">{art(w)}</span>
+    <span class="peek"><span class="goal">{esc(w['goal'])}</span><span class="make"><b>You'll make</b>{esc(w['makes'])}</span></span>
+  </a>
+  <div class="info">
+    <p class="kicker"><a href="{root}series/{esc(s['slug'])}/">{esc(s['name'])}</a> · {position(w, True)}</p>
+    <h3><a href="{href}">{esc(w['name'])}</a></h3>
+    <p class="meta"><span class="dot" title="{esc(w['feel_label'])}"></span><span class="sr">{esc(w['feel_label'])}.</span>{esc(w['time'])} · {esc(w['size'])}</p>
+  </div>
 </article>"""
 
 
 # ---------- pages ----------
 
-def filter_group(name, legend, options, counts):
-    opts = "".join(
-        f'<label class="chip"><input type="checkbox" name="{name}" value="{esc(v)}">'
-        f'<span>{esc(label)} <small>{counts.get(v, 0)}</small></span></label>'
-        for v, label in options if counts.get(v, 0))
-    return f'<fieldset><legend>{esc(legend)}</legend><div class="chips">{opts}</div></fieldset>'
+def options(name, opts, counts):
+    return "".join(
+        f'<label class="opt"><input type="checkbox" name="{name}" value="{esc(v)}"><span>{esc(label)}</span> <small>{counts.get(v, 0)}</small></label>'
+        for v, label in opts if counts.get(v, 0))
+
+
+def dropdown(name, label, opts, counts):
+    return (f'<details class="dd" data-dd="{name}"><summary class="pill">{esc(label)} <span class="n" data-n hidden></span>'
+            f'<span class="chev" aria-hidden="true"></span></summary><div class="dd-menu">{options(name, opts, counts)}</div></details>')
+
+
+def slide(w, root, on):
+    return f"""<div class="slide{' on' if on else ''}" data-slide style="{w['style']}">
+  <div class="copy">
+    <p class="eyebrow">{esc(w['s']['name'])} · {esc(w['time'])}</p>
+    <h2>{esc(w['name'])}</h2>
+    <p class="hook">{esc(w['hook'])}</p>
+    <a class="btn" href="{root}w/{esc(w['slug'])}/"><span class="teach-only">See the run sheet</span><span class="learn-only">Try this workshop alone</span> <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="art">{art(w)}</div>
+</div>"""
 
 
 def index_page(series, ws):
@@ -272,44 +339,59 @@ def index_page(series, ws):
         for t in w["tags_list"]:
             if t not in tags:
                 tags.append(t)
-    groups = [
-        filter_group("time", "Time", [("t5", "Under 5 min"), ("t15", "5–15 min"), ("t30", "15–30 min"),
-                                      ("t60", "30–60 min"), ("long", "Over an hour")], count(lambda w: [time_key(w["min"])])),
-        filter_group("size", "Group size", [("any", "Any size"), ("pairs", "Pairs"), ("small", "Small groups"),
-                                            ("whole", "Whole class")], count(lambda w: w["sizes"])),
-        filter_group("alone", "Solo or group", [("1", "Works alone"), ("0", "Needs other people")],
-                     count(lambda w: ["1" if w["alone"] else "0"])),
-        filter_group("mat", "Materials", list(MAT_LABEL.items()), count(lambda w: w["mats"])),
-        filter_group("series", "Topic", [(s["slug"], s["name"]) for s in series if s["workshops"]],
-                     count(lambda w: [w["s"]["slug"]])),
-        filter_group("tag", "Qualities", [(slugify(t), t) for t in tags], count(lambda w: [slugify(t) for t in w["tags_list"]])),
-    ]
     n = len(ws)
-    body = f"""<section class="hero">
-  <h1>Workshop Library</h1>
-  <p class="lede">{n} hands-on design workshops by Wyatt Roy, most from courses at Wentworth Institute of
-  Technology and Harvard GSD. Every workshop comes with free slides, timings and a facilitator script,
-  and a way to try the workshop on your own.</p>
-  <p class="mode-note teach-only">Showing the facilitator's view. Switch to <b>learn</b> above to see what you can do alone.</p>
-  <p class="mode-note learn-only">Workshops you can do alone come first. Each page opens on how to try the workshop on your own.</p>
+    featured = [w for w in ws if w.get("featured")] or ws[:1]
+    if not featured[0].get("hook"):
+        featured[0]["hook"] = featured[0]["goal"]
+    slides = "".join(slide(w, root, k == 0) for k, w in enumerate(featured))
+    drawer = "".join(
+        f'<fieldset><legend>{esc(legend)}</legend>{options(name, opts, counts)}</fieldset>' for name, legend, opts, counts in [
+            ("tag", "Qualities", [(slugify(t), t) for t in tags], count(lambda w: [slugify(t) for t in w["tags_list"]])),
+            ("alone", "Solo or group", [("1", "Works alone"), ("0", "Needs other people")], count(lambda w: ["1" if w["alone"] else "0"])),
+            ("mat", "Materials", list(MAT_LABEL.items()), count(lambda w: w["mats"])),
+        ])
+    legend = "".join(f'<span><i style="background:hsl({FEELS[k][1][0]} 92% 77%)"></i>{esc(FEELS[k][0])}</span>' for k in FEELS)
+    body = f"""<h1 class="sr">Workshop Library</h1>
+<section class="wrap hero" aria-label="Featured workshops">
+  <div class="car" data-carousel style="--slide-bg:{featured[0]['bg']}">
+    <p class="tagline"><b>{n} free workshops.</b> <span class="teach-only">Pick one, run it Monday.</span><span class="learn-only">Pick one, try it tonight.</span></p>
+    {slides}
+    <div class="car-ctl" data-car-ctl hidden><div class="dots" data-dots></div>
+      <button type="button" class="arrow" data-prev aria-label="Previous featured workshop">‹</button>
+      <button type="button" class="arrow" data-next aria-label="Next featured workshop">›</button></div>
+  </div>
 </section>
-<div class="library" id="library">
-  <details class="filters" open>
-    <summary>Filters</summary>
-    <form class="filter-form" role="search" onsubmit="return false">
+<div class="wrap library" id="library">
+  <form class="filter-form" role="search" onsubmit="return false">
+    <div class="frow">
       <label class="search"><span class="sr">Search workshops</span>
-        <input type="search" name="q" placeholder="Search: paper, interviews, failure…" autocomplete="off"></label>
-      {''.join(groups)}
-      <button type="button" class="clear" data-clear hidden>Clear filters</button>
-    </form>
-  </details>
-  <section class="results" aria-label="Workshops">
-    <p class="result-count" aria-live="polite"><span data-shown>{n}</span> of {n} workshops</p>
-    <div class="grid" data-grid>
-{chr(10).join(card(w, root, i) for i, w in enumerate(ws))}
+        <input type="search" name="q" placeholder="Search workshops" autocomplete="off"></label>
+      <div class="pills">
+      {dropdown("time", "Time", TIME_LABEL, count(lambda w: [time_key(w["min"])]))}
+      {dropdown("size", "Group size", [("any", "Any size"), ("pairs", "Pairs"), ("small", "Small groups"), ("whole", "Whole class")], count(lambda w: w["sizes"]))}
+      {dropdown("series", "Topic", [(s["slug"], s["name"]) for s in series if s["workshops"]], count(lambda w: [w["s"]["slug"]]))}
+      <button type="button" class="pill" data-open-drawer aria-controls="more-filters">More filters <span class="n" data-more-n hidden></span></button>
+      </div>
+      <div class="tally"><p class="result-count" aria-live="polite"><span data-shown>{n}</span> of {n} workshops</p>
+      <label class="sort"><span class="sr">Sort workshops</span><select name="sort" class="pill">
+        <option value="">Sort: Course order</option><option value="short">Sort: Shortest first</option><option value="az">Sort: A to Z</option></select></label></div>
     </div>
-    <p class="empty" data-empty hidden>No workshop matches all of these. Try removing a filter.</p>
-  </section>
+    <div class="active" data-active></div>
+    <aside class="drawer" id="more-filters" aria-label="More filters" data-drawer>
+      <button type="button" class="close" data-close-drawer aria-label="Close filters">✕</button>
+      <h2>More filters</h2>
+      {drawer}
+      <p class="feel-key">Tile colors show the feel: {legend}</p>
+      <div class="foot"><button type="button" class="btn" data-close-drawer>Show <span data-shown>{n}</span> workshops</button>
+        <button type="button" class="btn ghost" data-clear>Clear all</button></div>
+    </aside>
+  </form>
+  <div class="scrim" data-close-drawer></div>
+  <p class="mode-note learn-only">Workshops you can do alone come first. Each page opens on how to try the workshop on your own.</p>
+  <div class="grid" data-grid>
+{chr(10).join(tile(w, root, i) for i, w in enumerate(ws))}
+  </div>
+  <p class="empty" data-empty hidden>No workshop matches all of these. <button type="button" class="btn ghost" data-clear>Clear filters</button></p>
 </div>"""
     write("index.html", page("Workshop Library | Wyatt Roy", body, root,
                              f"{n} design workshops with free slides, timings and a facilitator script."))
@@ -360,8 +442,7 @@ def size_of(path):
 def workshop_page(w, prev, nxt, ws_by_name):
     root = "../../"
     s = w["s"]
-    of = f" of {w['of']}" if w["of"] else ""
-    pos = f"Workshop {w['n']}{of}" if s["slug"] != "standalone" else "Standalone workshop"
+    pos = position(w)
     pn = []
     if prev:
         pn.append(f'<a class="prev" href="../{esc(prev["slug"])}/"><span>Previous</span> {esc(prev["name"])}</a>')
@@ -390,20 +471,27 @@ def workshop_page(w, prev, nxt, ws_by_name):
     if os.path.exists(os.path.join(ROOT, pdf)):
         dl.append(f'<a class="btn ghost" href="../../{pdf}">Slides (PDF, {size_of(pdf)})</a>')
     credit_line = w.get("part_of") if w.get("part_of") else "" if "part_of" in w else f"Part of {s['name']}: {w.get('seq', '')}."
-    body = f"""<article class="workshop s-{esc(s['slug'])}" data-workshop="{esc(w['slug'])}">
-<header class="w-head">
-  <p class="kicker"><a href="../../series/{esc(s['slug'])}/">{esc(s['name'])}</a> · {pos}</p>
-  <h1>{esc(w['name'])}</h1>
-  <p class="lede">{esc(w['goal'])}</p>
-  <dl class="facts-grid">
-    <div><dt>Time</dt><dd>{esc(w['time'])}</dd></div>
-    <div><dt>Group size</dt><dd>{esc(w['size'])}</dd></div>
-    <div><dt>Format</dt><dd>{esc(w['mode'])}{'' if w['alone'] else ' <span class="needs">Needs other people</span>'}</dd></div>
-    <div class="wide"><dt>Materials</dt><dd>{esc(w['materials'])}</dd></div>
-  </dl>
-  <ul class="tags">{tag_links(w, root)}</ul>
-  <div class="actions">{add_button(w)}{''.join(dl)}</div>
+    body = f"""<article class="workshop" data-workshop="{esc(w['slug'])}" style="{w['style']}">
+<header class="w-hero">
+  <div class="wrap w-hero-in">
+    <div class="w-copy">
+      <p class="kicker"><a href="../../series/{esc(s['slug'])}/">{esc(s['name'])}</a> · {pos}</p>
+      <h1>{esc(w['name'])}</h1>
+      <p class="lede">{esc(w['goal'])}</p>
+      <p class="make-box"><b>You'll make</b>{esc(w['makes'])}</p>
+      <div class="actions">{add_button(w)}{''.join(dl)}</div>
+    </div>
+    <div class="w-art">{art(w)}</div>
+  </div>
 </header>
+<div class="wrap w-body">
+<dl class="facts-grid">
+  <div><dt>Time</dt><dd>{esc(w['time'])}</dd></div>
+  <div><dt>Group size</dt><dd>{esc(w['size'])}</dd></div>
+  <div><dt>Format</dt><dd>{esc(w['mode'])}{'' if w['alone'] else ' <span class="needs">Needs other people</span>'}</dd></div>
+  <div><dt>Feel</dt><dd><ul class="tags">{tag_links(w, root)}</ul></dd></div>
+  <div class="wide"><dt>Materials</dt><dd>{esc(w['materials'])}</dd></div>
+</dl>
 
 <section class="run" id="run-of-show" aria-labelledby="h-run">
   <h2 id="h-run">Run of show <span class="total">{esc(fmt_minutes(w['min']) if w['min'] is not None else w['time'])}</span></h2>
@@ -447,6 +535,7 @@ def workshop_page(w, prev, nxt, ws_by_name):
 </section>
 
 <nav class="prevnext" aria-label="More in {esc(s['name'])}">{''.join(pn)}</nav>
+</div>
 </article>"""
     write(f"w/{w['slug']}/index.html", page(f"{w['name']} | Workshop Library", body, root, w["goal"]))
 
@@ -458,33 +547,31 @@ def series_index(series):
         if not s["workshops"]:
             continue
         mins = [w["min"] for w in s["workshops"] if w["min"] is not None]
-        items += f"""<li class="series-card s-{esc(s['slug'])}">
+        thumbs = "".join(f'<span class="thumb" style="{w["style"]}">{art(w)}</span>' for w in s["workshops"][:4])
+        items += f"""<li class="series-card">
+  <a class="thumbs" href="{esc(s['slug'])}/" tabindex="-1" aria-hidden="true">{thumbs}</a>
   <h2><a href="{esc(s['slug'])}/">{esc(s['name'])}</a></h2>
   <p class="where">{esc(s['where'])}</p>
   <p>{esc(s['desc'])}</p>
   <p class="facts"><span>{len(s['workshops'])} workshops</span><span>{fmt_minutes(sum(mins))} in all</span></p>
 </li>"""
-    body = f"""<section class="hero"><h1>Series</h1>
+    body = f"""<div class="wrap page"><section class="page-head"><h1>Series</h1>
 <p class="lede">Workshops grouped by the course or event they came from, in the order they ran.</p></section>
-<ul class="series-list">{items}</ul>"""
-    write("series/index.html", page("Series | Workshop Library", body, root, "Workshops grouped by course."))
+<ul class="series-list">{items}</ul></div>"""
+    write("series/index.html", page("Series | Workshop Library", body, root, "Workshops grouped by course.", "series"))
     for s in series:
         if not s["workshops"]:
             continue
         root = "../../"
-        rows = ""
-        for w in s["workshops"]:
-            pos = w["n"] if s["slug"] != "standalone" else ""
-            rows += f"""<li><span class="n">{pos}</span><div><a href="../../w/{esc(w['slug'])}/">{esc(w['name'])}</a>
-<p>{esc(w['goal'])}</p></div><span class="t">{esc(w['time'])}</span></li>"""
         ordered = s["slug"] != "standalone"
+        tiles = "\n".join(tile(w, root, i, numbered=ordered) for i, w in enumerate(s["workshops"]))
         note = ("<p class='small'>Numbers follow the original course order. Gaps are sessions that ran without slides, "
                 "or ideas that never ran.</p>") if ordered else ""
-        body = f"""<section class="hero s-{esc(s['slug'])}"><p class="kicker"><a href="../">Series</a></p>
+        body = f"""<div class="wrap page"><section class="page-head"><p class="kicker"><a href="../">Series</a></p>
 <h1>{esc(s['name'])}</h1><p class="where">{esc(s['where'])}</p><p class="lede">{esc(s['desc'])}</p>
 <div class="actions"><button type="button" class="btn" data-add-all="{esc(' '.join(w['slug'] for w in s['workshops']))}">Add all {len(s['workshops'])} to my class</button></div></section>
-<ol class="series-rows">{rows}</ol>{note}"""
-        write(f"series/{s['slug']}/index.html", page(f"{s['name']} | Workshop Library", body, root, s["desc"]))
+<div class="grid">{tiles}</div>{note}</div>"""
+        write(f"series/{s['slug']}/index.html", page(f"{s['name']} | Workshop Library", body, root, s["desc"], "series"))
 
 
 def link_workshops(names, ws_by_name, root):
@@ -500,10 +587,10 @@ def syllabus_pages(sylls, ws_by_name):
   <p class="badge">{esc(y['status'])}</p>
   <h2><a href="{esc(y['slug'])}/">{esc(y['name'])}</a></h2>
   <p class="where">{esc(y['subtitle'])}</p><p>{esc(y['meta'])}</p></li>""" for y in sylls)
-    body = f"""<section class="hero"><h1>Syllabuses</h1>
+    body = f"""<div class="wrap page"><section class="page-head"><h1>Syllabuses</h1>
 <p class="lede">Full courses built from workshops like the ones in this library. These are proposals: they haven't been taught yet.</p></section>
-<ul class="series-list">{items}</ul>"""
-    write("syllabuses/index.html", page("Syllabuses | Workshop Library", body, "../", "Course proposals."))
+<ul class="series-list">{items}</ul></div>"""
+    write("syllabuses/index.html", page("Syllabuses | Workshop Library", body, "../", "Course proposals.", "syllabuses"))
     root = "../../"
     for y in sylls:
         weeks = ""
@@ -537,8 +624,8 @@ def syllabus_pages(sylls, ws_by_name):
         else:
             extra_g = ""
         premise = "".join(f"<p>{esc(p)}</p>" for p in y["premise"])
-        body = f"""<article class="syllabus">
-<section class="hero"><p class="kicker"><a href="../">Syllabuses</a> · <span class="badge">{esc(y['status'])}</span></p>
+        body = f"""<article class="wrap page syllabus">
+<section class="page-head"><p class="kicker"><a href="../">Syllabuses</a> · <span class="badge">{esc(y['status'])}</span></p>
 <h1>{esc(y['name'])}</h1><p class="where">{esc(y['subtitle'])}</p><p class="meta">{esc(y['meta'])}</p></section>
 <section class="premise">{premise}</section>
 {extra}
@@ -547,11 +634,11 @@ def syllabus_pages(sylls, ws_by_name):
 <p class="small">A course proposal by <a href="{AUTHOR_URL}">Wyatt Roy</a>, shared under <a href="{LICENSE_URL}" rel="license">{LICENSE_NAME}</a>.</p>
 </article>"""
         write(f"syllabuses/{y['slug']}/index.html",
-              page(f"{y['name']} | Workshop Library", body, root, f"{y['name']}: {y['subtitle']}. A course proposal."))
+              page(f"{y['name']} | Workshop Library", body, root, f"{y['name']}: {y['subtitle']}. A course proposal.", "syllabuses"))
 
 
 def my_class_page():
-    body = """<section class="hero"><h1>My class</h1>
+    body = """<div class="wrap page"><section class="page-head"><h1>My class</h1>
 <p class="lede">Collect workshops into a class plan, put them in order and download all the slides at once.
 Your list stays in this browser.</p></section>
 <div class="my-class" data-my-class>
@@ -566,7 +653,7 @@ Your list stays in this browser.</p></section>
     </div>
     <p class="status" data-status aria-live="polite"></p>
   </div>
-</div>"""
+</div></div>"""
     write("my-class/index.html", page("My class | Workshop Library", body, "../",
                                       "Build a class from workshops in the library.", "my-class"))
 
@@ -576,7 +663,8 @@ def data_files(ws):
     for w in ws:
         out.append({
             "slug": w["slug"], "name": w["name"], "series": w["s"]["name"], "seriesSlug": w["s"]["slug"],
-            "n": w["n"], "of": w["of"], "goal": w["goal"], "time": w["time"], "minutes": w["min"],
+            "n": w["n"], "of": w["of"], "goal": w["goal"], "makes": w["makes"], "feel": w["feel"], "color": w["bg"],
+            "time": w["time"], "minutes": w["min"],
             "size": w["size"], "mode": w["mode"], "alone": w["alone"], "materials": w["materials"],
             "tags": w["tags_list"],
             "steps": [{"type": s["type"], "title": s["title"], "time": s["time"], "who": s["who"]} for s in w["steps"]],
@@ -586,7 +674,7 @@ def data_files(ws):
     write("data/workshops.json", json.dumps(out, ensure_ascii=False, indent=1))
     search = {}
     for w in ws:
-        bits = [w["name"], w["goal"], w["materials"], w["s"]["name"], w["tags"], w["cover_notes"], w["mode"], w["size"]]
+        bits = [w["name"], w["goal"], w["makes"], w["materials"], w["s"]["name"], w["tags"], w["cover_notes"], w["mode"], w["size"]]
         for s in w["steps"]:
             bits += [s["title"], s["notes"]] + s.get("body", [])
         bits += w["prep"] + w["teach"] + w["learn"]
@@ -604,7 +692,8 @@ def build_decks(ws):
     try:
         entries = []
         for w in ws:
-            e = {k: v for k, v in w.items() if k not in ("s", "slug", "n", "of", "min", "tags_list", "alone", "sizes", "mats")}
+            e = {k: v for k, v in w.items() if k not in ("s", "slug", "n", "of", "min", "tags_list", "alone", "sizes", "mats",
+                                                         "feel", "feel_label", "bg", "style")}
             e["out"] = w["slug"] + ".pptx"
             entries.append(e)
         data = os.path.join(tmp, "all.json")
@@ -648,6 +737,7 @@ def main():
         if os.path.basename(d) not in keep:
             shutil.rmtree(d)
     ws_by_name = {w["name"].lower(): w for w in ws}
+    colorize(ws)
     index_page(series, ws)
     for s in series:
         lst = s["workshops"]
