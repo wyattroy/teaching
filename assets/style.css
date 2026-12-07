@@ -257,7 +257,6 @@ details > summary h2 { margin: 0; }
 .weeks .n { display: block; font-size: .75rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent); margin-bottom: 4px; }
 .weeks ul { margin: 0; padding-left: 1.2em; }
 .weeks p { margin: 0 0 .4em; }
-.takeaway { font-style: italic; }
 .in-library { font-size: .92rem; margin-top: 10px !important; }
 table.plain { border-collapse: collapse; }
 table.plain td { padding: 6px 16px 6px 0; border-bottom: 1px solid var(--line); }

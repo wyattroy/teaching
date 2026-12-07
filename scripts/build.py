@@ -596,8 +596,6 @@ def syllabus_pages(sylls, ws_by_name):
         weeks = ""
         for wk in y["weeks"]:
             parts = []
-            if wk.get("takeaway"):
-                parts.append(f'<p class="takeaway">{esc(wk["takeaway"])}</p>')
             if wk.get("class"):
                 parts.append(f'<h4>In class</h4><p>{esc(wk["class"])}</p>')
             if wk.get("topics"):
