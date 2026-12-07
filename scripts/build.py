@@ -84,24 +84,30 @@ def works_alone(w):
     m = w["mode"].lower()
     if m.startswith("solo") and " or " in m:
         return True
-    return not re.search(r"pair|group|team|three|partner|class", m)
+    return not re.search(r"pair|group|team|three|partner|class|one on one|mentor", m)
 
 
 MATS = [
     ("none", r"\bnothing\b|no materials|just people|no supplies"),
     ("paper", r"paper|pen\b|pens\b|pencil|marker|sticky|post-it|index card|notebook|whiteboard"),
     ("bag", r"\bbag|pocket|have with them|on them|what people have|own things|everyday object"),
-    ("device", r"laptop|phone|computer|screen|figma|email|online|zoom|projector|tablet|camera"),
+    # a device each person uses; the room's projector or shared screen is "screen" below
+    ("device", r"laptop|phone|computer|figma|online|zoom|tablet|camera|shared doc|paper or a screen"),
+    ("screen", r"projector|screen"),
     ("print", r"print"),
 ]
 MAT_LABEL = {"none": "Nothing", "paper": "Paper and pen", "bag": "Things from your bag",
-             "device": "Phone or laptop", "print": "Printouts", "supplies": "Other supplies"}
+             "device": "Phone or laptop", "screen": "Projector or screen", "print": "Printouts",
+             "supplies": "Other supplies"}
 
 
 def mat_keys(w):
     s = w["materials"].lower()
     keys = [k for k, rx in MATS if re.search(rx, s)]
-    if "none" in keys and len(keys) > 1 and not s.startswith("nothing"):
+    if "screen" in keys and re.search(r"no screen|paper or a screen", s):
+        keys.remove("screen")
+    # "nothing" means participants need nothing; the room's projector doesn't change that
+    if "none" in keys and len([k for k in keys if k != "screen"]) > 1 and not s.startswith("nothing"):
         keys.remove("none")
     if not keys:
         keys = ["supplies"]
@@ -237,7 +243,7 @@ def card(w, root, i):
   <h3><a href="{root}w/{esc(w['slug'])}/">{esc(w['name'])}</a></h3>
   <p class="goal">{esc(w['goal'])}</p>
   <p class="facts"><span>{esc(w['time'])}</span><span>{esc(w['size'])}</span><span>{esc(w['mode'])}</span></p>
-  <p class="needs-group">Needs a group</p>
+  <p class="needs-group">Needs other people</p>
   <ul class="tags">{chips(w['tags_list'])}</ul>
   {add_button(w)}
 </article>"""
@@ -271,7 +277,7 @@ def index_page(series, ws):
                                       ("t60", "30–60 min"), ("long", "Over an hour")], count(lambda w: [time_key(w["min"])])),
         filter_group("size", "Group size", [("any", "Any size"), ("pairs", "Pairs"), ("small", "Small groups"),
                                             ("whole", "Whole class")], count(lambda w: w["sizes"])),
-        filter_group("alone", "Solo or group", [("1", "Works alone"), ("0", "Needs a group")],
+        filter_group("alone", "Solo or group", [("1", "Works alone"), ("0", "Needs other people")],
                      count(lambda w: ["1" if w["alone"] else "0"])),
         filter_group("mat", "Materials", list(MAT_LABEL.items()), count(lambda w: w["mats"])),
         filter_group("series", "Topic", [(s["slug"], s["name"]) for s in series if s["workshops"]],
@@ -392,7 +398,7 @@ def workshop_page(w, prev, nxt, ws_by_name):
   <dl class="facts-grid">
     <div><dt>Time</dt><dd>{esc(w['time'])}</dd></div>
     <div><dt>Group size</dt><dd>{esc(w['size'])}</dd></div>
-    <div><dt>Format</dt><dd>{esc(w['mode'])}{'' if w['alone'] else ' <span class="needs">Needs a group</span>'}</dd></div>
+    <div><dt>Format</dt><dd>{esc(w['mode'])}{'' if w['alone'] else ' <span class="needs">Needs other people</span>'}</dd></div>
     <div class="wide"><dt>Materials</dt><dd>{esc(w['materials'])}</dd></div>
   </dl>
   <ul class="tags">{tag_links(w, root)}</ul>

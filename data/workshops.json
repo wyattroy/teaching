@@ -2026,7 +2026,7 @@
   "minutes": 60,
   "size": "Whole class",
   "mode": "One on one",
-  "alone": true,
+  "alone": false,
   "materials": "Each person's work in progress and a notebook, and a sign-up sheet or board with columns for names.",
   "tags": [
    "serious"
