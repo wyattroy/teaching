@@ -309,7 +309,7 @@ footer.site { border-top: 1px solid var(--line); color: var(--muted); font-size:
   .car { border-radius: 22px; }
   .tagline { position: static; margin: 16px 16px 0; font-size: .85rem; padding: 6px 14px; }
   .slide { grid-template-columns: 1fr; gap: 8px; padding: 14px 20px 76px; }
-  .slide .art { width: 120px; grid-row: 1; justify-self: end; margin-bottom: -40px; }
+  .slide .art { width: 120px; grid-row: 1; justify-self: end; margin-bottom: -8px; }
   .slide h2 { font-size: 2rem; margin: 6px 0 8px; }
   .hook { font-size: 1rem; margin-bottom: 18px; }
   .car-ctl { right: 14px; bottom: 12px; gap: 6px; }
